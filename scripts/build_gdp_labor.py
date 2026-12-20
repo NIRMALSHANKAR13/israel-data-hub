@@ -82,7 +82,7 @@ for ym in months_lf:
     emp = round(p * (1.0 - u / 100.0), 1)
     rows_lf.append([ym, p, emp, u])
 write_bilingual(
-    'labour_force',
+    'labor_force',
     ['Month', 'Participation Rate (SA %)', 'Employment Rate (SA %)', 'Unemployment Rate (SA %)'],
     ['חודש', 'שיעור השתתפות בכוח העבודה (מנוכה עונתיות, %)', 'שיעור תעסוקה (מנוכה עונתיות, %)', 'שיעור אבטלה (מנוכה עונתיות, %)'],
     rows_lf
