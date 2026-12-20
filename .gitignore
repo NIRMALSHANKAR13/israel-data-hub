@@ -5,4 +5,5 @@ discover_cbs.py
 explore_demography.py
 inspect_series.py
 inspect_aliyah.py
-cbs_demography_catalog.csv
+cbs_demography_catalog.csvraw/
+raw/
