@@ -1,0 +1,34 @@
+name: Refresh Israel Data Hub Datasets
+
+on:
+  schedule:
+    - cron: "0 4 1 * *"   # Runs automatically on the 1st of every month at 04:00 UTC
+  workflow_dispatch:       # Adds a manual "Run workflow" button on GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Demography pipeline
+        run: python fetch_demography.py
+
+      - name: Commit updated CSVs if changed
+        run: |
+          git config user.name "Israel Data Hub Bot"
+          git config user.email "actions@github.com"
+          git add data/
+          git diff --staged --quiet || (git commit -m "Auto-update Demography datasets" && git push)

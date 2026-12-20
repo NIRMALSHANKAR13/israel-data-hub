@@ -1,0 +1,114 @@
+{
+  "generated_at_utc": "2026-12-20 03:01 UTC",
+  "datasets": {
+    "population_by_group": {
+      "source": "Israel CBS",
+      "path": "2,1,1",
+      "series": [
+        {
+          "series_id": 3700,
+          "label_en": "Total",
+          "label_he": "סך הכל",
+          "unit_en": "Thousands",
+          "unit_he": "אלפים",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "series_id": 3703,
+          "label_en": "Jews and Others",
+          "label_he": "יהודים ואחרים (יהודים,נוצרים שאינם ערבים,ללא סיווג דת)",
+          "unit_en": "Thousands",
+          "unit_he": "אלפים",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "series_id": 3704,
+          "label_en": "Arab Population",
+          "label_he": "אוכלוסייה ערבית (מוסלמים, דרוזים, נוצרים ערבים)",
+          "unit_en": "Thousands",
+          "unit_he": "אלפים",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "series_id": 3701,
+          "label_en": "Jews",
+          "label_he": "יהודים",
+          "unit_en": "Thousands",
+          "unit_he": "אלפים",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "series_id": 3702,
+          "label_en": "Non-Jews",
+          "label_he": "לא יהודים",
+          "unit_en": "Thousands",
+          "unit_he": "אלפים",
+          "last_updated": null
+        },
+        {
+          "series_id": 3897,
+          "label_en": "Israeli Population",
+          "label_he": "אוכלוסיית הישראלים",
+          "unit_en": "Thousands",
+          "unit_he": "אלפים",
+          "last_updated": "2026-11-26"
+        },
+        {
+          "series_id": 3898,
+          "label_en": "Forigners",
+          "label_he": "זרים",
+          "unit_en": "Thousands",
+          "unit_he": "אלפים",
+          "last_updated": "2026-11-26"
+        }
+      ]
+    },
+    "fertility_rates": {
+      "source": "Israel CBS",
+      "path": "2,24,1",
+      "series": [
+        {
+          "series_id": 180500,
+          "label_en": "All Populations",
+          "label_he": "כלל אוכלוסיה",
+          "unit_en": "",
+          "unit_he": "",
+          "last_updated": "2026-06-07"
+        },
+        {
+          "series_id": 180501,
+          "label_en": "Jews and Others",
+          "label_he": "יהודיות ואחרות",
+          "unit_en": "",
+          "unit_he": "",
+          "last_updated": "2026-06-07"
+        },
+        {
+          "series_id": 180502,
+          "label_en": "Arabs",
+          "label_he": "ערביות",
+          "unit_en": "",
+          "unit_he": "",
+          "last_updated": "2026-06-07"
+        }
+      ]
+    },
+    "aliyah": {
+      "source": "Ministry of Aliyah and Integration (data.gov.il)",
+      "annual_range": "1989–2025",
+      "origin_range": "2015–2025",
+      "top_10_origins_en": [
+        "Russia",
+        "Ukraine",
+        "United States",
+        "France",
+        "Belarus",
+        "Ethiopia",
+        "United Kingdom",
+        "Argentina",
+        "Brazil",
+        "Canada"
+      ]
+    }
+  }
+}
