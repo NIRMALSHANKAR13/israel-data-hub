@@ -27,8 +27,8 @@
     },
     {
       "id": "explore_trade_sectors",
-      "title_en": "Foreign Trade by Product Sector (HS)",
-      "title_he": "סחר חוץ לפי ענף מוצר (HS)",
+      "title_en": "Foreign Trade by Product Sector & HS Hierarchy",
+      "title_he": "סחר חוץ לפי ענף והיררכיית HS",
       "subtitle_en": "What Israel exports and imports across 17 standardized Harmonized System (HS) sectors (USD Millions).",
       "subtitle_he": "מה ישראל מייצאת ומייבאת ב-17 ענפי סחורות מרכזיים (מיליוני דולר).",
       "span": "2015–2025",
@@ -47,7 +47,8 @@
       "unit_prefix_he": "$",
       "unit_he": "מיליון",
       "default_top_n": 10,
-      "chronological_asc": false
+      "chronological_asc": false,
+      "hs_tree_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_hs_tree.json"
     },
     {
       "id": "explore_aliyah_origin",
@@ -172,54 +173,6 @@
       "unit_en": "",
       "unit_prefix_he": "",
       "unit_he": "",
-      "default_top_n": 15,
-      "chronological_asc": false
-    },
-    {
-      "id": "explore_trade_hs2",
-      "title_en": "Foreign Trade by HS-2 Chapter (Hierarchy)",
-      "title_he": "סחר חוץ לפי פרק HS (היררכיה)",
-      "subtitle_en": "All 2-digit Harmonized System chapters tagged with [HS XX] and grouped by broad sector.",
-      "subtitle_he": "כל פרקי הסיווג הדו-ספרתיים עם תגית [HS XX] וקיבוץ לענפים.",
-      "span": "2021–2025",
-      "source_en": "UN Comtrade (HS-2)",
-      "source_he": "UN Comtrade (HS-2)",
-      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_hs2_en.csv",
-      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_hs2_he.csv",
-      "time_col": 0,
-      "filter_col": 1,
-      "category_col": 2,
-      "value_cols": [
-        3
-      ],
-      "unit_prefix_en": "$",
-      "unit_en": "M",
-      "unit_prefix_he": "$",
-      "unit_he": "מיליון",
-      "default_top_n": 15,
-      "chronological_asc": false
-    },
-    {
-      "id": "explore_trade_hs4",
-      "title_en": "Top HS-4 Product Headings (Drill-Down)",
-      "title_he": "סעיפי מוצר מובילים HS-4 (ירידה לפרטים)",
-      "subtitle_en": "4-digit product codes ([HS XXXX]) filtered by flow and parent HS-2 chapter.",
-      "subtitle_he": "קודי מוצר בני 4 ספרות ([HS XXXX]) בסינון לפי זרם ופרק HS.",
-      "span": "2021–2025",
-      "source_en": "UN Comtrade (HS-4)",
-      "source_he": "UN Comtrade (HS-4)",
-      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_hs4_en.csv",
-      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_hs4_he.csv",
-      "time_col": 0,
-      "filter_col": 1,
-      "category_col": 2,
-      "value_cols": [
-        3
-      ],
-      "unit_prefix_en": "$",
-      "unit_en": "M",
-      "unit_prefix_he": "$",
-      "unit_he": "מיליון",
       "default_top_n": 15,
       "chronological_asc": false
     }
