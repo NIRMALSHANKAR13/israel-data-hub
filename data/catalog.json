@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "domains": {
     "demographics": {
       "en": "Demographics & Migration",
@@ -2843,6 +2843,93 @@
           "col": 3,
           "en": "Tourism Receipts (USD Billions)",
           "he": "הכנסות מתיירות נכנסת (מיליארדי $)"
+        }
+      ]
+    },
+    {
+      "id": "lab_boi_fx_major_monthly",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2000-01–2026-12",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_fx_major_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_fx_major_monthly_he.csv",
+      "title_en": "Major Exchange Rates vs. Shekel (USD, EUR, GBP)",
+      "title_he": "שערי חליפין מרכזיים מול השקל (דולר, אירו, ליש\"ט)",
+      "source_en": "Bank of Israel (BOI SDMX)",
+      "source_he": "בנק ישראל (BOI)",
+      "series": [
+        {
+          "col": 1,
+          "en": "USD/ILS Rate",
+          "he": "שער דולר/שקל (USD)"
+        },
+        {
+          "col": 2,
+          "en": "EUR/ILS Rate",
+          "he": "שער אירו/שקל (EUR)"
+        },
+        {
+          "col": 3,
+          "en": "GBP/ILS Rate",
+          "he": "שער ליש\"ט/שקל (GBP)"
+        }
+      ]
+    },
+    {
+      "id": "lab_boi_monetary_monthly",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2000-01–2026-09",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_monetary_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_monetary_monthly_he.csv",
+      "title_en": "Monetary Aggregates & Money Supply (Monthly)",
+      "title_he": "מצרפים מוניטריים והיצע הכסף (חודשי)",
+      "source_en": "Bank of Israel (BOI SDMX)",
+      "source_he": "בנק ישראל (BOI)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Monetary Aggregate (MAG_ACC_BIN2800012_S_F_MS)",
+          "he": "מצרף מוניטרי (MAG_ACC_BIN2800012_S_F_MS)"
+        },
+        {
+          "col": 2,
+          "en": "Monetary Aggregate (MAG_ACC_BNK1002001_S_F_MS)",
+          "he": "מצרף מוניטרי (MAG_ACC_BNK1002001_S_F_MS)"
+        },
+        {
+          "col": 3,
+          "en": "Monetary Aggregate (MAG_ACC_BNK2600067_S_B_MA)",
+          "he": "מצרף מוניטרי (MAG_ACC_BNK2600067_S_B_MA)"
+        }
+      ]
+    },
+    {
+      "id": "lab_knesset_bills_odata",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K1–K25 (25 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_knesset_bills_odata_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_knesset_bills_odata_he.csv",
+      "title_en": "Bills Tabled & Legislative Continuity (OData)",
+      "title_he": "הצעות חוק ורציפות חקיקתית (OData)",
+      "source_en": "The Knesset (OData v4 API)",
+      "source_he": "הכנסת (ממשק OData)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Bills Tabled",
+          "he": "סה\"כ הצעות חוק שהוגשו"
+        },
+        {
+          "col": 2,
+          "en": "Continuation Bills",
+          "he": "הצעות חוק ברציפות"
+        },
+        {
+          "col": 3,
+          "en": "Continuation Share (%)",
+          "he": "שיעור רציפות (%)"
         }
       ]
     }
