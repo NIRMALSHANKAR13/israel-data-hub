@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.2",
   "domains": {
     "demographics": {
       "en": "Demographics & Migration",
@@ -20,6 +20,18 @@
     "culture": {
       "en": "Culture, Housing & Localities",
       "he": "תרבות, דיור ויישובים"
+    },
+    "defense": {
+      "en": "Defense & Security",
+      "he": "ביטחון והגנה"
+    },
+    "innovation": {
+      "en": "Innovation & Digital",
+      "he": "חדשנות ודיגיטל"
+    },
+    "climate": {
+      "en": "Energy, Climate & Resources",
+      "he": "אנרגיה, אקלים ומשאבים"
     }
   },
   "presets": [
@@ -77,6 +89,28 @@
       "dsB": "large_cities_wellbeing",
       "colB": 2,
       "view": "scatter"
+    },
+    {
+      "id": "defense-gdp",
+      "en": "Defense Spending vs. GDP Growth",
+      "he": "הוצאות ביטחון מול צמיחת התמ\"ג",
+      "axis": "YEAR",
+      "dsA": "wb_defense_security",
+      "colA": 1,
+      "dsB": "gdp_growth",
+      "colB": 1,
+      "view": "dual"
+    },
+    {
+      "id": "rd-hightech-exports",
+      "en": "R&D (% GDP) vs. High-Tech Exports",
+      "he": "מו\"פ (% תמ\"ג) מול יצוא היי-טק",
+      "axis": "YEAR",
+      "dsA": "wb_innovation_patents",
+      "colA": 1,
+      "dsB": "wb_innovation_patents",
+      "colB": 2,
+      "view": "dual"
     }
   ],
   "datasets": [
@@ -2044,6 +2078,771 @@
           "col": 4,
           "en": "Wasted Votes (Millions)",
           "he": "קולות אבודים (מיליונים)"
+        }
+      ]
+    },
+    {
+      "id": "lab_boi_rate_fx_annual",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "2000–2026",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_rate_fx_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_rate_fx_annual_he.csv",
+      "title_en": "BOI Policy Rate & USD/ILS (Annual Avg.)",
+      "title_he": "ריבית בנק ישראל ושער הדולר (ממוצע שנתי)",
+      "source_en": "Bank of Israel (BOI)",
+      "source_he": "בנק ישראל",
+      "series": [
+        {
+          "col": 1,
+          "en": "BOI Policy Rate (%)",
+          "he": "ריבית בנק ישראל (%)"
+        },
+        {
+          "col": 2,
+          "en": "USD/ILS Exchange Rate",
+          "he": "שער חליפין דולר/שקל"
+        }
+      ]
+    },
+    {
+      "id": "lab_cpi_inflation_annual",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "2000–2026",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cpi_inflation_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cpi_inflation_annual_he.csv",
+      "title_en": "CPI Inflation (Annual Avg. YoY %)",
+      "title_he": "אינפלציה ומדד המחירים (ממוצע שנתי %)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "Headline CPI (YoY %)",
+          "he": "מדד המחירים לצרכן - כללי (% שנתי)"
+        },
+        {
+          "col": 2,
+          "en": "Food (YoY %)",
+          "he": "מזון (% שנתי)"
+        },
+        {
+          "col": 3,
+          "en": "Housing (YoY %)",
+          "he": "דיור (% שנתי)"
+        },
+        {
+          "col": 4,
+          "en": "Rent (YoY %)",
+          "he": "שכר דירה (% שנתי)"
+        }
+      ]
+    },
+    {
+      "id": "lab_budget_execution_annual",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "2015–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_budget_execution_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_budget_execution_annual_he.csv",
+      "title_en": "State Budget Execution (Annual Total)",
+      "title_he": "ביצוע תקציב המדינה (סיכום שנתי)",
+      "source_en": "Ministry of Finance",
+      "source_he": "משרד האוצר",
+      "series": [
+        {
+          "col": 1,
+          "en": "Domestic Receipts (NIS M)",
+          "he": "הכנסות מקומיות (מיליוני ש\"ח)"
+        },
+        {
+          "col": 2,
+          "en": "Domestic Expenditure (NIS M)",
+          "he": "הוצאות מקומיות (מיליוני ש\"ח)"
+        },
+        {
+          "col": 3,
+          "en": "Domestic Balance (NIS M)",
+          "he": "מאזן תקציבי מקומי (מיליוני ש\"ח)"
+        },
+        {
+          "col": 4,
+          "en": "Tax Revenue (NIS M)",
+          "he": "הכנסות ממסים (מיליוני ש\"ח)"
+        }
+      ]
+    },
+    {
+      "id": "lab_hightech_jobs_annual",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "2012–2026",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_hightech_jobs_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_hightech_jobs_annual_he.csv",
+      "title_en": "High-Tech Employee Jobs (Annual Avg.)",
+      "title_he": "משרות שכיר בהיי-טק (ממוצע שנתי)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "High-Tech Employee Jobs (Thousands)",
+          "he": "משרות שכיר בהייטק (אלפים)"
+        }
+      ]
+    },
+    {
+      "id": "lab_wages_hightech_annual",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "2012–2026",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_wages_hightech_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_wages_hightech_annual_he.csv",
+      "title_en": "Average Wages: High-Tech vs. Economy (Annual)",
+      "title_he": "שכר ממוצע: היי-טק מול המשק (שנתי)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "High-Tech Sector (Nominal NIS)",
+          "he": "ענף ההייטק (שכר ממוצע נומינלי, ש\"ח)"
+        },
+        {
+          "col": 2,
+          "en": "Total Economy (Nominal NIS)",
+          "he": "כלל המשק (שכר ממוצע נומינלי, ש\"ח)"
+        },
+        {
+          "col": 3,
+          "en": "Total Economy (Real / Fixed Prices NIS)",
+          "he": "כלל המשק (שכר ממוצע ריאלי, ש\"ח)"
+        }
+      ]
+    },
+    {
+      "id": "lab_job_vacancies_annual",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "2010–2026",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_job_vacancies_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_job_vacancies_annual_he.csv",
+      "title_en": "Job Vacancies & Unemployment (Annual Avg.)",
+      "title_he": "משרות פנויות ואבטלה (ממוצע שנתי)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "Whole Economy Vacancy Rate (SA %)",
+          "he": "שיעור משרות פנויות - כלל המשק (%)"
+        },
+        {
+          "col": 2,
+          "en": "High-Tech Services Vacancy Rate (SA %)",
+          "he": "שיעור משרות פנויות - שירותי הייטק (%)"
+        },
+        {
+          "col": 3,
+          "en": "Unemployment Rate (SA %)",
+          "he": "שיעור אבטלה (%)"
+        }
+      ]
+    },
+    {
+      "id": "lab_trade_balance_annual",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "1995–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_trade_balance_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_trade_balance_annual_he.csv",
+      "title_en": "Foreign Trade Balance — Goods (Annual Total)",
+      "title_he": "מאזן סחר חוץ — סחורות (סיכום שנתי)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "Goods Imports ($M)",
+          "he": "יבוא סחורות (מיליוני $)"
+        },
+        {
+          "col": 2,
+          "en": "Goods Exports ($M)",
+          "he": "יצוא סחורות (מיליוני $)"
+        },
+        {
+          "col": 3,
+          "en": "Trade Deficit ($M)",
+          "he": "גירעון סחר (מיליוני $)"
+        }
+      ]
+    },
+    {
+      "id": "lab_private_debt_annual",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "2005–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_private_debt_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_private_debt_annual_he.csv",
+      "title_en": "Business & Household Debt (Annual Avg.)",
+      "title_he": "חוב המגזר העסקי ומשקי הבית (ממוצע שנתי)",
+      "source_en": "Bank of Israel (BOI)",
+      "source_he": "בנק ישראל",
+      "series": [
+        {
+          "col": 1,
+          "en": "Business Sector Debt (NIS B)",
+          "he": "חוב המגזר העסקי (מיליארדי ש\"ח)"
+        },
+        {
+          "col": 2,
+          "en": "Household Debt Total (NIS B)",
+          "he": "חוב משקי הבית - סה\"כ (מיליארדי ש\"ח)"
+        },
+        {
+          "col": 3,
+          "en": "Household Housing Debt (NIS B)",
+          "he": "חוב משקי הבית לדיור (מיליארדי ש\"ח)"
+        },
+        {
+          "col": 4,
+          "en": "Household Non-Housing Debt (NIS B)",
+          "he": "חוב משקי הבית שלא לדיור (מיליארדי ש\"ח)"
+        }
+      ]
+    },
+    {
+      "id": "lab_housing_prices_annual",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "2000–2026",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_housing_prices_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_housing_prices_annual_he.csv",
+      "title_en": "Housing Prices & Rent YoY (Annual Avg.)",
+      "title_he": "מחירי דירות ושכירות (ממוצע שנתי %)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "Dwelling Prices (YoY %)",
+          "he": "מחירי דירות (% שנתי)"
+        },
+        {
+          "col": 2,
+          "en": "Rent (YoY %)",
+          "he": "שכר דירה (% שנתי)"
+        },
+        {
+          "col": 3,
+          "en": "Headline CPI (YoY %)",
+          "he": "מדד המחירים לצרכן - כללי (% שנתי)"
+        }
+      ]
+    },
+    {
+      "id": "lab_dwellings_stage_annual",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "2019–2026",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_dwellings_stage_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_dwellings_stage_annual_he.csv",
+      "title_en": "Dwellings Pipeline Index (Annual Avg.)",
+      "title_he": "מדד שלבי בנייה (ממוצע שנתי)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "Permits Issued (2015=100)",
+          "he": "היתרי בנייה (2015=100)"
+        },
+        {
+          "col": 2,
+          "en": "Dwellings Begun (2015=100)",
+          "he": "התחלות בנייה (2015=100)"
+        },
+        {
+          "col": 3,
+          "en": "Dwellings Completed (2015=100)",
+          "he": "גמר בנייה (2015=100)"
+        }
+      ]
+    },
+    {
+      "id": "lab_inbound_tourism_annual",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "2019–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_inbound_tourism_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_inbound_tourism_annual_he.csv",
+      "title_en": "Inbound Tourism Visitors (Annual Total)",
+      "title_he": "תיירות נכנסת (סיכום שנתי)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Visitors (Thousands)",
+          "he": "סה\"כ כניסות מבקרים (אלפים)"
+        },
+        {
+          "col": 2,
+          "en": "Tourists (Thousands)",
+          "he": "תיירים (אלפים)"
+        },
+        {
+          "col": 3,
+          "en": "Day Visitors (Thousands)",
+          "he": "מבקרי יום (אלפים)"
+        },
+        {
+          "col": 4,
+          "en": "Arrivals by Air (Thousands)",
+          "he": "כניסות דרך האוויר (אלפים)"
+        }
+      ]
+    },
+    {
+      "id": "lab_israeli_departures_annual",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "2019–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_israeli_departures_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_israeli_departures_annual_he.csv",
+      "title_en": "Israeli Departures Abroad (Annual Total)",
+      "title_he": "יציאות ישראלים לחו\"ל (סיכום שנתי)",
+      "source_en": "Israel CBS",
+      "source_he": "למ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "Israeli Departures (Thousands)",
+          "he": "יציאות ישראלים לחו\"ל (אלפים)"
+        },
+        {
+          "col": 2,
+          "en": "Israeli Returns (Thousands)",
+          "he": "חזרות ישראלים מחו\"ל (אלפים)"
+        },
+        {
+          "col": 3,
+          "en": "Departures Seasonally Adj. (Thousands)",
+          "he": "יציאות מנוכות עונתיות (אלפים)"
+        }
+      ]
+    },
+    {
+      "id": "wb_defense_security",
+      "axis": "YEAR",
+      "domain": "defense",
+      "span": "1960–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_defense_security_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_defense_security_he.csv",
+      "title_en": "Defense Expenditure & Armed Forces",
+      "title_he": "הוצאות ביטחון וכוחות מזוינים",
+      "source_en": "World Bank / SIPRI",
+      "source_he": "הבנק העולמי / SIPRI",
+      "series": [
+        {
+          "col": 1,
+          "en": "Military Expenditure (% of GDP)",
+          "he": "הוצאות ביטחון (% תמ\"ג)"
+        },
+        {
+          "col": 2,
+          "en": "Military Expenditure (USD Billions)",
+          "he": "הוצאות ביטחון (מיליארדי $)"
+        },
+        {
+          "col": 3,
+          "en": "Military Share of Gov. Spending (%)",
+          "he": "חלק הביטחון מהוצאות הממשלה (%)"
+        },
+        {
+          "col": 4,
+          "en": "Armed Forces (% of Labor Force)",
+          "he": "כוחות מזוינים (% מכוח העבודה)"
+        }
+      ]
+    },
+    {
+      "id": "wb_macro_gdp",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "1960–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_macro_gdp_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_macro_gdp_he.csv",
+      "title_en": "Macroeconomic Output & GDP Per Capita",
+      "title_he": "תוצר מאקרו-כלכלי ותמ\"ג לנפש",
+      "source_en": "World Bank / IMF",
+      "source_he": "הבנק העולמי / קרן המטבע",
+      "series": [
+        {
+          "col": 1,
+          "en": "Nominal GDP (USD Billions)",
+          "he": "תמ\"ג נומינלי (מיליארדי $)"
+        },
+        {
+          "col": 2,
+          "en": "GDP Per Capita (Current USD)",
+          "he": "תמ\"ג לנפש (דולר שוטף)"
+        },
+        {
+          "col": 3,
+          "en": "GDP Per Capita (PPP USD)",
+          "he": "תמ\"ג לנפש (שווי כוח קנייה $)"
+        },
+        {
+          "col": 4,
+          "en": "Gross Capital Formation (% of GDP)",
+          "he": "השקעה גולמית (% תמ\"ג)"
+        }
+      ]
+    },
+    {
+      "id": "wb_trade_fdi",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "1970–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_trade_fdi_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_trade_fdi_he.csv",
+      "title_en": "Trade Openness & Foreign Direct Investment",
+      "title_he": "פתיחות סחר והשקעות זרות ישירות",
+      "source_en": "World Bank / IMF",
+      "source_he": "הבנק העולמי / קרן המטבע",
+      "series": [
+        {
+          "col": 1,
+          "en": "Trade Openness (% of GDP)",
+          "he": "פתיחות סחר (% תמ\"ג)"
+        },
+        {
+          "col": 2,
+          "en": "Exports of Goods & Services (% GDP)",
+          "he": "יצוא סחורות ושירותים (% תמ\"ג)"
+        },
+        {
+          "col": 3,
+          "en": "Imports of Goods & Services (% GDP)",
+          "he": "יבוא סחורות ושירותים (% תמ\"ג)"
+        },
+        {
+          "col": 4,
+          "en": "FDI Net Inflows (% of GDP)",
+          "he": "השקעות זרות נכנסות (% תמ\"ג)"
+        }
+      ]
+    },
+    {
+      "id": "wb_reserves_current_account",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "1960–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_reserves_current_account_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_reserves_current_account_he.csv",
+      "title_en": "FX Reserves & Current Account Balance",
+      "title_he": "יתרות מט\"ח והחשבון השוטף",
+      "source_en": "World Bank / IMF",
+      "source_he": "הבנק העולמי / קרן המטבע",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Reserves incl. Gold (USD B)",
+          "he": "יתרות מט\"ח כולל זהב (מיליארדי $)"
+        },
+        {
+          "col": 2,
+          "en": "Current Account Balance (% of GDP)",
+          "he": "מאזן החשבון השוטף (% תמ\"ג)"
+        },
+        {
+          "col": 3,
+          "en": "Central Gov. Debt (% of GDP)",
+          "he": "חוב ממשלתי (% תמ\"ג)"
+        }
+      ]
+    },
+    {
+      "id": "wb_labor_gender",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "1990–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_labor_gender_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_labor_gender_he.csv",
+      "title_en": "Unemployment & Labor Participation (ILO)",
+      "title_he": "אבטלה והשתתפות בכוח העבודה (ILO)",
+      "source_en": "World Bank / ILO",
+      "source_he": "הבנק העולמי / ILO",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Unemployment Rate (%)",
+          "he": "שיעור אבטלה כולל (%)"
+        },
+        {
+          "col": 2,
+          "en": "Youth Unemployment (Ages 15–24, %)",
+          "he": "אבטלת צעירים (גילאי 15–24, %)"
+        },
+        {
+          "col": 3,
+          "en": "Female Labor Participation (%)",
+          "he": "השתתפות נשים בכוח העבודה (%)"
+        },
+        {
+          "col": 4,
+          "en": "Male Labor Participation (%)",
+          "he": "השתתפות גברים בכוח העבודה (%)"
+        }
+      ]
+    },
+    {
+      "id": "wb_innovation_patents",
+      "axis": "YEAR",
+      "domain": "innovation",
+      "span": "1980–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_innovation_patents_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_innovation_patents_he.csv",
+      "title_en": "R&D Intensity, High-Tech Exports & Patents",
+      "title_he": "מו\"פ, יצוא היי-טק, מאמרים ופטנטים",
+      "source_en": "World Bank / UNESCO / WIPO",
+      "source_he": "הבנק העולמי / אונסק\"ו / WIPO",
+      "series": [
+        {
+          "col": 1,
+          "en": "R&D Expenditure (% of GDP)",
+          "he": "הוצאה למו\"פ (% תמ\"ג)"
+        },
+        {
+          "col": 2,
+          "en": "High-Tech Share of Mfg. Exports (%)",
+          "he": "חלק ההיי-טק ביצוא התעשייתי (%)"
+        },
+        {
+          "col": 3,
+          "en": "Scientific & Technical Articles",
+          "he": "מאמרים מדעיים וטכנולוגיים"
+        },
+        {
+          "col": 4,
+          "en": "Resident Patent Applications",
+          "he": "בקשות פטנט (תושבים)"
+        }
+      ]
+    },
+    {
+      "id": "wb_digital_connectivity",
+      "axis": "YEAR",
+      "domain": "innovation",
+      "span": "1990–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_digital_connectivity_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_digital_connectivity_he.csv",
+      "title_en": "Internet, Broadband & Mobile Adoption",
+      "title_he": "אינטרנט, פס רחב וסלולר",
+      "source_en": "World Bank / ITU",
+      "source_he": "הבנק העולמי / ITU",
+      "series": [
+        {
+          "col": 1,
+          "en": "Internet Users (% of Population)",
+          "he": "משתמשי אינטרנט (% מהאוכלוסייה)"
+        },
+        {
+          "col": 2,
+          "en": "Fixed Broadband (per 100 People)",
+          "he": "פס רחב קווי (ל-100 תושבים)"
+        },
+        {
+          "col": 3,
+          "en": "Mobile Subscriptions (per 100 People)",
+          "he": "מנויי סלולר (ל-100 תושבים)"
+        }
+      ]
+    },
+    {
+      "id": "wb_education_human_capital",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "1973–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_education_human_capital_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_education_human_capital_he.csv",
+      "title_en": "Education Spending & Tertiary Enrollment",
+      "title_he": "הוצאה לחינוך והרשמה להשכלה גבוהה",
+      "source_en": "World Bank / UNESCO",
+      "source_he": "הבנק העולמי / אונסק\"ו",
+      "series": [
+        {
+          "col": 1,
+          "en": "Gov. Education Spending (% of GDP)",
+          "he": "הוצאה ציבורית לחינוך (% תמ\"ג)"
+        },
+        {
+          "col": 2,
+          "en": "Tertiary Enrollment (Gross %)",
+          "he": "שיעור הרשמה להשכלה גבוהה (%)"
+        }
+      ]
+    },
+    {
+      "id": "wb_health_capacity",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "1960–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_health_capacity_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_health_capacity_he.csv",
+      "title_en": "Healthcare Spending, Physicians & Beds",
+      "title_he": "הוצאה לבריאות, רופאים ומיטות אשפוז",
+      "source_en": "World Bank / WHO",
+      "source_he": "הבנק העולמי / ארגון הבריאות העולמי",
+      "series": [
+        {
+          "col": 1,
+          "en": "Health Expenditure Per Capita (USD)",
+          "he": "הוצאה לבריאות לנפש (דולר)"
+        },
+        {
+          "col": 2,
+          "en": "Physicians (per 1,000 People)",
+          "he": "רופאים (ל-1,000 תושבים)"
+        },
+        {
+          "col": 3,
+          "en": "Hospital Beds (per 1,000 People)",
+          "he": "מיטות אשפוז (ל-1,000 תושבים)"
+        },
+        {
+          "col": 4,
+          "en": "Under-5 Mortality (per 1,000 Births)",
+          "he": "תמותת ילדים מתחת לגיל 5 (ל-1,000)"
+        }
+      ]
+    },
+    {
+      "id": "wb_inequality_income",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "1979–2022",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_inequality_income_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_inequality_income_he.csv",
+      "title_en": "Income Inequality & Distribution (Gini)",
+      "title_he": "אי-שוויון בהכנסות ומדד ג׳יני",
+      "source_en": "World Bank (PIP / LIS)",
+      "source_he": "הבנק העולמי (PIP / LIS)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Gini Index (0–100)",
+          "he": "מדד ג׳יני (0–100)"
+        },
+        {
+          "col": 2,
+          "en": "Income Share: Top 10% (%)",
+          "he": "חלק העשירון העליון בהכנסה (%)"
+        },
+        {
+          "col": 3,
+          "en": "Income Share: Bottom 10% (%)",
+          "he": "חלק העשירון התחתון בהכנסה (%)"
+        }
+      ]
+    },
+    {
+      "id": "wb_energy_climate",
+      "axis": "YEAR",
+      "domain": "climate",
+      "span": "1970–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_energy_climate_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_energy_climate_he.csv",
+      "title_en": "CO₂ Emissions, Electricity & Renewables",
+      "title_he": "פליטות פחמן, חשמל ואנרגיה מתחדשת",
+      "source_en": "World Bank / IEA / EDGAR",
+      "source_he": "הבנק העולמי / IEA / EDGAR",
+      "series": [
+        {
+          "col": 1,
+          "en": "CO₂ Emissions Per Capita (Metric Tons)",
+          "he": "פליטות CO₂ לנפש (טון)"
+        },
+        {
+          "col": 2,
+          "en": "Renewable Energy (% Total Consumption)",
+          "he": "אנרגיה מתחדשת (% מהצריכה)"
+        },
+        {
+          "col": 3,
+          "en": "Electricity Consumption (kWh/Capita)",
+          "he": "צריכת חשמל לנפש (קוט\"ש)"
+        },
+        {
+          "col": 4,
+          "en": "Energy Use (kg Oil Equiv./Capita)",
+          "he": "צריכת אנרגיה לנפש (ק\"ג שווה-ערך נפט)"
+        }
+      ]
+    },
+    {
+      "id": "wb_demographics_structure",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "1960–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_demographics_structure_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_demographics_structure_he.csv",
+      "title_en": "Urbanization & Age Structure (1960–2024)",
+      "title_he": "עיור ומבנה גילאים (1960–2024)",
+      "source_en": "World Bank / UN Population Division",
+      "source_he": "הבנק העולמי / האו\"ם",
+      "series": [
+        {
+          "col": 1,
+          "en": "Urban Population (% of Total)",
+          "he": "אוכלוסייה עירונית (%)"
+        },
+        {
+          "col": 2,
+          "en": "Age Dependency Ratio (%)",
+          "he": "יחס תלות גילאית (%)"
+        },
+        {
+          "col": 3,
+          "en": "Population Ages 65+ (%)",
+          "he": "אוכלוסייה בגיל 65+ (%)"
+        },
+        {
+          "col": 4,
+          "en": "Population Ages 0–14 (%)",
+          "he": "אוכלוסייה בגיל 0–14 (%)"
+        }
+      ]
+    },
+    {
+      "id": "wb_aviation_tourism",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "1970–2023",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_aviation_tourism_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_aviation_tourism_he.csv",
+      "title_en": "Air Transport & Tourism Receipts",
+      "title_he": "תובלה אווירית והכנסות מתיירות",
+      "source_en": "World Bank / ICAO / UNWTO",
+      "source_he": "הבנק העולמי / ICAO / UNWTO",
+      "series": [
+        {
+          "col": 1,
+          "en": "Air Transport Passengers (Millions)",
+          "he": "נוסעים בתובלה אווירית (מיליונים)"
+        },
+        {
+          "col": 2,
+          "en": "Carrier Departures (Thousands)",
+          "he": "המראות טיסות סדירות (אלפים)"
+        },
+        {
+          "col": 3,
+          "en": "Tourism Receipts (USD Billions)",
+          "he": "הכנסות מתיירות נכנסת (מיליארדי $)"
         }
       ]
     }
