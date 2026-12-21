@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "datasets": [
     {
       "id": "explore_trade_partners",
@@ -91,6 +91,82 @@
         2,
         3,
         4
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "",
+      "unit_prefix_he": "",
+      "unit_he": "",
+      "default_top_n": 15,
+      "chronological_asc": false
+    },
+    {
+      "id": "explore_gov_expenditure",
+      "title_en": "General Government Expenditure by Function (COFOG)",
+      "title_he": "הוצאות המגזר הממשלתי לפי מטרה (COFOG)",
+      "subtitle_en": "Annual public spending across Defense, Education, Health, Social Protection, and Economic Affairs (NIS Millions).",
+      "subtitle_he": "הוצאה ציבורית שנתית לפי תחומים: ביטחון, חינוך, בריאות, רווחה ועניינים כלכליים (מיליוני ש\"ח).",
+      "span": "2018–2025",
+      "source_en": "Israel Central Bureau of Statistics (CBS, ST25-01)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס, לוח 25.1)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_gov_expenditure_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_gov_expenditure_he.csv",
+      "time_col": 0,
+      "filter_col": null,
+      "category_col": 1,
+      "value_cols": [
+        2
+      ],
+      "unit_prefix_en": "₪",
+      "unit_en": "M",
+      "unit_prefix_he": "₪",
+      "unit_he": "מיליון",
+      "default_top_n": 10,
+      "chronological_asc": false
+    },
+    {
+      "id": "explore_tourism_citizenship",
+      "title_en": "Inbound Tourism by Country of Citizenship",
+      "title_he": "תיירות נכנסת לישראל לפי ארץ אזרחות",
+      "subtitle_en": "Top 30 visitor source countries (Thousands of tourist arrivals).",
+      "subtitle_he": "30 ארצות המקור המובילות של תיירים נכנסים לישראל (אלפים).",
+      "span": "2022–2026",
+      "source_en": "Israel Central Bureau of Statistics (CBS API)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_tourism_citizenship_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_tourism_citizenship_he.csv",
+      "time_col": 0,
+      "filter_col": null,
+      "category_col": 1,
+      "value_cols": [
+        2
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "K",
+      "unit_prefix_he": "",
+      "unit_he": "אלף",
+      "default_top_n": 10,
+      "chronological_asc": false
+    },
+    {
+      "id": "explore_localities_255",
+      "title_en": "All 255 Israeli Local Authorities (Socio-Economic Profile)",
+      "title_he": "כל 255 הרשויות המקומיות בישראל (פרופיל חברתי-כלכלי)",
+      "subtitle_en": "Slice all 255 municipalities and councils by Socio-Economic Cluster (1–10) and Municipal Type across 5 indicators.",
+      "subtitle_he": "פילוח כל 255 העיריות והמועצות לפי אשכול חברתי-כלכלי (1–10) ומעמד מוניציפלי ב-5 מדדים.",
+      "span": "255 Localities",
+      "source_en": "Israel Central Bureau of Statistics (CBS Pub. 1955)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס, פרסום 1955)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_localities_255_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_localities_255_he.csv",
+      "time_col": 0,
+      "filter_col": 1,
+      "category_col": 2,
+      "value_cols": [
+        3,
+        4,
+        5,
+        6,
+        7
       ],
       "unit_prefix_en": "",
       "unit_en": "",
