@@ -1,0 +1,2051 @@
+{
+  "version": "1.0",
+  "domains": {
+    "demographics": {
+      "en": "Demographics & Migration",
+      "he": "דמוגרפיה והגירה"
+    },
+    "economy": {
+      "en": "Economy & Labor",
+      "he": "כלכלה ותעסוקה"
+    },
+    "polity": {
+      "en": "Polity & Elections",
+      "he": "פוליטיקה ובחירות"
+    },
+    "society": {
+      "en": "Society & Institutions",
+      "he": "חברה ומוסדות"
+    },
+    "culture": {
+      "en": "Culture, Housing & Localities",
+      "he": "תרבות, דיור ויישובים"
+    }
+  },
+  "presets": [
+    {
+      "id": "inflation-boi",
+      "en": "Inflation vs. BOI Rate",
+      "he": "אינפלציה מול ריבית בנק ישראל",
+      "axis": "MONTH",
+      "dsA": "cpi_inflation",
+      "colA": 1,
+      "dsB": "boi_rate_fx",
+      "colB": 1,
+      "view": "dual"
+    },
+    {
+      "id": "aliyah-emigration",
+      "en": "Aliyah vs. Emigration",
+      "he": "עלייה מול ירידה (הגירה)",
+      "axis": "YEAR",
+      "dsA": "aliyah_annual",
+      "colA": 1,
+      "dsB": "emigration",
+      "colB": 1,
+      "view": "dual"
+    },
+    {
+      "id": "hightech-housing",
+      "en": "High-Tech Jobs vs. Housing Prices",
+      "he": "משרות היי-טק מול מחירי דירות",
+      "axis": "MONTH",
+      "dsA": "hightech_jobs",
+      "colA": 1,
+      "dsB": "housing_prices",
+      "colB": 1,
+      "view": "dual"
+    },
+    {
+      "id": "turnout-enpp",
+      "en": "Turnout vs. Fragmentation",
+      "he": "שיעור הצבעה מול פיצול (ENPP)",
+      "axis": "KNESSET",
+      "dsA": "voter_turnout",
+      "colA": 1,
+      "dsB": "knesset_fragmentation",
+      "colB": 2,
+      "view": "scatter"
+    },
+    {
+      "id": "city-wealth-housing",
+      "en": "City Wealth vs. Housing Burden",
+      "he": "מדד חברתי-כלכלי מול נטל דיור",
+      "axis": "CITY",
+      "dsA": "major_cities_socioeconomic",
+      "colA": 3,
+      "dsB": "large_cities_wellbeing",
+      "colB": 2,
+      "view": "scatter"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "aliyah_annual",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "1989–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_annual_he.csv",
+      "title_en": "Annual Immigration (Aliyah)",
+      "title_he": "עלייה לישראל (שנתי)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "New Immigrants (Olim)",
+          "he": "עולים חדשים"
+        }
+      ]
+    },
+    {
+      "id": "aliyah_by_origin",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "2015–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_by_origin_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_by_origin_he.csv",
+      "title_en": "Aliyah by Country of Origin",
+      "title_he": "עלייה לפי ארץ מוצא",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Russia",
+          "he": "רוסיה"
+        },
+        {
+          "col": 2,
+          "en": "Ukraine",
+          "he": "אוקראינה"
+        },
+        {
+          "col": 3,
+          "en": "United States",
+          "he": "ארה\"ב"
+        },
+        {
+          "col": 4,
+          "en": "France",
+          "he": "צרפת"
+        },
+        {
+          "col": 5,
+          "en": "Belarus",
+          "he": "בלארוס"
+        },
+        {
+          "col": 6,
+          "en": "Ethiopia",
+          "he": "אתיופיה"
+        },
+        {
+          "col": 7,
+          "en": "United Kingdom",
+          "he": "בריטניה"
+        },
+        {
+          "col": 8,
+          "en": "Argentina",
+          "he": "ארגנטינה"
+        },
+        {
+          "col": 9,
+          "en": "Brazil",
+          "he": "ברזיל"
+        },
+        {
+          "col": 10,
+          "en": "Canada",
+          "he": "קנדה"
+        },
+        {
+          "col": 11,
+          "en": "Other Countries",
+          "he": "ארצות אחרות"
+        },
+        {
+          "col": 12,
+          "en": "Total",
+          "he": "סה\"כ"
+        }
+      ]
+    },
+    {
+      "id": "aliyah_monthly",
+      "axis": "MONTH",
+      "domain": "demographics",
+      "span": "1989-01–2025-12",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_monthly_he.csv",
+      "title_en": "Monthly Immigration (Aliyah)",
+      "title_he": "עלייה לישראל (חודשי)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "New Immigrants (Olim)",
+          "he": "עולים חדשים"
+        }
+      ]
+    },
+    {
+      "id": "boi_rate_fx",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2000-01–2026-12",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/boi_rate_fx_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/boi_rate_fx_he.csv",
+      "title_en": "BOI Policy Rate & USD/ILS Exchange Rate",
+      "title_he": "ריבית בנק ישראל ושער הדולר",
+      "source_en": "Bank of Israel (BOI)",
+      "source_he": "בנק ישראל",
+      "series": [
+        {
+          "col": 1,
+          "en": "BOI Policy Rate (%)",
+          "he": "ריבית בנק ישראל (%)"
+        },
+        {
+          "col": 2,
+          "en": "USD/ILS Exchange Rate",
+          "he": "שער חליפין דולר/שקל"
+        }
+      ]
+    },
+    {
+      "id": "budget_execution_monthly",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2015-01–2026-11",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/budget_execution_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/budget_execution_monthly_he.csv",
+      "title_en": "Monthly State Budget Execution",
+      "title_he": "ביצוע תקציב המדינה (חודשי)",
+      "source_en": "Ministry of Finance",
+      "source_he": "משרד האוצר",
+      "series": [
+        {
+          "col": 1,
+          "en": "Domestic Receipts (NIS M)",
+          "he": "הכנסות מקומיות (מיליוני ש\"ח)"
+        },
+        {
+          "col": 2,
+          "en": "Domestic Expenditure (NIS M)",
+          "he": "הוצאות מקומיות (מיליוני ש\"ח)"
+        },
+        {
+          "col": 3,
+          "en": "Domestic Balance (NIS M)",
+          "he": "מאזן תקציבי מקומי (מיליוני ש\"ח)"
+        },
+        {
+          "col": 4,
+          "en": "Tax Revenue (NIS M)",
+          "he": "הכנסות ממסים (מיליוני ש\"ח)"
+        }
+      ]
+    },
+    {
+      "id": "cinema_tickets_by_district",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "2020–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/cinema_tickets_by_district_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/cinema_tickets_by_district_he.csv",
+      "title_en": "Cinema Tickets Sold by District",
+      "title_he": "מכירת כרטיסי קולנוע לפי מחוז",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (Thousands)",
+          "he": "סה\"כ (אלפים)"
+        },
+        {
+          "col": 2,
+          "en": "Tel Aviv (Thousands)",
+          "he": "מחוז תל אביב (אלפים)"
+        },
+        {
+          "col": 3,
+          "en": "Central (Thousands)",
+          "he": "מחוז המרכז (אלפים)"
+        },
+        {
+          "col": 4,
+          "en": "Haifa (Thousands)",
+          "he": "מחוז חיפה (אלפים)"
+        },
+        {
+          "col": 5,
+          "en": "Jerusalem (Thousands)",
+          "he": "מחוז ירושלים (אלפים)"
+        },
+        {
+          "col": 6,
+          "en": "Southern (Thousands)",
+          "he": "מחוז הדרום (אלפים)"
+        },
+        {
+          "col": 7,
+          "en": "Northern (Thousands)",
+          "he": "מחוז הצפון (אלפים)"
+        }
+      ]
+    },
+    {
+      "id": "construction_area_annual",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "1995–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/construction_area_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/construction_area_annual_he.csv",
+      "title_en": "Construction Area Begun & Completed",
+      "title_he": "שטחי בנייה (התחלות וגמר)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Begun (1000s m²)",
+          "he": "סה\"כ התחלות (אלפי מ\"ר)"
+        },
+        {
+          "col": 2,
+          "en": "Residential Begun (1000s m²)",
+          "he": "מגורים – התחלות (אלפי מ\"ר)"
+        },
+        {
+          "col": 3,
+          "en": "Non-Residential Begun (1000s m²)",
+          "he": "לא למגורים – התחלות (אלפי מ\"ר)"
+        },
+        {
+          "col": 4,
+          "en": "Total Completed (1000s m²)",
+          "he": "סה\"כ גמר בנייה (אלפי מ\"ר)"
+        },
+        {
+          "col": 5,
+          "en": "Residential Completed (1000s m²)",
+          "he": "מגורים – גמר (אלפי מ\"ר)"
+        },
+        {
+          "col": 6,
+          "en": "Non-Residential Completed (1000s m²)",
+          "he": "לא למגורים – גמר (אלפי מ\"ר)"
+        }
+      ]
+    },
+    {
+      "id": "cpi_inflation",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2000-01–2026-11",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/cpi_inflation_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/cpi_inflation_he.csv",
+      "title_en": "CPI Inflation (YoY %)",
+      "title_he": "מדד המחירים לצרכן ואינפלציה (שנתי %)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Headline CPI (YoY %)",
+          "he": "מדד המחירים לצרכן - כללי (% שנתי)"
+        },
+        {
+          "col": 2,
+          "en": "Food (YoY %)",
+          "he": "מזון (% שנתי)"
+        },
+        {
+          "col": 3,
+          "en": "Housing (YoY %)",
+          "he": "דיור (% שנתי)"
+        },
+        {
+          "col": 4,
+          "en": "Rent (YoY %)",
+          "he": "שכר דירה (% שנתי)"
+        }
+      ]
+    },
+    {
+      "id": "culture_expenditure_financing",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "2006–2023",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/culture_expenditure_financing_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/culture_expenditure_financing_he.csv",
+      "title_en": "National Culture Expenditure",
+      "title_he": "הוצאה לאומית לתרבות, בידור וספורט",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Expenditure (NIS M)",
+          "he": "סה\"כ הוצאה (מיליוני ש\"ח)"
+        },
+        {
+          "col": 2,
+          "en": "Households (NIS M)",
+          "he": "משקי בית (מיליוני ש\"ח)"
+        },
+        {
+          "col": 3,
+          "en": "Local Authorities (NIS M)",
+          "he": "רשויות מקומיות (מיליוני ש\"ח)"
+        },
+        {
+          "col": 4,
+          "en": "Central Government (NIS M)",
+          "he": "ממשלה ומוסדות לאומיים (מיליוני ש\"ח)"
+        },
+        {
+          "col": 5,
+          "en": "Non-Profit Institutions (NIS M)",
+          "he": "מלכ\"רים (מיליוני ש\"ח)"
+        }
+      ]
+    },
+    {
+      "id": "divorces_by_religion",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "1995–2023",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/divorces_by_religion_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/divorces_by_religion_he.csv",
+      "title_en": "Divorces by Religious Court",
+      "title_he": "גירושין לפי דת ובית דין",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Divorces",
+          "he": "סה\"כ גירושין"
+        },
+        {
+          "col": 2,
+          "en": "Jewish (Rabbinical Courts)",
+          "he": "יהודים (בתי דין רבניים)"
+        },
+        {
+          "col": 3,
+          "en": "Muslim (Sharia Courts)",
+          "he": "מוסלמים (בתי דין שרעיים)"
+        },
+        {
+          "col": 4,
+          "en": "Christian (Church Courts)",
+          "he": "נוצרים (בתי דין כנסייתיים)"
+        },
+        {
+          "col": 5,
+          "en": "Druze (Druze Courts)",
+          "he": "דרוזים (בתי דין דרוזיים)"
+        }
+      ]
+    },
+    {
+      "id": "dwellings_stage_index",
+      "axis": "MONTH",
+      "domain": "culture",
+      "span": "2018-06–2026-09",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/dwellings_stage_index_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/dwellings_stage_index_he.csv",
+      "title_en": "Dwellings Pipeline Index (Permits/Starts/Completions)",
+      "title_he": "מדד שלבי בנייה (היתרים, התחלות וגמר)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Permits Issued (2015=100)",
+          "he": "היתרי בנייה (2015=100)"
+        },
+        {
+          "col": 2,
+          "en": "Dwellings Begun (2015=100)",
+          "he": "התחלות בנייה (2015=100)"
+        },
+        {
+          "col": 3,
+          "en": "Dwellings Completed (2015=100)",
+          "he": "גמר בנייה (2015=100)"
+        }
+      ]
+    },
+    {
+      "id": "economic_satisfaction_religiosity",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2002–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/economic_satisfaction_religiosity_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/economic_satisfaction_religiosity_he.csv",
+      "title_en": "Economic Satisfaction by Religiosity",
+      "title_he": "שביעות רצון כלכלית לפי דתיות",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (%)",
+          "he": "סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jews (%)",
+          "he": "יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Arabs (%)",
+          "he": "ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Secular Jews (%)",
+          "he": "יהודים חילונים (%)"
+        },
+        {
+          "col": 5,
+          "en": "Traditional Jews (%)",
+          "he": "יהודים מסורתיים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Religious Jews (%)",
+          "he": "יהודים דתיים (%)"
+        },
+        {
+          "col": 7,
+          "en": "Ultra-Orthodox (%)",
+          "he": "חרדים (%)"
+        }
+      ]
+    },
+    {
+      "id": "education_higher_religiosity",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2001–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/education_higher_religiosity_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/education_higher_religiosity_he.csv",
+      "title_en": "Higher Education Attainment by Religiosity",
+      "title_he": "השכלה גבוהה לפי דתיות",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (%)",
+          "he": "סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jews (%)",
+          "he": "יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Arabs (%)",
+          "he": "ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Secular Jews (%)",
+          "he": "יהודים חילונים (%)"
+        },
+        {
+          "col": 5,
+          "en": "Traditional Jews (%)",
+          "he": "יהודים מסורתיים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Religious Jews (%)",
+          "he": "יהודים דתיים (%)"
+        },
+        {
+          "col": 7,
+          "en": "Ultra-Orthodox (%)",
+          "he": "חרדים (%)"
+        }
+      ]
+    },
+    {
+      "id": "emigration_cities",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "2010–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_cities_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_cities_he.csv",
+      "title_en": "Emigration Share by Major City",
+      "title_he": "שיעור יוצאים לפי עיר מגורים",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Tel Aviv-Yafo (%)",
+          "he": "תל אביב-יפו (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jerusalem (%)",
+          "he": "ירושלים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Haifa (%)",
+          "he": "חיפה (%)"
+        },
+        {
+          "col": 4,
+          "en": "Netanya (%)",
+          "he": "נתניה (%)"
+        },
+        {
+          "col": 5,
+          "en": "Bat Yam (%)",
+          "he": "בת ים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Ashdod (%)",
+          "he": "אשדוד (%)"
+        }
+      ]
+    },
+    {
+      "id": "emigration_education",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "2010–2023",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_education_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_education_he.csv",
+      "title_en": "Emigration by Academic Degree",
+      "title_he": "הגירה לפי השכלה אקדמית",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Departing: Academic Degree (%)",
+          "he": "יוצאים: תואר אקדמי (%)"
+        },
+        {
+          "col": 2,
+          "en": "Returning: Academic Degree (%)",
+          "he": "חוזרים: תואר אקדמי (%)"
+        },
+        {
+          "col": 3,
+          "en": "Departing: Bachelor (%)",
+          "he": "יוצאים: תואר ראשון (%)"
+        },
+        {
+          "col": 4,
+          "en": "Departing: Master (%)",
+          "he": "יוצאים: תואר שני (%)"
+        },
+        {
+          "col": 5,
+          "en": "Departing: PhD (%)",
+          "he": "יוצאים: תואר שלישי (%)"
+        }
+      ]
+    },
+    {
+      "id": "emigration",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "2010–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_he.csv",
+      "title_en": "Israeli Emigration & Return Balance",
+      "title_he": "הגירה של ישראלים (יוצאים וחוזרים)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Departing Israelis",
+          "he": "ישראלים יוצאים"
+        },
+        {
+          "col": 2,
+          "en": "Returning Israelis",
+          "he": "ישראלים חוזרים"
+        },
+        {
+          "col": 3,
+          "en": "Net Israeli Balance",
+          "he": "מאזן הגירה (חוזרים פחות יוצאים)"
+        }
+      ]
+    },
+    {
+      "id": "emigration_monthly",
+      "axis": "MONTH",
+      "domain": "demographics",
+      "span": "2010-01–2025-09",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_monthly_he.csv",
+      "title_en": "Monthly Emigration & Returns",
+      "title_he": "הגירה חודשית (יוצאים וחוזרים)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Departing Israelis",
+          "he": "ישראלים יוצאים"
+        },
+        {
+          "col": 2,
+          "en": "Returning Israelis",
+          "he": "ישראלים חוזרים"
+        },
+        {
+          "col": 3,
+          "en": "Net Monthly Balance",
+          "he": "מאזן חודשי"
+        }
+      ]
+    },
+    {
+      "id": "emigration_origin",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "2010–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_origin_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_origin_he.csv",
+      "title_en": "Emigration by Country of Origin",
+      "title_he": "הגירה לפי ארץ לידה ומוצא",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Israel-Born",
+          "he": "ילידי ישראל"
+        },
+        {
+          "col": 2,
+          "en": "Former USSR (Total)",
+          "he": "בריה\"מ לשעבר (סה\"כ)"
+        },
+        {
+          "col": 3,
+          "en": "Russia",
+          "he": "רוסיה"
+        },
+        {
+          "col": 4,
+          "en": "Ukraine",
+          "he": "אוקראינה"
+        },
+        {
+          "col": 5,
+          "en": "United States",
+          "he": "ארצות הברית"
+        },
+        {
+          "col": 6,
+          "en": "France",
+          "he": "צרפת"
+        }
+      ]
+    },
+    {
+      "id": "emigration_retention",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "2010–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_retention_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_retention_he.csv",
+      "title_en": "Emigration by Tenure in Israel",
+      "title_he": "הגירה לפי ותק בישראל",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Israel-Born",
+          "he": "ילידי ישראל"
+        },
+        {
+          "col": 2,
+          "en": "Veteran Foreign-Born (5+ Yrs)",
+          "he": "ילידי חו\"ל ותיקים (5+ שנים)"
+        },
+        {
+          "col": 3,
+          "en": "Recent Olim (Arrived <5 Yrs)",
+          "he": "עולים חדשים (עלו ב-5 השנים האחרונות)"
+        }
+      ]
+    },
+    {
+      "id": "fertility_rates",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "1955–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/fertility_rates_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/fertility_rates_he.csv",
+      "title_en": "Total Fertility Rates by Group",
+      "title_he": "שיעור פריון כולל לפי קבוצת אוכלוסייה",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "All Populations",
+          "he": "כלל אוכלוסיה"
+        },
+        {
+          "col": 2,
+          "en": "Jews and Others",
+          "he": "יהודיות ואחרות"
+        },
+        {
+          "col": 3,
+          "en": "Arabs",
+          "he": "ערביות"
+        }
+      ]
+    },
+    {
+      "id": "fiscal_balance",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "1995–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/fiscal_balance_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/fiscal_balance_he.csv",
+      "title_en": "Fiscal Balance, Spending & Revenue (% GDP)",
+      "title_he": "מאזן פיסקאלי, הוצאה והכנסות (% תמ\"ג)",
+      "source_en": "CBS & Ministry of Finance",
+      "source_he": "למ\"ס ומשרד האוצר",
+      "series": [
+        {
+          "col": 1,
+          "en": "Gov. Expenditure (% of GDP)",
+          "he": "הוצאות הממשלה (% מהתמ\"ג)"
+        },
+        {
+          "col": 2,
+          "en": "Tax Revenue (% of GDP)",
+          "he": "הכנסות ממסים (% מהתמ\"ג)"
+        },
+        {
+          "col": 3,
+          "en": "Fiscal Balance (% of GDP)",
+          "he": "מאזן תקציבי (% מהתמ\"ג)"
+        }
+      ]
+    },
+    {
+      "id": "gdp_growth",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "1996–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/gdp_growth_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/gdp_growth_he.csv",
+      "title_en": "Real GDP & Per Capita Growth",
+      "title_he": "צמיחת התמ\"ג הריאלי ותמ\"ג לנפש",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Real GDP Growth (%)",
+          "he": "צמיחת תמ\"ג ריאלית (%)"
+        },
+        {
+          "col": 2,
+          "en": "Real GDP Per Capita Growth (%)",
+          "he": "צמיחת תמ\"ג לנפש (%)"
+        },
+        {
+          "col": 3,
+          "en": "Business Sector GDP Growth (%)",
+          "he": "צמיחת תוצר המגזר העסקי (%)"
+        }
+      ]
+    },
+    {
+      "id": "health_expenditure",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2003–2023",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/health_expenditure_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/health_expenditure_he.csv",
+      "title_en": "National Health Expenditure (% GDP)",
+      "title_he": "הוצאה לאומית לבריאות (% תמ\"ג)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Health Expenditure (% of GDP)",
+          "he": "הוצאה לאומית לבריאות (% מהתמ\"ג)"
+        },
+        {
+          "col": 2,
+          "en": "Current Health Exp. (% of Consumption)",
+          "he": "הוצאה שוטפת (% מהצריכה האזרחית)"
+        },
+        {
+          "col": 3,
+          "en": "Health Capital Formation (% of Fixed Investment)",
+          "he": "השקעה בנכסים קבועים בבריאות (%)"
+        }
+      ]
+    },
+    {
+      "id": "hightech_jobs",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2012-01–2026-09",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/hightech_jobs_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/hightech_jobs_he.csv",
+      "title_en": "High-Tech Employee Jobs",
+      "title_he": "משרות שכיר בהיי-טק",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "High-Tech Employee Jobs (Thousands)",
+          "he": "משרות שכיר בהייטק (אלפים)"
+        }
+      ]
+    },
+    {
+      "id": "housing_cost_burden",
+      "axis": "YEAR",
+      "domain": "culture",
+      "span": "2000–2023",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/housing_cost_burden_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/housing_cost_burden_he.csv",
+      "title_en": "Housing Cost Burden by Income Decile",
+      "title_he": "נטל הוצאות דיור לפי עשירון הכנסה",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Households (%)",
+          "he": "סה\"כ משקי בית (%)"
+        },
+        {
+          "col": 2,
+          "en": "Bottom Decile (D1) (%)",
+          "he": "עשירון תחתון (1) (%)"
+        },
+        {
+          "col": 3,
+          "en": "Decile 2 (%)",
+          "he": "עשירון 2 (%)"
+        },
+        {
+          "col": 4,
+          "en": "Decile 3 (%)",
+          "he": "עשירון 3 (%)"
+        },
+        {
+          "col": 5,
+          "en": "Decile 5 (%)",
+          "he": "עשירון 5 (%)"
+        },
+        {
+          "col": 6,
+          "en": "Decile 8 (%)",
+          "he": "עשירון 8 (%)"
+        },
+        {
+          "col": 7,
+          "en": "Top Decile (D10) (%)",
+          "he": "עשירון עליון (10) (%)"
+        }
+      ]
+    },
+    {
+      "id": "housing_prices",
+      "axis": "MONTH",
+      "domain": "culture",
+      "span": "2000-01–2026-09",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/housing_prices_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/housing_prices_he.csv",
+      "title_en": "Housing Prices, Rent & CPI (YoY %)",
+      "title_he": "מחירי דירות, שכירות ומדד המחירים",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Dwelling Prices (YoY %)",
+          "he": "מחירי דירות (% שנתי)"
+        },
+        {
+          "col": 2,
+          "en": "Rent (YoY %)",
+          "he": "שכר דירה (% שנתי)"
+        },
+        {
+          "col": 3,
+          "en": "Headline CPI (YoY %)",
+          "he": "מדד המחירים לצרכן - כללי (% שנתי)"
+        }
+      ]
+    },
+    {
+      "id": "inbound_tourism_monthly",
+      "axis": "MONTH",
+      "domain": "culture",
+      "span": "2018-08–2026-11",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/inbound_tourism_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/inbound_tourism_monthly_he.csv",
+      "title_en": "Inbound Tourism (Monthly Visitors)",
+      "title_he": "תיירות נכנסת (חודשי)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Visitors (Thousands)",
+          "he": "סה\"כ כניסות מבקרים (אלפים)"
+        },
+        {
+          "col": 2,
+          "en": "Tourists (Thousands)",
+          "he": "תיירים (אלפים)"
+        },
+        {
+          "col": 3,
+          "en": "Day Visitors (Thousands)",
+          "he": "מבקרי יום (אלפים)"
+        },
+        {
+          "col": 4,
+          "en": "Arrivals by Air (Thousands)",
+          "he": "כניסות דרך האוויר (אלפים)"
+        }
+      ]
+    },
+    {
+      "id": "israeli_departures_monthly",
+      "axis": "MONTH",
+      "domain": "culture",
+      "span": "2018-08–2026-11",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/israeli_departures_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/israeli_departures_monthly_he.csv",
+      "title_en": "Israeli Departures Abroad (Monthly)",
+      "title_he": "יציאות ישראלים לחו\"ל (חודשי)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Israeli Departures (Thousands)",
+          "he": "יציאות ישראלים לחו\"ל (אלפים)"
+        },
+        {
+          "col": 2,
+          "en": "Israeli Returns (Thousands)",
+          "he": "חזרות ישראלים מחו\"ל (אלפים)"
+        },
+        {
+          "col": 3,
+          "en": "Departures Seasonally Adj. (Thousands)",
+          "he": "יציאות מנוכות עונתיות (אלפים)"
+        }
+      ]
+    },
+    {
+      "id": "job_vacancies",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2009-09–2026-11",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/job_vacancies_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/job_vacancies_he.csv",
+      "title_en": "Job Vacancies & Unemployment Rate",
+      "title_he": "משרות פנויות ושיעור אבטלה",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Whole Economy Vacancy Rate (SA %)",
+          "he": "שיעור משרות פנויות - כלל המשק (%)"
+        },
+        {
+          "col": 2,
+          "en": "High-Tech Services Vacancy Rate (SA %)",
+          "he": "שיעור משרות פנויות - שירותי הייטק (%)"
+        },
+        {
+          "col": 3,
+          "en": "Unemployment Rate (SA %)",
+          "he": "שיעור אבטלה (%)"
+        }
+      ]
+    },
+    {
+      "id": "knesset_fragmentation",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K1–K26 (26 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_fragmentation_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_fragmentation_he.csv",
+      "title_en": "Parliamentary Fragmentation (ENPP)",
+      "title_he": "פיצול פרלמנטרי ומספר מפלגות אפקטיבי",
+      "source_en": "Knesset & IDI",
+      "source_he": "הכנסת והמכון הישראלי לדמוקרטיה",
+      "series": [
+        {
+          "col": 1,
+          "en": "Factions Seated",
+          "he": "סיעות בכנסת"
+        },
+        {
+          "col": 2,
+          "en": "Effective Parties (ENPP)",
+          "he": "מספר מפלגות אפקטיבי (ENPP)"
+        },
+        {
+          "col": 3,
+          "en": "Largest Party Seats",
+          "he": "מנדטים למפלגה הגדולה"
+        },
+        {
+          "col": 4,
+          "en": "Largest Party Share (%)",
+          "he": "שיעור המפלגה הגדולה (%)"
+        }
+      ]
+    },
+    {
+      "id": "knesset_legislation",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K1–K26 (25 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_legislation_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_legislation_he.csv",
+      "title_en": "Knesset Legislative Output (Bills)",
+      "title_he": "תפוקת חקיקה בכנסת (הצעות חוק)",
+      "source_en": "The Knesset",
+      "source_he": "הכנסת",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Bills",
+          "he": "סה\"כ הצעות חוק"
+        },
+        {
+          "col": 2,
+          "en": "Government Bills",
+          "he": "הצעות ממשלתיות"
+        },
+        {
+          "col": 3,
+          "en": "Private Bills",
+          "he": "הצעות פרטיות"
+        },
+        {
+          "col": 4,
+          "en": "Committee Bills",
+          "he": "הצעות ועדה"
+        },
+        {
+          "col": 5,
+          "en": "Laws Enacted (3rd Reading)",
+          "he": "חוקים שאושרו (קריאה שלישית)"
+        }
+      ]
+    },
+    {
+      "id": "knesset_longevity",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K1–K26 (25 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_longevity_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_longevity_he.csv",
+      "title_en": "Knesset Term Longevity",
+      "title_he": "אורך כהונת הכנסת",
+      "source_en": "The Knesset",
+      "source_he": "הכנסת",
+      "series": [
+        {
+          "col": 1,
+          "en": "Term Length (Months)",
+          "he": "אורך הכהונה (חודשים)"
+        },
+        {
+          "col": 2,
+          "en": "Share of 4-Year Mandate (%)",
+          "he": "שיעור מכהונה מלאה של 4 שנים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Term Length (Years)",
+          "he": "אורך הכהונה (שנים)"
+        }
+      ]
+    },
+    {
+      "id": "knesset_women",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K1–K26 (26 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_women_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_women_he.csv",
+      "title_en": "Women Representation in the Knesset",
+      "title_he": "ייצוג נשים בכנסת",
+      "source_en": "The Knesset",
+      "source_he": "הכנסת",
+      "series": [
+        {
+          "col": 1,
+          "en": "Women Elected (Opening Day)",
+          "he": "נשים שנבחרו (יום ההשבעה)"
+        },
+        {
+          "col": 2,
+          "en": "Total Women Served in Term",
+          "he": "סה\"כ נשים שכיהנו בכהונה"
+        },
+        {
+          "col": 3,
+          "en": "Women Share at Opening (%)",
+          "he": "שיעור נשים בהשבעה (%)"
+        },
+        {
+          "col": 4,
+          "en": "Women Share of All Term MKs (%)",
+          "he": "שיעור נשים מכלל הח\"כים (%)"
+        }
+      ]
+    },
+    {
+      "id": "labor_force",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2025-01–2026-10",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/labor_force_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/labor_force_he.csv",
+      "title_en": "Labor Force Participation & Employment",
+      "title_he": "השתתפות בכוח העבודה ותעסוקה",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Participation Rate (SA %)",
+          "he": "שיעור השתתפות בכוח העבודה (מנוכה עונתיות, %)"
+        },
+        {
+          "col": 2,
+          "en": "Employment Rate (SA %)",
+          "he": "שיעור תעסוקה (מנוכה עונתיות, %)"
+        },
+        {
+          "col": 3,
+          "en": "Unemployment Rate (SA %)",
+          "he": "שיעור אבטלה (מנוכה עונתיות, %)"
+        }
+      ]
+    },
+    {
+      "id": "large_cities_wellbeing",
+      "axis": "CITY",
+      "domain": "culture",
+      "span": "19 cities",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/large_cities_wellbeing_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/large_cities_wellbeing_he.csv",
+      "title_en": "19 Major Cities Quality of Life & Housing",
+      "title_he": "איכות חיים ודיור – 19 ערים גדולות",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Employment Rate (%)",
+          "he": "שיעור תעסוקה (%)"
+        },
+        {
+          "col": 2,
+          "en": "Housing Cost Burden ≥30% (%)",
+          "he": "הוצאה לדיור מעל 30% מההכנסה (%)"
+        },
+        {
+          "col": 3,
+          "en": "Neighborhood Satisfaction (%)",
+          "he": "שביעות רצון מאזור המגורים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Public Transit Satisfaction (%)",
+          "he": "שביעות רצון מתחבורה ציבורית (%)"
+        },
+        {
+          "col": 5,
+          "en": "Life Satisfaction (%)",
+          "he": "שביעות רצון מהחיים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Feel Safe After Dark (%)",
+          "he": "תחושת ביטחון בחשיכה (%)"
+        }
+      ]
+    },
+    {
+      "id": "life_expectancy",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "1996–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/life_expectancy_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/life_expectancy_he.csv",
+      "title_en": "Life Expectancy by Sex & Group",
+      "title_he": "תוחלת חיים לפי מין וקבוצת אוכלוסייה",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "All Men (Years)",
+          "he": "כלל הגברים (שנים)"
+        },
+        {
+          "col": 2,
+          "en": "All Women (Years)",
+          "he": "כלל הנשים (שנים)"
+        },
+        {
+          "col": 3,
+          "en": "Jewish Men (Years)",
+          "he": "גברים יהודים (שנים)"
+        },
+        {
+          "col": 4,
+          "en": "Jewish Women (Years)",
+          "he": "נשים יהודיות (שנים)"
+        },
+        {
+          "col": 5,
+          "en": "Arab Men (Years)",
+          "he": "גברים ערבים (שנים)"
+        },
+        {
+          "col": 6,
+          "en": "Arab Women (Years)",
+          "he": "נשים ערביות (שנים)"
+        }
+      ]
+    },
+    {
+      "id": "life_satisfaction_religiosity",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2002–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/life_satisfaction_religiosity_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/life_satisfaction_religiosity_he.csv",
+      "title_en": "Life Satisfaction by Religiosity",
+      "title_he": "שביעות רצון מהחיים לפי דתיות",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (%)",
+          "he": "סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jews (%)",
+          "he": "יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Arabs (%)",
+          "he": "ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Secular Jews (%)",
+          "he": "יהודים חילונים (%)"
+        },
+        {
+          "col": 5,
+          "en": "Traditional Jews (%)",
+          "he": "יהודים מסורתיים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Religious Jews (%)",
+          "he": "יהודים דתיים (%)"
+        },
+        {
+          "col": 7,
+          "en": "Ultra-Orthodox (%)",
+          "he": "חרדים (%)"
+        }
+      ]
+    },
+    {
+      "id": "major_cities_socioeconomic",
+      "axis": "CITY",
+      "domain": "culture",
+      "span": "20 cities",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/major_cities_socioeconomic_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/major_cities_socioeconomic_he.csv",
+      "title_en": "Top 20 Cities Socio-Economic Index",
+      "title_he": "מדד חברתי-כלכלי – 20 הערים הגדולות",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Socio-Economic Cluster (1–10)",
+          "he": "אשכול חברתי-כלכלי (1–10)"
+        },
+        {
+          "col": 2,
+          "en": "National Rank (1–255)",
+          "he": "דירוג ארצי (1–255)"
+        },
+        {
+          "col": 3,
+          "en": "Index Value",
+          "he": "ערך מדד"
+        },
+        {
+          "col": 4,
+          "en": "Population (Thousands)",
+          "he": "אוכלוסייה (אלפים)"
+        }
+      ]
+    },
+    {
+      "id": "marriages_by_religion",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "1995–2023",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/marriages_by_religion_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/marriages_by_religion_he.csv",
+      "title_en": "Marriages by Religious Authority",
+      "title_he": "נישואין לפי דת",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Marriages",
+          "he": "סה\"כ נישואין"
+        },
+        {
+          "col": 2,
+          "en": "Jewish (Rabbinate)",
+          "he": "יהודים (רבנות)"
+        },
+        {
+          "col": 3,
+          "en": "Muslim (Sharia)",
+          "he": "מוסלמים (שרעי)"
+        },
+        {
+          "col": 4,
+          "en": "Christian (Church)",
+          "he": "נוצרים (כנסייה)"
+        },
+        {
+          "col": 5,
+          "en": "Druze",
+          "he": "דרוזים"
+        }
+      ]
+    },
+    {
+      "id": "matriculation_bagrut",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2015–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/matriculation_bagrut_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/matriculation_bagrut_he.csv",
+      "title_en": "Bagrut Matriculation Eligibility",
+      "title_he": "זכאות לבגרות",
+      "source_en": "CBS & Ministry of Education",
+      "source_he": "למ\"ס ומשרד החינוך",
+      "series": [
+        {
+          "col": 1,
+          "en": "Bagrut Eligible: Total (%)",
+          "he": "זכאות לבגרות: סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Bagrut Eligible: Jews (%)",
+          "he": "זכאות לבגרות: יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Bagrut Eligible: Arabs (%)",
+          "he": "זכאות לבגרות: ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Univ. Entrance Met: Total (%)",
+          "he": "עמידה בסף אוניברסיטה: סה\"כ (%)"
+        },
+        {
+          "col": 5,
+          "en": "Univ. Entrance Met: Jews (%)",
+          "he": "עמידה בסף אוניברסיטה: יהודים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Univ. Entrance Met: Arabs (%)",
+          "he": "עמידה בסף אוניברסיטה: ערבים (%)"
+        }
+      ]
+    },
+    {
+      "id": "perceived_discrimination",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2016–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/perceived_discrimination_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/perceived_discrimination_he.csv",
+      "title_en": "Perceived Discrimination",
+      "title_he": "תחושת אפליה",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (%)",
+          "he": "סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jews (%)",
+          "he": "יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Arabs (%)",
+          "he": "ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Secular Jews (%)",
+          "he": "יהודים חילונים (%)"
+        },
+        {
+          "col": 5,
+          "en": "Traditional Jews (%)",
+          "he": "יהודים מסורתיים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Religious Jews (%)",
+          "he": "יהודים דתיים (%)"
+        },
+        {
+          "col": 7,
+          "en": "Ultra-Orthodox (%)",
+          "he": "חרדים (%)"
+        }
+      ]
+    },
+    {
+      "id": "population_by_group",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "1949–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/population_by_group_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/population_by_group_he.csv",
+      "title_en": "Population by Group (1949–2025)",
+      "title_he": "אוכלוסייה לפי קבוצה (1949–2025)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total",
+          "he": "סך הכל"
+        },
+        {
+          "col": 2,
+          "en": "Jews and Others",
+          "he": "יהודים ואחרים (יהודים,נוצרים שאינם ערבים,ללא סיווג דת)"
+        },
+        {
+          "col": 3,
+          "en": "Arab Population",
+          "he": "אוכלוסייה ערבית (מוסלמים, דרוזים, נוצרים ערבים)"
+        },
+        {
+          "col": 4,
+          "en": "Jews",
+          "he": "יהודים"
+        },
+        {
+          "col": 5,
+          "en": "Non-Jews",
+          "he": "לא יהודים"
+        },
+        {
+          "col": 6,
+          "en": "Israeli Population",
+          "he": "אוכלוסיית הישראלים"
+        },
+        {
+          "col": 7,
+          "en": "Foreigners",
+          "he": "זרים"
+        }
+      ]
+    },
+    {
+      "id": "public_transit_satisfaction",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2002–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/public_transit_satisfaction_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/public_transit_satisfaction_he.csv",
+      "title_en": "Public Transit Satisfaction",
+      "title_he": "שביעות רצון מתחבורה ציבורית",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (%)",
+          "he": "סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jews (%)",
+          "he": "יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Arabs (%)",
+          "he": "ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Secular Jews (%)",
+          "he": "יהודים חילונים (%)"
+        },
+        {
+          "col": 5,
+          "en": "Traditional Jews (%)",
+          "he": "יהודים מסורתיים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Religious Jews (%)",
+          "he": "יהודים דתיים (%)"
+        },
+        {
+          "col": 7,
+          "en": "Ultra-Orthodox (%)",
+          "he": "חרדים (%)"
+        }
+      ]
+    },
+    {
+      "id": "rd_spending",
+      "axis": "YEAR",
+      "domain": "economy",
+      "span": "1989–2023",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/rd_spending_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/rd_spending_he.csv",
+      "title_en": "Civilian R&D Expenditure",
+      "title_he": "הוצאה לאומית למו\"פ אזרחי",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Civilian R&D (NIS M)",
+          "he": "מו\"פ אזרחי כולל (מיליוני ש\"ח)"
+        },
+        {
+          "col": 2,
+          "en": "Business Sector (NIS M)",
+          "he": "מגזר עסקי (מיליוני ש\"ח)"
+        },
+        {
+          "col": 3,
+          "en": "Higher Education (NIS M)",
+          "he": "השכלה גבוהה (מיליוני ש\"ח)"
+        },
+        {
+          "col": 4,
+          "en": "General Government (NIS M)",
+          "he": "ממשלה (מיליוני ש\"ח)"
+        }
+      ]
+    },
+    {
+      "id": "security_healthcare_trust",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2002–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/security_healthcare_trust_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/security_healthcare_trust_he.csv",
+      "title_en": "Personal Safety & Healthcare Trust",
+      "title_he": "תחושת ביטחון אישי ואמון במערכת הבריאות",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Feel Safe After Dark: Total (%)",
+          "he": "תחושת ביטחון בחשיכה: סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Feel Safe After Dark: Jews (%)",
+          "he": "תחושת ביטחון בחשיכה: יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Feel Safe After Dark: Arabs (%)",
+          "he": "תחושת ביטחון בחשיכה: ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Trust Healthcare: Total (%)",
+          "he": "אמון במערכת הבריאות: סה\"כ (%)"
+        },
+        {
+          "col": 5,
+          "en": "Trust Healthcare: Jews (%)",
+          "he": "אמון במערכת הבריאות: יהודים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Trust Healthcare: Arabs (%)",
+          "he": "אמון במערכת הבריאות: ערבים (%)"
+        }
+      ]
+    },
+    {
+      "id": "social_trust",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2016–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/social_trust_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/social_trust_he.csv",
+      "title_en": "Interpersonal Social Trust",
+      "title_he": "אמון חברתי בין-אישי",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (%)",
+          "he": "סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jews (%)",
+          "he": "יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Arabs (%)",
+          "he": "ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Men (%)",
+          "he": "גברים (%)"
+        },
+        {
+          "col": 5,
+          "en": "Women (%)",
+          "he": "נשים (%)"
+        }
+      ]
+    },
+    {
+      "id": "trade_balance",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "1995-01–2026-11",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/trade_balance_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/trade_balance_he.csv",
+      "title_en": "Foreign Trade Balance (Goods)",
+      "title_he": "מאזן סחר החוץ (סחורות)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Goods Imports ($M)",
+          "he": "יבוא סחורות (מיליוני $)"
+        },
+        {
+          "col": 2,
+          "en": "Goods Exports ($M)",
+          "he": "יצוא סחורות (מיליוני $)"
+        },
+        {
+          "col": 3,
+          "en": "Trade Deficit ($M)",
+          "he": "גירעון סחר (מיליוני $)"
+        }
+      ]
+    },
+    {
+      "id": "trust_government_religiosity",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2015–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/trust_government_religiosity_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/trust_government_religiosity_he.csv",
+      "title_en": "Trust in Government by Religiosity",
+      "title_he": "אמון בממשלה לפי דתיות",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (%)",
+          "he": "סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jews (%)",
+          "he": "יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Arabs (%)",
+          "he": "ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Secular Jews (%)",
+          "he": "יהודים חילונים (%)"
+        },
+        {
+          "col": 5,
+          "en": "Traditional Jews (%)",
+          "he": "יהודים מסורתיים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Religious Jews (%)",
+          "he": "יהודים דתיים (%)"
+        },
+        {
+          "col": 7,
+          "en": "Ultra-Orthodox (%)",
+          "he": "חרדים (%)"
+        }
+      ]
+    },
+    {
+      "id": "trust_judiciary_religiosity",
+      "axis": "YEAR",
+      "domain": "society",
+      "span": "2015–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/trust_judiciary_religiosity_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/trust_judiciary_religiosity_he.csv",
+      "title_en": "Trust in Judiciary by Religiosity",
+      "title_he": "אמון במערכת המשפט לפי דתיות",
+      "source_en": "CBS Social Survey",
+      "source_he": "הסקר החברתי (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total (%)",
+          "he": "סה\"כ (%)"
+        },
+        {
+          "col": 2,
+          "en": "Jews (%)",
+          "he": "יהודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Arabs (%)",
+          "he": "ערבים (%)"
+        },
+        {
+          "col": 4,
+          "en": "Secular Jews (%)",
+          "he": "יהודים חילונים (%)"
+        },
+        {
+          "col": 5,
+          "en": "Traditional Jews (%)",
+          "he": "יהודים מסורתיים (%)"
+        },
+        {
+          "col": 6,
+          "en": "Religious Jews (%)",
+          "he": "יהודים דתיים (%)"
+        },
+        {
+          "col": 7,
+          "en": "Ultra-Orthodox (%)",
+          "he": "חרדים (%)"
+        }
+      ]
+    },
+    {
+      "id": "vital_statistics",
+      "axis": "YEAR",
+      "domain": "demographics",
+      "span": "1955–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/vital_statistics_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/vital_statistics_he.csv",
+      "title_en": "Vital Statistics (Births & Deaths)",
+      "title_he": "תנועה טבעית (לידות ופטירות)",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Live Births",
+          "he": "לידות חי"
+        },
+        {
+          "col": 2,
+          "en": "Deaths",
+          "he": "פטירות"
+        },
+        {
+          "col": 3,
+          "en": "Natural Increase",
+          "he": "ריבוי טבעי"
+        },
+        {
+          "col": 4,
+          "en": "Marriages",
+          "he": "נישואין"
+        },
+        {
+          "col": 5,
+          "en": "Divorces",
+          "he": "גירושין"
+        }
+      ]
+    },
+    {
+      "id": "voter_turnout",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K1–K26 (26 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/voter_turnout_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/voter_turnout_he.csv",
+      "title_en": "Knesset Voter Turnout (K1–K26)",
+      "title_he": "שיעור ההצבעה לכנסת (כ-1–כ-26)",
+      "source_en": "Central Elections Committee (CEC)",
+      "source_he": "ועדת הבחירות המרכזית",
+      "series": [
+        {
+          "col": 1,
+          "en": "Voter Turnout (%)",
+          "he": "אחוז ההצבעה (%)"
+        },
+        {
+          "col": 2,
+          "en": "Eligible Voters (Millions)",
+          "he": "בעלי זכות בחירה (מיליונים)"
+        },
+        {
+          "col": 3,
+          "en": "Valid Votes (Millions)",
+          "he": "קולות כשרים (מיליונים)"
+        },
+        {
+          "col": 4,
+          "en": "Electoral Threshold (%)",
+          "he": "אחוז החסימה (%)"
+        }
+      ]
+    },
+    {
+      "id": "wages_hightech",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2012-01–2026-09",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/wages_hightech_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/wages_hightech_he.csv",
+      "title_en": "Average Wages: High-Tech vs. Economy",
+      "title_he": "שכר ממוצע: היי-טק מול כלל המשק",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "series": [
+        {
+          "col": 1,
+          "en": "High-Tech Sector (Nominal NIS)",
+          "he": "ענף ההייטק (שכר ממוצע נומינלי, ש\"ח)"
+        },
+        {
+          "col": 2,
+          "en": "Total Economy (Nominal NIS)",
+          "he": "כלל המשק (שכר ממוצע נומינלי, ש\"ח)"
+        },
+        {
+          "col": 3,
+          "en": "Total Economy (Real / Fixed Prices NIS)",
+          "he": "כלל המשק (שכר ממוצע ריאלי, ש\"ח)"
+        }
+      ]
+    },
+    {
+      "id": "wasted_votes_threshold",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K1–K26 (15 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/wasted_votes_threshold_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/wasted_votes_threshold_he.csv",
+      "title_en": "Wasted Votes & Electoral Threshold",
+      "title_he": "קולות אבודים ואחוז החסימה",
+      "source_en": "Central Elections Committee (CEC)",
+      "source_he": "ועדת הבחירות המרכזית",
+      "series": [
+        {
+          "col": 1,
+          "en": "Competing Lists",
+          "he": "רשימות מתמודדות"
+        },
+        {
+          "col": 2,
+          "en": "Wasted Votes Share (%)",
+          "he": "שיעור הקולות האבודים (%)"
+        },
+        {
+          "col": 3,
+          "en": "Electoral Threshold (%)",
+          "he": "אחוז החסימה (%)"
+        },
+        {
+          "col": 4,
+          "en": "Wasted Votes (Millions)",
+          "he": "קולות אבודים (מיליונים)"
+        }
+      ]
+    }
+  ]
+}
