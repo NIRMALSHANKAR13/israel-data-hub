@@ -1,0 +1,763 @@
+﻿Year,Flow,Partner Country,Trade Value ($M)
+2025,Exports,United States,16111.05
+2025,Exports,Germany,3007.6
+2025,Exports,China,2814.14
+2025,Exports,Netherlands,2656.15
+2025,Exports,India,2453.08
+2025,Exports,Hong Kong,2025.73
+2025,Exports,Ireland,1548.12
+2025,Exports,United Kingdom,1481.39
+2025,Exports,France,1359.08
+2025,Exports,Belgium,1320.19
+2025,Exports,Italy,1272.9
+2025,Exports,Brazil,1238.52
+2025,Exports,South Korea,1110.97
+2025,Exports,Spain,987.08
+2025,Exports,Japan,947.91
+2025,Exports,Singapore,815.35
+2025,Exports,United Arab Emirates,637.84
+2025,Exports,Canada,602.46
+2025,Exports,Poland,578.49
+2025,Exports,Switzerland,575.25
+2025,Exports,Australia,497.32
+2025,Exports,Cyprus,492.76
+2025,Exports,Russia,484.86
+2025,Exports,Slovenia,389.37
+2025,Exports,Romania,385.51
+2025,Exports,Mexico,378.44
+2025,Exports,Greece,374.85
+2025,Exports,Thailand,350.49
+2025,Exports,Czechia,261.92
+2025,Exports,Hungary,213.67
+2025,Exports,Vietnam,190.85
+2025,Exports,Denmark,177.78
+2025,Exports,Sweden,164.11
+2025,Exports,Austria,141.58
+2025,Exports,Türkiye,10.87
+2025,Imports,China,14724.65
+2025,Imports,United States,9525.77
+2025,Imports,Germany,6484.91
+2025,Imports,Switzerland,5279.32
+2025,Imports,Netherlands,4159.97
+2025,Imports,Italy,3753.08
+2025,Imports,Hong Kong,3120.9
+2025,Imports,Belgium,2975.82
+2025,Imports,United Kingdom,2866.67
+2025,Imports,South Korea,2773.12
+2025,Imports,France,2582.41
+2025,Imports,United Arab Emirates,2574.93
+2025,Imports,Ireland,2438.33
+2025,Imports,Spain,2198.93
+2025,Imports,India,1836.09
+2025,Imports,Singapore,1619.82
+2025,Imports,Thailand,1458.05
+2025,Imports,Greece,1098.87
+2025,Imports,Sweden,1013.02
+2025,Imports,Japan,952.88
+2025,Imports,Türkiye,923.98
+2025,Imports,Czechia,910.17
+2025,Imports,Denmark,723.21
+2025,Imports,Poland,719.56
+2025,Imports,Austria,709.86
+2025,Imports,Canada,566.65
+2025,Imports,Romania,478.91
+2025,Imports,Hungary,426.15
+2025,Imports,Vietnam,377.62
+2025,Imports,Russia,359.4
+2025,Imports,Brazil,321.55
+2025,Imports,Cyprus,251.81
+2025,Imports,Slovenia,193.29
+2025,Imports,Australia,168.59
+2025,Imports,Mexico,116.51
+2024,Exports,United States,17126.85
+2024,Exports,Ireland,3242.42
+2024,Exports,China,2831.25
+2024,Exports,Netherlands,2702.05
+2024,Exports,Germany,2277.63
+2024,Exports,India,2211.74
+2024,Exports,Hong Kong,1984.86
+2024,Exports,United Kingdom,1527.95
+2024,Exports,Belgium,1484.13
+2024,Exports,France,1392.13
+2024,Exports,Italy,1183.57
+2024,Exports,Brazil,1147.56
+2024,Exports,Spain,941.26
+2024,Exports,South Korea,883.7
+2024,Exports,Japan,863.62
+2024,Exports,Cyprus,775.4
+2024,Exports,Singapore,735.6
+2024,Exports,Romania,706.29
+2024,Exports,Switzerland,612.46
+2024,Exports,Türkiye,598.58
+2024,Exports,Canada,554.38
+2024,Exports,United Arab Emirates,500.68
+2024,Exports,Russia,469.75
+2024,Exports,Australia,438.5
+2024,Exports,Slovenia,428.67
+2024,Exports,Greece,427.84
+2024,Exports,Poland,371.29
+2024,Exports,Thailand,358.1
+2024,Exports,Mexico,357.45
+2024,Exports,Hungary,180.66
+2024,Exports,Sweden,156.0
+2024,Exports,Vietnam,142.59
+2024,Exports,Czechia,126.48
+2024,Exports,Denmark,121.34
+2024,Exports,Austria,74.18
+2024,Imports,China,13529.23
+2024,Imports,United States,9227.72
+2024,Imports,Germany,6399.28
+2024,Imports,Switzerland,4572.83
+2024,Imports,Netherlands,3784.65
+2024,Imports,Italy,3449.75
+2024,Imports,Belgium,3283.77
+2024,Imports,Hong Kong,2848.88
+2024,Imports,United Arab Emirates,2753.38
+2024,Imports,France,2634.58
+2024,Imports,United Kingdom,2598.14
+2024,Imports,South Korea,2558.46
+2024,Imports,Ireland,2229.44
+2024,Imports,Spain,2146.16
+2024,Imports,Türkiye,2019.06
+2024,Imports,India,1689.61
+2024,Imports,Singapore,1579.44
+2024,Imports,Japan,1196.25
+2024,Imports,Greece,983.61
+2024,Imports,Czechia,819.81
+2024,Imports,Thailand,816.87
+2024,Imports,Sweden,735.0
+2024,Imports,Denmark,613.36
+2024,Imports,Austria,612.23
+2024,Imports,Poland,610.19
+2024,Imports,Brazil,454.93
+2024,Imports,Romania,444.78
+2024,Imports,Canada,439.28
+2024,Imports,Hungary,415.11
+2024,Imports,Cyprus,404.15
+2024,Imports,Vietnam,295.42
+2024,Imports,Russia,237.62
+2024,Imports,Australia,172.76
+2024,Imports,Slovenia,142.8
+2024,Imports,Mexico,125.38
+2023,Exports,United States,17332.45
+2023,Exports,Ireland,3422.07
+2023,Exports,China,3399.99
+2023,Exports,Netherlands,2399.32
+2023,Exports,India,2239.61
+2023,Exports,Germany,2118.59
+2023,Exports,United Kingdom,2111.18
+2023,Exports,Hong Kong,1828.33
+2023,Exports,Belgium,1566.07
+2023,Exports,Türkiye,1474.79
+2023,Exports,France,1423.88
+2023,Exports,Brazil,1359.77
+2023,Exports,Italy,1101.38
+2023,Exports,South Korea,1077.47
+2023,Exports,Spain,958.82
+2023,Exports,Japan,944.68
+2023,Exports,Singapore,771.64
+2023,Exports,Cyprus,744.82
+2023,Exports,Slovenia,708.4
+2023,Exports,Canada,694.41
+2023,Exports,Switzerland,641.53
+2023,Exports,United Arab Emirates,626.57
+2023,Exports,Russia,589.54
+2023,Exports,Romania,481.41
+2023,Exports,Australia,465.75
+2023,Exports,Greece,460.86
+2023,Exports,Poland,416.88
+2023,Exports,Mexico,414.88
+2023,Exports,Thailand,326.07
+2023,Exports,Hungary,247.63
+2023,Exports,Czechia,199.1
+2023,Exports,Vietnam,171.11
+2023,Exports,Sweden,118.84
+2023,Exports,Austria,100.91
+2023,Exports,Denmark,96.4
+2023,Imports,China,16329.33
+2023,Imports,United States,9686.39
+2023,Imports,Germany,5648.6
+2023,Imports,Türkiye,5272.4
+2023,Imports,Italy,3541.32
+2023,Imports,India,2429.58
+2023,Imports,Russia,2341.78
+2023,Imports,South Korea,2215.26
+2023,Imports,France,2100.03
+2023,Imports,United Kingdom,2044.61
+2023,Imports,Belgium,1953.92
+2023,Imports,Spain,1899.19
+2023,Imports,Japan,1744.56
+2023,Imports,Netherlands,1645.11
+2023,Imports,Switzerland,1399.22
+2023,Imports,Hong Kong,1201.24
+2023,Imports,Poland,1193.04
+2023,Imports,Czechia,1153.22
+2023,Imports,Vietnam,1148.79
+2023,Imports,Thailand,900.24
+2023,Imports,Ireland,799.47
+2023,Imports,United Arab Emirates,739.39
+2023,Imports,Greece,656.37
+2023,Imports,Brazil,617.04
+2023,Imports,Hungary,570.54
+2023,Imports,Singapore,567.34
+2023,Imports,Sweden,547.92
+2023,Imports,Mexico,538.4
+2023,Imports,Austria,521.75
+2023,Imports,Romania,503.04
+2023,Imports,Canada,439.6
+2023,Imports,Denmark,437.63
+2023,Imports,Australia,239.86
+2023,Imports,Cyprus,152.69
+2023,Imports,Slovenia,135.94
+2022,Exports,United States,18623.34
+2022,Exports,China,4631.32
+2022,Exports,India,3354.49
+2022,Exports,United Kingdom,3121.13
+2022,Exports,Ireland,2576.19
+2022,Exports,Netherlands,2439.18
+2022,Exports,Türkiye,2338.88
+2022,Exports,France,2082.99
+2022,Exports,Belgium,1996.94
+2022,Exports,Brazil,1942.19
+2022,Exports,Germany,1880.35
+2022,Exports,Hong Kong,1622.06
+2022,Exports,Switzerland,1530.32
+2022,Exports,Italy,1524.48
+2022,Exports,South Korea,1304.01
+2022,Exports,Spain,1198.17
+2022,Exports,Singapore,1142.81
+2022,Exports,Cyprus,1054.07
+2022,Exports,Canada,1042.32
+2022,Exports,Japan,911.0
+2022,Exports,Greece,666.63
+2022,Exports,Russia,653.33
+2022,Exports,United Arab Emirates,637.35
+2022,Exports,Australia,586.69
+2022,Exports,Slovenia,578.47
+2022,Exports,Mexico,510.02
+2022,Exports,Thailand,372.55
+2022,Exports,Romania,304.01
+2022,Exports,Poland,297.85
+2022,Exports,Czechia,175.8
+2022,Exports,Vietnam,175.1
+2022,Exports,Sweden,169.29
+2022,Exports,Hungary,146.09
+2022,Exports,Austria,114.58
+2022,Exports,Denmark,92.32
+2022,Imports,China,13150.82
+2022,Imports,United States,9656.86
+2022,Imports,Germany,7075.42
+2022,Imports,Switzerland,6089.42
+2022,Imports,Türkiye,5700.53
+2022,Imports,Belgium,4543.11
+2022,Imports,Netherlands,4278.32
+2022,Imports,France,3552.89
+2022,Imports,Italy,3471.58
+2022,Imports,Hong Kong,3206.36
+2022,Imports,United Kingdom,3187.01
+2022,Imports,South Korea,2796.62
+2022,Imports,India,2702.91
+2022,Imports,Singapore,2166.27
+2022,Imports,Spain,2110.41
+2022,Imports,Ireland,1919.88
+2022,Imports,United Arab Emirates,1890.96
+2022,Imports,Japan,1400.8
+2022,Imports,Sweden,1126.68
+2022,Imports,Czechia,856.97
+2022,Imports,Austria,726.64
+2022,Imports,Poland,649.79
+2022,Imports,Thailand,603.14
+2022,Imports,Greece,586.84
+2022,Imports,Denmark,507.36
+2022,Imports,Canada,471.69
+2022,Imports,Romania,437.56
+2022,Imports,Brazil,397.46
+2022,Imports,Russia,392.08
+2022,Imports,Hungary,357.78
+2022,Imports,Cyprus,298.74
+2022,Imports,Vietnam,278.06
+2022,Imports,Australia,239.13
+2022,Imports,Slovenia,119.63
+2022,Imports,Mexico,110.08
+2021,Exports,United States,16322.52
+2021,Exports,China,4398.39
+2021,Exports,India,2735.1
+2021,Exports,Netherlands,2233.84
+2021,Exports,United Kingdom,2057.55
+2021,Exports,Belgium,1974.82
+2021,Exports,Türkiye,1919.0
+2021,Exports,Germany,1792.35
+2021,Exports,Ireland,1435.56
+2021,Exports,France,1416.86
+2021,Exports,Hong Kong,1384.91
+2021,Exports,Italy,1378.26
+2021,Exports,Brazil,1259.8
+2021,Exports,South Korea,1153.61
+2021,Exports,Spain,1120.79
+2021,Exports,Japan,989.03
+2021,Exports,Russia,794.25
+2021,Exports,Switzerland,742.76
+2021,Exports,Singapore,693.78
+2021,Exports,Canada,612.05
+2021,Exports,Cyprus,574.94
+2021,Exports,Australia,555.59
+2021,Exports,Greece,472.02
+2021,Exports,Mexico,385.0
+2021,Exports,United Arab Emirates,384.51
+2021,Exports,Slovenia,366.24
+2021,Exports,Thailand,300.32
+2021,Exports,Poland,223.79
+2021,Exports,Romania,169.87
+2021,Exports,Vietnam,158.88
+2021,Exports,Czechia,154.78
+2021,Exports,Hungary,153.26
+2021,Exports,Sweden,148.43
+2021,Exports,Austria,107.78
+2021,Exports,Denmark,101.12
+2021,Imports,China,10728.05
+2021,Imports,United States,8638.15
+2021,Imports,Switzerland,6618.13
+2021,Imports,Germany,6560.51
+2021,Imports,Türkiye,4764.34
+2021,Imports,Belgium,4621.22
+2021,Imports,Netherlands,3711.49
+2021,Imports,Italy,3366.27
+2021,Imports,United Kingdom,2990.23
+2021,Imports,Hong Kong,2920.3
+2021,Imports,India,2629.87
+2021,Imports,France,2369.96
+2021,Imports,South Korea,2251.04
+2021,Imports,Spain,2032.67
+2021,Imports,Ireland,1975.76
+2021,Imports,Singapore,1735.58
+2021,Imports,Japan,1451.03
+2021,Imports,United Arab Emirates,836.9
+2021,Imports,Czechia,826.23
+2021,Imports,Sweden,782.37
+2021,Imports,Russia,704.65
+2021,Imports,Austria,664.67
+2021,Imports,Poland,628.96
+2021,Imports,Thailand,569.2
+2021,Imports,Greece,506.48
+2021,Imports,Romania,482.76
+2021,Imports,Denmark,413.03
+2021,Imports,Vietnam,337.47
+2021,Imports,Canada,334.47
+2021,Imports,Hungary,313.53
+2021,Imports,Brazil,297.34
+2021,Imports,Cyprus,269.98
+2021,Imports,Australia,212.83
+2021,Imports,Mexico,106.48
+2021,Imports,Slovenia,92.31
+2020,Exports,United States,13136.46
+2020,Exports,China,4240.43
+2020,Exports,United Kingdom,3712.66
+2020,Exports,Netherlands,2462.84
+2020,Exports,Germany,1680.94
+2020,Exports,India,1599.0
+2020,Exports,Belgium,1458.31
+2020,Exports,Türkiye,1430.88
+2020,Exports,Hong Kong,1239.5
+2020,Exports,France,1158.67
+2020,Exports,Brazil,1006.72
+2020,Exports,Japan,948.22
+2020,Exports,Spain,874.75
+2020,Exports,South Korea,787.86
+2020,Exports,Italy,786.55
+2020,Exports,Russia,671.9
+2020,Exports,Canada,566.97
+2020,Exports,Singapore,513.86
+2020,Exports,Australia,479.38
+2020,Exports,Switzerland,445.13
+2020,Exports,Slovenia,326.55
+2020,Exports,Greece,324.55
+2020,Exports,Mexico,322.89
+2020,Exports,Cyprus,316.63
+2020,Exports,Thailand,302.58
+2020,Exports,Poland,200.56
+2020,Exports,Ireland,197.99
+2020,Exports,Vietnam,159.4
+2020,Exports,Sweden,158.45
+2020,Exports,Romania,133.82
+2020,Exports,Hungary,126.01
+2020,Exports,Czechia,123.64
+2020,Exports,Denmark,98.53
+2020,Exports,Austria,76.22
+2020,Exports,United Arab Emirates,73.91
+2020,Imports,United States,8048.47
+2020,Imports,China,7669.91
+2020,Imports,Germany,5229.87
+2020,Imports,Switzerland,5226.7
+2020,Imports,Türkiye,3498.07
+2020,Imports,Belgium,3066.07
+2020,Imports,United Kingdom,2969.03
+2020,Imports,Netherlands,2900.44
+2020,Imports,Italy,2683.63
+2020,Imports,France,2136.76
+2020,Imports,Hong Kong,2009.83
+2020,Imports,South Korea,1690.82
+2020,Imports,Spain,1526.44
+2020,Imports,India,1513.62
+2020,Imports,Japan,1239.3
+2020,Imports,Ireland,1216.25
+2020,Imports,Singapore,1073.29
+2020,Imports,Sweden,706.28
+2020,Imports,Czechia,670.24
+2020,Imports,Austria,609.25
+2020,Imports,Poland,479.22
+2020,Imports,Russia,418.37
+2020,Imports,Thailand,394.44
+2020,Imports,Vietnam,386.81
+2020,Imports,Greece,375.39
+2020,Imports,Denmark,323.2
+2020,Imports,Canada,276.07
+2020,Imports,Romania,258.05
+2020,Imports,Hungary,244.81
+2020,Imports,Cyprus,224.0
+2020,Imports,Brazil,219.65
+2020,Imports,Australia,165.72
+2020,Imports,United Arab Emirates,115.03
+2020,Imports,Mexico,74.58
+2020,Imports,Slovenia,68.53
+2019,Exports,United States,15958.88
+2019,Exports,United Kingdom,4992.27
+2019,Exports,China,4421.87
+2019,Exports,Hong Kong,3041.21
+2019,Exports,Netherlands,2176.03
+2019,Exports,India,1989.4
+2019,Exports,Türkiye,1757.42
+2019,Exports,Germany,1671.16
+2019,Exports,Belgium,1636.87
+2019,Exports,France,1545.61
+2019,Exports,Brazil,1180.08
+2019,Exports,Switzerland,1073.2
+2019,Exports,Spain,987.88
+2019,Exports,Italy,949.75
+2019,Exports,Japan,876.6
+2019,Exports,Russia,709.22
+2019,Exports,South Korea,706.44
+2019,Exports,Cyprus,647.65
+2019,Exports,Canada,625.11
+2019,Exports,Poland,509.89
+2019,Exports,Australia,503.37
+2019,Exports,Singapore,491.79
+2019,Exports,Greece,442.56
+2019,Exports,Thailand,372.3
+2019,Exports,Mexico,351.81
+2019,Exports,Slovenia,336.79
+2019,Exports,Czechia,135.21
+2019,Exports,Sweden,130.04
+2019,Exports,Hungary,128.5
+2019,Exports,Romania,118.6
+2019,Exports,Vietnam,116.99
+2019,Exports,Denmark,94.08
+2019,Exports,Ireland,86.02
+2019,Exports,Austria,73.28
+2019,Exports,United Arab Emirates,0.23
+2019,Imports,United States,12824.78
+2019,Imports,China,10234.89
+2019,Imports,Germany,4832.67
+2019,Imports,Türkiye,3997.89
+2019,Imports,Italy,2953.71
+2019,Imports,Russia,2228.8
+2019,Imports,Belgium,2169.77
+2019,Imports,Japan,2154.63
+2019,Imports,India,2008.78
+2019,Imports,United Kingdom,1994.72
+2019,Imports,France,1744.54
+2019,Imports,South Korea,1726.57
+2019,Imports,Switzerland,1528.32
+2019,Imports,Spain,1454.84
+2019,Imports,Netherlands,1379.2
+2019,Imports,Hong Kong,1071.13
+2019,Imports,Vietnam,982.5
+2019,Imports,Czechia,919.94
+2019,Imports,Thailand,791.53
+2019,Imports,Poland,774.02
+2019,Imports,Ireland,629.71
+2019,Imports,Singapore,552.42
+2019,Imports,Hungary,461.99
+2019,Imports,Mexico,431.46
+2019,Imports,Romania,418.37
+2019,Imports,Sweden,408.65
+2019,Imports,Brazil,394.02
+2019,Imports,Austria,368.37
+2019,Imports,Canada,347.75
+2019,Imports,Greece,345.57
+2019,Imports,Denmark,246.96
+2019,Imports,Australia,212.94
+2019,Imports,Slovenia,200.26
+2019,Imports,Cyprus,158.58
+2018,Exports,United States,16781.29
+2018,Exports,China,4794.38
+2018,Exports,United Kingdom,4409.68
+2018,Exports,Hong Kong,4190.0
+2018,Exports,Netherlands,2272.17
+2018,Exports,Belgium,2176.98
+2018,Exports,India,2146.32
+2018,Exports,Türkiye,1916.51
+2018,Exports,Germany,1786.02
+2018,Exports,France,1581.8
+2018,Exports,Switzerland,1358.26
+2018,Exports,Brazil,1155.2
+2018,Exports,Japan,1136.37
+2018,Exports,South Korea,972.39
+2018,Exports,Italy,969.98
+2018,Exports,Spain,877.36
+2018,Exports,Canada,777.56
+2018,Exports,Cyprus,762.17
+2018,Exports,Russia,675.19
+2018,Exports,Greece,639.58
+2018,Exports,Singapore,529.66
+2018,Exports,Australia,528.41
+2018,Exports,Slovenia,413.48
+2018,Exports,Thailand,381.29
+2018,Exports,Mexico,365.24
+2018,Exports,Poland,266.75
+2018,Exports,Czechia,184.19
+2018,Exports,Sweden,173.37
+2018,Exports,Romania,140.16
+2018,Exports,Hungary,138.6
+2018,Exports,Vietnam,136.24
+2018,Exports,Ireland,106.29
+2018,Exports,Denmark,96.34
+2018,Exports,Austria,78.86
+2018,Exports,United Arab Emirates,0.06
+2018,Imports,China,10465.96
+2018,Imports,United States,10249.85
+2018,Imports,Türkiye,6212.38
+2018,Imports,Russia,4672.41
+2018,Imports,Germany,4668.08
+2018,Imports,Belgium,3109.41
+2018,Imports,Italy,3015.77
+2018,Imports,Japan,2729.54
+2018,Imports,United Kingdom,2136.33
+2018,Imports,India,1955.8
+2018,Imports,Switzerland,1825.2
+2018,Imports,France,1671.83
+2018,Imports,Spain,1567.78
+2018,Imports,South Korea,1552.59
+2018,Imports,Netherlands,1457.83
+2018,Imports,Hong Kong,1338.23
+2018,Imports,Czechia,950.45
+2018,Imports,Vietnam,946.33
+2018,Imports,Thailand,815.73
+2018,Imports,Poland,728.66
+2018,Imports,Singapore,699.57
+2018,Imports,Ireland,628.58
+2018,Imports,Hungary,461.43
+2018,Imports,Mexico,428.72
+2018,Imports,Greece,412.86
+2018,Imports,Austria,411.61
+2018,Imports,Sweden,405.97
+2018,Imports,Romania,393.57
+2018,Imports,Brazil,380.73
+2018,Imports,Canada,341.83
+2018,Imports,Denmark,224.12
+2018,Imports,Slovenia,220.64
+2018,Imports,Australia,183.05
+2018,Imports,Cyprus,137.29
+2017,Exports,United States,17051.77
+2017,Exports,United Kingdom,5168.08
+2017,Exports,Hong Kong,4216.94
+2017,Exports,China,3309.94
+2017,Exports,Belgium,2704.76
+2017,Exports,Netherlands,2303.77
+2017,Exports,India,1934.3
+2017,Exports,France,1775.9
+2017,Exports,Germany,1637.95
+2017,Exports,Switzerland,1456.16
+2017,Exports,Türkiye,1428.1
+2017,Exports,Italy,935.17
+2017,Exports,Brazil,905.41
+2017,Exports,South Korea,886.16
+2017,Exports,Spain,831.0
+2017,Exports,Japan,820.69
+2017,Exports,Russia,777.97
+2017,Exports,Canada,663.41
+2017,Exports,Greece,601.45
+2017,Exports,Australia,555.64
+2017,Exports,Singapore,482.04
+2017,Exports,Cyprus,404.45
+2017,Exports,Slovenia,374.04
+2017,Exports,Mexico,365.59
+2017,Exports,Thailand,365.46
+2017,Exports,Poland,246.84
+2017,Exports,Sweden,160.09
+2017,Exports,Czechia,143.74
+2017,Exports,Hungary,129.62
+2017,Exports,Romania,128.24
+2017,Exports,Vietnam,104.74
+2017,Exports,Denmark,102.45
+2017,Exports,Ireland,68.26
+2017,Exports,Austria,63.12
+2017,Imports,United States,8087.03
+2017,Imports,China,6527.4
+2017,Imports,Switzerland,5503.82
+2017,Imports,Germany,4721.17
+2017,Imports,United Kingdom,4306.65
+2017,Imports,Belgium,4098.72
+2017,Imports,Netherlands,2924.21
+2017,Imports,Türkiye,2895.95
+2017,Imports,Italy,2777.89
+2017,Imports,Japan,2081.54
+2017,Imports,Hong Kong,1912.43
+2017,Imports,India,1853.88
+2017,Imports,France,1755.72
+2017,Imports,Spain,1717.41
+2017,Imports,Singapore,1534.14
+2017,Imports,Russia,1232.17
+2017,Imports,South Korea,1138.81
+2017,Imports,Ireland,868.52
+2017,Imports,Sweden,806.48
+2017,Imports,Thailand,623.88
+2017,Imports,Vietnam,598.8
+2017,Imports,Czechia,572.93
+2017,Imports,Austria,532.66
+2017,Imports,Poland,435.39
+2017,Imports,Cyprus,368.16
+2017,Imports,Slovenia,322.96
+2017,Imports,Greece,322.66
+2017,Imports,Canada,299.33
+2017,Imports,Denmark,282.43
+2017,Imports,Hungary,272.13
+2017,Imports,Brazil,215.18
+2017,Imports,Romania,213.92
+2017,Imports,Mexico,194.35
+2017,Imports,Australia,148.31
+2016,Exports,United States,17597.52
+2016,Exports,Hong Kong,4435.56
+2016,Exports,United Kingdom,3908.94
+2016,Exports,China,3327.62
+2016,Exports,Belgium,2507.32
+2016,Exports,India,2399.41
+2016,Exports,Netherlands,2139.52
+2016,Exports,Germany,1519.51
+2016,Exports,Switzerland,1466.21
+2016,Exports,France,1454.0
+2016,Exports,Türkiye,1297.62
+2016,Exports,Vietnam,1199.91
+2016,Exports,Italy,958.17
+2016,Exports,Spain,896.09
+2016,Exports,Japan,759.03
+2016,Exports,Brazil,747.23
+2016,Exports,Russia,620.53
+2016,Exports,Canada,594.58
+2016,Exports,South Korea,580.06
+2016,Exports,Australia,510.45
+2016,Exports,Singapore,449.97
+2016,Exports,Thailand,409.39
+2016,Exports,Mexico,380.54
+2016,Exports,Greece,348.56
+2016,Exports,Cyprus,311.1
+2016,Exports,Slovenia,251.85
+2016,Exports,Poland,229.03
+2016,Exports,Sweden,145.32
+2016,Exports,Czechia,130.75
+2016,Exports,Hungary,120.72
+2016,Exports,Romania,116.78
+2016,Exports,Ireland,83.44
+2016,Exports,Denmark,76.7
+2016,Exports,Austria,67.48
+2016,Imports,United States,8097.67
+2016,Imports,China,5896.15
+2016,Imports,Switzerland,4288.1
+2016,Imports,Germany,4069.37
+2016,Imports,Belgium,3913.97
+2016,Imports,United Kingdom,3669.79
+2016,Imports,Netherlands,2700.75
+2016,Imports,Italy,2693.66
+2016,Imports,Türkiye,2601.46
+2016,Imports,Japan,2354.22
+2016,Imports,Ireland,2066.53
+2016,Imports,Hong Kong,1977.44
+2016,Imports,India,1768.9
+2016,Imports,France,1690.58
+2016,Imports,Spain,1577.38
+2016,Imports,Singapore,1519.16
+2016,Imports,South Korea,1313.2
+2016,Imports,Russia,938.79
+2016,Imports,Slovenia,695.06
+2016,Imports,Thailand,621.05
+2016,Imports,Czechia,612.35
+2016,Imports,Sweden,495.33
+2016,Imports,Vietnam,442.37
+2016,Imports,Austria,408.55
+2016,Imports,Poland,381.04
+2016,Imports,Hungary,372.6
+2016,Imports,Cyprus,319.31
+2016,Imports,Canada,283.17
+2016,Imports,Greece,267.34
+2016,Imports,Brazil,253.53
+2016,Imports,Denmark,251.34
+2016,Imports,Romania,230.35
+2016,Imports,Australia,184.92
+2016,Imports,Mexico,168.81
+2015,Exports,United States,18124.36
+2015,Exports,Hong Kong,5312.54
+2015,Exports,United Kingdom,3992.38
+2015,Exports,China,3251.44
+2015,Exports,Belgium,2487.2
+2015,Exports,India,2252.95
+2015,Exports,Netherlands,2153.78
+2015,Exports,Vietnam,1789.23
+2015,Exports,Türkiye,1701.2
+2015,Exports,France,1693.8
+2015,Exports,Switzerland,1495.38
+2015,Exports,Germany,1440.45
+2015,Exports,Italy,848.92
+2015,Exports,Spain,786.66
+2015,Exports,Japan,768.85
+2015,Exports,Brazil,737.46
+2015,Exports,Russia,682.24
+2015,Exports,South Korea,575.17
+2015,Exports,Singapore,575.1
+2015,Exports,Canada,556.33
+2015,Exports,Australia,530.91
+2015,Exports,Mexico,434.23
+2015,Exports,Thailand,430.1
+2015,Exports,Cyprus,418.39
+2015,Exports,Greece,394.67
+2015,Exports,Slovenia,268.07
+2015,Exports,Poland,231.66
+2015,Exports,Sweden,147.82
+2015,Exports,Romania,128.47
+2015,Exports,Czechia,126.91
+2015,Exports,Hungary,123.77
+2015,Exports,Ireland,99.74
+2015,Exports,Denmark,75.74
+2015,Exports,Austria,73.43
+2015,Imports,United States,8089.17
+2015,Imports,China,5768.09
+2015,Imports,Switzerland,4426.08
+2015,Imports,Germany,3806.93
+2015,Imports,Belgium,3274.89
+2015,Imports,Italy,2490.57
+2015,Imports,Türkiye,2446.07
+2015,Imports,Netherlands,2421.31
+2015,Imports,United Kingdom,2273.61
+2015,Imports,Hong Kong,2051.21
+2015,Imports,India,1881.32
+2015,Imports,France,1605.57
+2015,Imports,Spain,1345.86
+2015,Imports,Ireland,1300.34
+2015,Imports,Japan,1196.29
+2015,Imports,South Korea,1135.72
+2015,Imports,Singapore,780.85
+2015,Imports,Russia,726.37
+2015,Imports,Thailand,555.64
+2015,Imports,Czechia,469.7
+2015,Imports,Sweden,451.68
+2015,Imports,Vietnam,408.92
+2015,Imports,Austria,408.13
+2015,Imports,Cyprus,349.33
+2015,Imports,Hungary,283.95
+2015,Imports,Poland,268.98
+2015,Imports,Canada,263.23
+2015,Imports,Denmark,244.05
+2015,Imports,Greece,223.93
+2015,Imports,Romania,175.63
+2015,Imports,Brazil,167.35
+2015,Imports,Australia,158.94
+2015,Imports,Mexico,111.35
+2015,Imports,Slovenia,107.59

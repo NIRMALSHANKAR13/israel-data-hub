@@ -1,0 +1,368 @@
+﻿Year,Flow,Product Sector,Trade Value ($M)
+2025,Exports,Electrical & Electronics,13521.39
+2025,Exports,"Optical, Medical & Precision",7771.1
+2025,Exports,Chemicals & Fertilizers,7074.73
+2025,Exports,Diamonds & Precious Metals,4980.17
+2025,Exports,Machinery & Computers,4887.04
+2025,Exports,"Mineral Fuels, Oil & Gas",3928.1
+2025,Exports,"Agriculture, Food & Beverages",2859.85
+2025,Exports,Base Metals & Metal Products,2604.78
+2025,Exports,Plastics & Rubber,2549.29
+2025,Exports,Arms & Ammunition (HS93),2464.23
+2025,Exports,"Aircraft, Ships & Rail",1750.74
+2025,Exports,Pharmaceuticals,1733.76
+2025,Exports,"Textiles, Apparel & Leather",1032.87
+2025,Exports,"Wood, Paper & Furniture",894.01
+2025,Exports,"Minerals, Stone & Glass",267.99
+2025,Exports,Other & Unspecified Goods,208.37
+2025,Exports,Motor Vehicles & Parts,126.03
+2025,Imports,Electrical & Electronics,12828.67
+2025,Imports,Machinery & Computers,11495.49
+2025,Imports,"Agriculture, Food & Beverages",10936.04
+2025,Imports,Motor Vehicles & Parts,8360.56
+2025,Imports,"Mineral Fuels, Oil & Gas",7919.45
+2025,Imports,Base Metals & Metal Products,6750.28
+2025,Imports,Chemicals & Fertilizers,5659.91
+2025,Imports,"Textiles, Apparel & Leather",5025.21
+2025,Imports,Pharmaceuticals,4057.53
+2025,Imports,"Optical, Medical & Precision",4029.08
+2025,Imports,Plastics & Rubber,3858.67
+2025,Imports,Other & Unspecified Goods,3833.05
+2025,Imports,Diamonds & Precious Metals,3503.44
+2025,Imports,"Wood, Paper & Furniture",3262.02
+2025,Imports,"Minerals, Stone & Glass",2321.04
+2025,Imports,"Aircraft, Ships & Rail",1618.83
+2025,Imports,Arms & Ammunition (HS93),28.58
+2024,Exports,Electrical & Electronics,12875.75
+2024,Exports,Chemicals & Fertilizers,8045.91
+2024,Exports,"Optical, Medical & Precision",7387.56
+2024,Exports,Diamonds & Precious Metals,6371.12
+2024,Exports,Machinery & Computers,5025.22
+2024,Exports,"Mineral Fuels, Oil & Gas",4385.95
+2024,Exports,Plastics & Rubber,2914.11
+2024,Exports,"Agriculture, Food & Beverages",2838.97
+2024,Exports,Base Metals & Metal Products,2263.94
+2024,Exports,"Aircraft, Ships & Rail",2197.24
+2024,Exports,Pharmaceuticals,1818.05
+2024,Exports,Arms & Ammunition (HS93),1753.06
+2024,Exports,"Textiles, Apparel & Leather",962.43
+2024,Exports,"Wood, Paper & Furniture",730.79
+2024,Exports,"Minerals, Stone & Glass",299.77
+2024,Exports,Other & Unspecified Goods,253.31
+2024,Exports,Motor Vehicles & Parts,133.76
+2024,Imports,Electrical & Electronics,12117.12
+2024,Imports,Machinery & Computers,10006.85
+2024,Imports,"Agriculture, Food & Beverages",9836.3
+2024,Imports,"Mineral Fuels, Oil & Gas",9345.84
+2024,Imports,Motor Vehicles & Parts,8935.66
+2024,Imports,Base Metals & Metal Products,6151.99
+2024,Imports,Chemicals & Fertilizers,5496.51
+2024,Imports,"Textiles, Apparel & Leather",4788.19
+2024,Imports,Diamonds & Precious Metals,4020.84
+2024,Imports,Plastics & Rubber,3763.88
+2024,Imports,"Optical, Medical & Precision",3705.18
+2024,Imports,Pharmaceuticals,3631.19
+2024,Imports,Other & Unspecified Goods,3240.55
+2024,Imports,"Wood, Paper & Furniture",3210.39
+2024,Imports,"Minerals, Stone & Glass",1921.16
+2024,Imports,"Aircraft, Ships & Rail",1626.08
+2024,Imports,Arms & Ammunition (HS93),67.88
+2023,Exports,Electrical & Electronics,12017.71
+2023,Exports,Chemicals & Fertilizers,9186.7
+2023,Exports,Diamonds & Precious Metals,7996.8
+2023,Exports,"Optical, Medical & Precision",7633.14
+2023,Exports,Machinery & Computers,5336.4
+2023,Exports,Plastics & Rubber,3067.68
+2023,Exports,"Agriculture, Food & Beverages",2711.24
+2023,Exports,"Aircraft, Ships & Rail",2493.44
+2023,Exports,Base Metals & Metal Products,2428.69
+2023,Exports,Pharmaceuticals,1890.82
+2023,Exports,Arms & Ammunition (HS93),1561.19
+2023,Exports,"Textiles, Apparel & Leather",1107.79
+2023,Exports,"Wood, Paper & Furniture",697.19
+2023,Exports,"Minerals, Stone & Glass",360.23
+2023,Exports,Other & Unspecified Goods,251.37
+2023,Exports,Motor Vehicles & Parts,164.22
+2023,Imports,Electrical & Electronics,11529.58
+2023,Imports,"Mineral Fuels, Oil & Gas",10835.87
+2023,Imports,Machinery & Computers,10162.63
+2023,Imports,Motor Vehicles & Parts,9336.85
+2023,Imports,"Agriculture, Food & Beverages",9290.44
+2023,Imports,Base Metals & Metal Products,6022.73
+2023,Imports,Chemicals & Fertilizers,5253.77
+2023,Imports,Diamonds & Precious Metals,5052.73
+2023,Imports,"Textiles, Apparel & Leather",4321.51
+2023,Imports,Plastics & Rubber,3726.23
+2023,Imports,Pharmaceuticals,3545.16
+2023,Imports,"Optical, Medical & Precision",3518.91
+2023,Imports,"Wood, Paper & Furniture",3113.85
+2023,Imports,Other & Unspecified Goods,2757.97
+2023,Imports,"Minerals, Stone & Glass",2092.18
+2023,Imports,"Aircraft, Ships & Rail",1265.95
+2023,Imports,Arms & Ammunition (HS93),50.49
+2022,Exports,Chemicals & Fertilizers,12327.75
+2022,Exports,Electrical & Electronics,11806.2
+2022,Exports,Diamonds & Precious Metals,11757.23
+2022,Exports,"Optical, Medical & Precision",8124.28
+2022,Exports,Machinery & Computers,5290.25
+2022,Exports,"Mineral Fuels, Oil & Gas",3860.44
+2022,Exports,Plastics & Rubber,3546.4
+2022,Exports,Pharmaceuticals,3177.22
+2022,Exports,"Aircraft, Ships & Rail",3058.05
+2022,Exports,Base Metals & Metal Products,2497.24
+2022,Exports,"Agriculture, Food & Beverages",2423.23
+2022,Exports,Arms & Ammunition (HS93),1926.3
+2022,Exports,"Textiles, Apparel & Leather",1153.84
+2022,Exports,"Wood, Paper & Furniture",795.4
+2022,Exports,"Minerals, Stone & Glass",411.83
+2022,Exports,Other & Unspecified Goods,230.76
+2022,Exports,Motor Vehicles & Parts,182.46
+2022,Imports,"Mineral Fuels, Oil & Gas",14675.74
+2022,Imports,Electrical & Electronics,12572.88
+2022,Imports,Machinery & Computers,11428.67
+2022,Imports,"Agriculture, Food & Beverages",10186.86
+2022,Imports,Motor Vehicles & Parts,9197.43
+2022,Imports,Base Metals & Metal Products,7284.31
+2022,Imports,Diamonds & Precious Metals,7022.03
+2022,Imports,Chemicals & Fertilizers,6668.9
+2022,Imports,"Textiles, Apparel & Leather",5174.86
+2022,Imports,Plastics & Rubber,4801.91
+2022,Imports,"Wood, Paper & Furniture",3931.33
+2022,Imports,Pharmaceuticals,3610.04
+2022,Imports,"Optical, Medical & Precision",3548.32
+2022,Imports,Other & Unspecified Goods,2980.37
+2022,Imports,"Minerals, Stone & Glass",2553.51
+2022,Imports,"Aircraft, Ships & Rail",2090.31
+2022,Imports,Arms & Ammunition (HS93),30.31
+2021,Exports,Electrical & Electronics,10348.2
+2021,Exports,Diamonds & Precious Metals,9543.39
+2021,Exports,Chemicals & Fertilizers,8499.97
+2021,Exports,"Optical, Medical & Precision",7360.89
+2021,Exports,Machinery & Computers,4993.58
+2021,Exports,Plastics & Rubber,3489.9
+2021,Exports,Base Metals & Metal Products,2459.23
+2021,Exports,"Agriculture, Food & Beverages",2445.15
+2021,Exports,"Aircraft, Ships & Rail",2403.53
+2021,Exports,"Mineral Fuels, Oil & Gas",2252.68
+2021,Exports,Pharmaceuticals,2113.39
+2021,Exports,Arms & Ammunition (HS93),1453.31
+2021,Exports,"Textiles, Apparel & Leather",1125.63
+2021,Exports,"Wood, Paper & Furniture",856.02
+2021,Exports,"Minerals, Stone & Glass",418.53
+2021,Exports,Other & Unspecified Goods,240.87
+2021,Exports,Motor Vehicles & Parts,155.47
+2021,Imports,Electrical & Electronics,11364.61
+2021,Imports,Machinery & Computers,10760.44
+2021,Imports,"Mineral Fuels, Oil & Gas",9131.43
+2021,Imports,"Agriculture, Food & Beverages",8791.39
+2021,Imports,Motor Vehicles & Parts,7619.79
+2021,Imports,Diamonds & Precious Metals,6927.49
+2021,Imports,Base Metals & Metal Products,6212.87
+2021,Imports,Chemicals & Fertilizers,5594.25
+2021,Imports,"Textiles, Apparel & Leather",4653.45
+2021,Imports,Plastics & Rubber,4511.99
+2021,Imports,Pharmaceuticals,3663.55
+2021,Imports,"Wood, Paper & Furniture",3602.79
+2021,Imports,"Optical, Medical & Precision",3290.22
+2021,Imports,Other & Unspecified Goods,2903.03
+2021,Imports,"Minerals, Stone & Glass",2092.22
+2021,Imports,"Aircraft, Ships & Rail",1010.49
+2021,Imports,Arms & Ammunition (HS93),28.6
+2020,Exports,Chemicals & Fertilizers,10004.12
+2020,Exports,Electrical & Electronics,8361.07
+2020,Exports,Diamonds & Precious Metals,5972.95
+2020,Exports,"Optical, Medical & Precision",5628.29
+2020,Exports,Machinery & Computers,4372.12
+2020,Exports,Plastics & Rubber,2877.93
+2020,Exports,"Aircraft, Ships & Rail",2260.91
+2020,Exports,"Agriculture, Food & Beverages",2181.36
+2020,Exports,Base Metals & Metal Products,1963.72
+2020,Exports,Pharmaceuticals,1664.88
+2020,Exports,"Mineral Fuels, Oil & Gas",1282.99
+2020,Exports,Arms & Ammunition (HS93),1167.34
+2020,Exports,"Textiles, Apparel & Leather",1046.49
+2020,Exports,"Wood, Paper & Furniture",623.04
+2020,Exports,"Minerals, Stone & Glass",428.38
+2020,Exports,Other & Unspecified Goods,183.96
+2020,Exports,Motor Vehicles & Parts,133.71
+2020,Imports,Machinery & Computers,9404.47
+2020,Imports,Electrical & Electronics,8516.28
+2020,Imports,"Agriculture, Food & Beverages",7100.55
+2020,Imports,Motor Vehicles & Parts,5849.47
+2020,Imports,"Mineral Fuels, Oil & Gas",5586.42
+2020,Imports,Chemicals & Fertilizers,4800.23
+2020,Imports,Base Metals & Metal Products,4472.65
+2020,Imports,"Textiles, Apparel & Leather",3691.44
+2020,Imports,Pharmaceuticals,3309.84
+2020,Imports,Diamonds & Precious Metals,3235.85
+2020,Imports,Plastics & Rubber,3196.11
+2020,Imports,"Optical, Medical & Precision",2935.18
+2020,Imports,"Wood, Paper & Furniture",2635.89
+2020,Imports,Other & Unspecified Goods,2000.88
+2020,Imports,"Minerals, Stone & Glass",1587.28
+2020,Imports,"Aircraft, Ships & Rail",938.15
+2019,Exports,Diamonds & Precious Metals,11944.43
+2019,Exports,Chemicals & Fertilizers,10912.84
+2019,Exports,Electrical & Electronics,7991.75
+2019,Exports,"Optical, Medical & Precision",5509.79
+2019,Exports,Machinery & Computers,5000.09
+2019,Exports,Pharmaceuticals,2982.77
+2019,Exports,Plastics & Rubber,2954.46
+2019,Exports,"Aircraft, Ships & Rail",2587.16
+2019,Exports,"Agriculture, Food & Beverages",2182.1
+2019,Exports,Base Metals & Metal Products,1942.53
+2019,Exports,"Mineral Fuels, Oil & Gas",1201.39
+2019,Exports,"Textiles, Apparel & Leather",1073.34
+2019,Exports,Arms & Ammunition (HS93),695.48
+2019,Exports,"Wood, Paper & Furniture",600.63
+2019,Exports,"Minerals, Stone & Glass",489.77
+2019,Exports,Other & Unspecified Goods,215.68
+2019,Exports,Motor Vehicles & Parts,204.25
+2019,Imports,Machinery & Computers,9468.0
+2019,Imports,"Mineral Fuels, Oil & Gas",9257.05
+2019,Imports,Electrical & Electronics,8149.87
+2019,Imports,Motor Vehicles & Parts,6999.9
+2019,Imports,"Agriculture, Food & Beverages",6786.44
+2019,Imports,Diamonds & Precious Metals,5128.51
+2019,Imports,Chemicals & Fertilizers,4578.8
+2019,Imports,Base Metals & Metal Products,4573.65
+2019,Imports,"Textiles, Apparel & Leather",3722.46
+2019,Imports,"Aircraft, Ships & Rail",3535.13
+2019,Imports,Plastics & Rubber,3234.66
+2019,Imports,Pharmaceuticals,2770.86
+2019,Imports,"Optical, Medical & Precision",2768.22
+2019,Imports,"Wood, Paper & Furniture",2660.93
+2019,Imports,"Minerals, Stone & Glass",1498.01
+2019,Imports,Other & Unspecified Goods,1446.07
+2018,Exports,Diamonds & Precious Metals,14850.25
+2018,Exports,Electrical & Electronics,8525.0
+2018,Exports,Chemicals & Fertilizers,7896.31
+2018,Exports,Pharmaceuticals,5637.61
+2018,Exports,"Optical, Medical & Precision",5343.88
+2018,Exports,Machinery & Computers,4859.61
+2018,Exports,Plastics & Rubber,3099.84
+2018,Exports,Base Metals & Metal Products,2428.44
+2018,Exports,"Aircraft, Ships & Rail",2348.3
+2018,Exports,"Agriculture, Food & Beverages",2176.23
+2018,Exports,"Mineral Fuels, Oil & Gas",1401.94
+2018,Exports,"Textiles, Apparel & Leather",1077.13
+2018,Exports,Arms & Ammunition (HS93),703.63
+2018,Exports,"Wood, Paper & Furniture",648.27
+2018,Exports,"Minerals, Stone & Glass",477.72
+2018,Exports,Other & Unspecified Goods,237.68
+2018,Exports,Motor Vehicles & Parts,194.58
+2018,Imports,Machinery & Computers,9893.26
+2018,Imports,"Mineral Fuels, Oil & Gas",9807.51
+2018,Imports,Electrical & Electronics,7951.01
+2018,Imports,Diamonds & Precious Metals,6887.73
+2018,Imports,"Agriculture, Food & Beverages",6528.59
+2018,Imports,Motor Vehicles & Parts,6432.68
+2018,Imports,Base Metals & Metal Products,4709.89
+2018,Imports,Chemicals & Fertilizers,4592.66
+2018,Imports,"Textiles, Apparel & Leather",3679.95
+2018,Imports,Plastics & Rubber,3369.16
+2018,Imports,"Wood, Paper & Furniture",2783.97
+2018,Imports,"Optical, Medical & Precision",2628.96
+2018,Imports,Pharmaceuticals,2433.62
+2018,Imports,"Aircraft, Ships & Rail",2035.28
+2018,Imports,"Minerals, Stone & Glass",1503.34
+2018,Imports,Other & Unspecified Goods,1346.53
+2017,Exports,Diamonds & Precious Metals,15262.8
+2017,Exports,Electrical & Electronics,7466.32
+2017,Exports,Pharmaceuticals,7285.66
+2017,Exports,Chemicals & Fertilizers,7020.17
+2017,Exports,Machinery & Computers,4712.09
+2017,Exports,"Optical, Medical & Precision",4697.42
+2017,Exports,"Aircraft, Ships & Rail",3205.21
+2017,Exports,Plastics & Rubber,2848.35
+2017,Exports,"Agriculture, Food & Beverages",2240.57
+2017,Exports,Base Metals & Metal Products,2090.41
+2017,Exports,"Textiles, Apparel & Leather",1057.13
+2017,Exports,"Mineral Fuels, Oil & Gas",878.9
+2017,Exports,Arms & Ammunition (HS93),810.54
+2017,Exports,"Wood, Paper & Furniture",616.99
+2017,Exports,"Minerals, Stone & Glass",575.07
+2017,Exports,Other & Unspecified Goods,265.77
+2017,Exports,Motor Vehicles & Parts,116.74
+2017,Imports,Machinery & Computers,9437.01
+2017,Imports,"Mineral Fuels, Oil & Gas",7586.12
+2017,Imports,Electrical & Electronics,7300.53
+2017,Imports,Diamonds & Precious Metals,7096.86
+2017,Imports,"Agriculture, Food & Beverages",6104.05
+2017,Imports,Motor Vehicles & Parts,5788.45
+2017,Imports,Chemicals & Fertilizers,4229.74
+2017,Imports,Base Metals & Metal Products,3927.71
+2017,Imports,"Textiles, Apparel & Leather",3468.14
+2017,Imports,Plastics & Rubber,3123.44
+2017,Imports,"Wood, Paper & Furniture",2536.09
+2017,Imports,"Optical, Medical & Precision",2485.91
+2017,Imports,Pharmaceuticals,2171.41
+2017,Imports,"Minerals, Stone & Glass",1418.95
+2017,Imports,Other & Unspecified Goods,1375.13
+2017,Imports,"Aircraft, Ships & Rail",1066.43
+2016,Exports,Diamonds & Precious Metals,16366.53
+2016,Exports,Electrical & Electronics,8865.79
+2016,Exports,Pharmaceuticals,6657.91
+2016,Exports,Chemicals & Fertilizers,6312.09
+2016,Exports,Machinery & Computers,4347.18
+2016,Exports,"Optical, Medical & Precision",4193.83
+2016,Exports,"Aircraft, Ships & Rail",2663.64
+2016,Exports,Plastics & Rubber,2507.57
+2016,Exports,Base Metals & Metal Products,2133.57
+2016,Exports,"Agriculture, Food & Beverages",2076.39
+2016,Exports,"Textiles, Apparel & Leather",999.14
+2016,Exports,Arms & Ammunition (HS93),992.85
+2016,Exports,"Mineral Fuels, Oil & Gas",840.59
+2016,Exports,"Wood, Paper & Furniture",626.09
+2016,Exports,"Minerals, Stone & Glass",603.12
+2016,Exports,Other & Unspecified Goods,260.6
+2016,Exports,Motor Vehicles & Parts,123.7
+2016,Imports,Machinery & Computers,8620.48
+2016,Imports,Electrical & Electronics,8114.88
+2016,Imports,Diamonds & Precious Metals,7495.56
+2016,Imports,Motor Vehicles & Parts,6945.74
+2016,Imports,"Mineral Fuels, Oil & Gas",5807.84
+2016,Imports,"Agriculture, Food & Beverages",5625.3
+2016,Imports,Chemicals & Fertilizers,3724.9
+2016,Imports,Base Metals & Metal Products,3500.99
+2016,Imports,"Textiles, Apparel & Leather",3263.16
+2016,Imports,Plastics & Rubber,2824.37
+2016,Imports,"Wood, Paper & Furniture",2308.35
+2016,Imports,"Optical, Medical & Precision",2191.62
+2016,Imports,Pharmaceuticals,2006.52
+2016,Imports,"Minerals, Stone & Glass",1271.65
+2016,Imports,Other & Unspecified Goods,1190.35
+2016,Imports,"Aircraft, Ships & Rail",910.98
+2015,Exports,Diamonds & Precious Metals,18201.28
+2015,Exports,Electrical & Electronics,10143.64
+2015,Exports,Chemicals & Fertilizers,7437.61
+2015,Exports,Pharmaceuticals,6547.86
+2015,Exports,Machinery & Computers,4413.97
+2015,Exports,"Optical, Medical & Precision",4023.86
+2015,Exports,"Aircraft, Ships & Rail",2992.72
+2015,Exports,Plastics & Rubber,2423.1
+2015,Exports,"Agriculture, Food & Beverages",2137.3
+2015,Exports,Base Metals & Metal Products,2043.31
+2015,Exports,"Textiles, Apparel & Leather",1043.92
+2015,Exports,"Minerals, Stone & Glass",624.84
+2015,Exports,Arms & Ammunition (HS93),596.23
+2015,Exports,"Wood, Paper & Furniture",530.21
+2015,Exports,"Mineral Fuels, Oil & Gas",507.32
+2015,Exports,Other & Unspecified Goods,243.07
+2015,Exports,Motor Vehicles & Parts,151.96
+2015,Imports,Electrical & Electronics,7966.62
+2015,Imports,"Mineral Fuels, Oil & Gas",7390.61
+2015,Imports,Diamonds & Precious Metals,7238.45
+2015,Imports,Machinery & Computers,6665.02
+2015,Imports,"Agriculture, Food & Beverages",5323.33
+2015,Imports,Motor Vehicles & Parts,4733.45
+2015,Imports,Chemicals & Fertilizers,4104.06
+2015,Imports,Base Metals & Metal Products,3544.83
+2015,Imports,"Textiles, Apparel & Leather",3171.28
+2015,Imports,Plastics & Rubber,2723.27
+2015,Imports,"Wood, Paper & Furniture",2185.15
+2015,Imports,"Optical, Medical & Precision",2046.08
+2015,Imports,Pharmaceuticals,1915.67
+2015,Imports,"Minerals, Stone & Glass",1265.8
+2015,Imports,Other & Unspecified Goods,1079.4
+2015,Imports,"Aircraft, Ships & Rail",714.75

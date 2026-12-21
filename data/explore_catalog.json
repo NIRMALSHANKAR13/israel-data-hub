@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "datasets": [
+    {
+      "id": "explore_trade_partners",
+      "title_en": "Foreign Trade by Partner Country",
+      "title_he": "סחר חוץ לפי מדינת שותפה",
+      "subtitle_en": "Top 35 merchandise export destinations and import suppliers (USD Millions).",
+      "subtitle_he": "35 שותפות הסחר המובילות של ישראל ביצוא וביבוא סחורות (מיליוני דולר).",
+      "span": "2015–2025",
+      "source_en": "UN Comtrade (Official Merchandise Trade)",
+      "source_he": "UN Comtrade (נתוני סחר סחורות רשמיים)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_partners_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_partners_he.csv",
+      "time_col": 0,
+      "filter_col": 1,
+      "category_col": 2,
+      "value_cols": [
+        3
+      ],
+      "unit_prefix_en": "$",
+      "unit_en": "M",
+      "unit_prefix_he": "$",
+      "unit_he": "מיליון",
+      "default_top_n": 10,
+      "chronological_asc": false
+    },
+    {
+      "id": "explore_trade_sectors",
+      "title_en": "Foreign Trade by Product Sector (HS)",
+      "title_he": "סחר חוץ לפי ענף מוצר (HS)",
+      "subtitle_en": "What Israel exports and imports across 17 standardized Harmonized System (HS) sectors (USD Millions).",
+      "subtitle_he": "מה ישראל מייצאת ומייבאת ב-17 ענפי סחורות מרכזיים (מיליוני דולר).",
+      "span": "2015–2025",
+      "source_en": "UN Comtrade (HS 2-Digit Chapters)",
+      "source_he": "UN Comtrade (פרקי סיווג HS)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_sectors_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_sectors_he.csv",
+      "time_col": 0,
+      "filter_col": 1,
+      "category_col": 2,
+      "value_cols": [
+        3
+      ],
+      "unit_prefix_en": "$",
+      "unit_en": "M",
+      "unit_prefix_he": "$",
+      "unit_he": "מיליון",
+      "default_top_n": 10,
+      "chronological_asc": false
+    },
+    {
+      "id": "explore_aliyah_origin",
+      "title_en": "Immigration (Aliyah) by Country of Origin",
+      "title_he": "עלייה לישראל לפי ארץ מוצא",
+      "subtitle_en": "Annual arrivals of new immigrants (Olim) broken down by country of origin.",
+      "subtitle_he": "מספר העולים השנתי לישראל בפילוח לפי ארץ מוצא.",
+      "span": "2015–2025",
+      "source_en": "Israel Central Bureau of Statistics (CBS)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_aliyah_origin_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_aliyah_origin_he.csv",
+      "time_col": 0,
+      "filter_col": null,
+      "category_col": 1,
+      "value_cols": [
+        2
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "",
+      "unit_prefix_he": "",
+      "unit_he": "",
+      "default_top_n": 10,
+      "chronological_asc": false
+    },
+    {
+      "id": "explore_knesset_elections",
+      "title_en": "Knesset Election Returns & Party History",
+      "title_he": "תוצאות הבחירות לכנסת והיסטוריית מפלגות",
+      "subtitle_en": "Slice any Knesset term (1949–2026) or trace individual party trajectories across elections.",
+      "subtitle_he": "פילוח כל כנסת (1949–2026) או מעקב אחר מגמת מפלגות לאורך מערכות הבחירות.",
+      "span": "1949–2026",
+      "source_en": "Central Elections Committee (CEC) & Israel Democracy Institute (IDI)",
+      "source_he": "ועדת הבחירות המרכזית והמכון הישראלי לדמוקרטיה",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_all_elections_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_all_elections_he.csv",
+      "time_col": 0,
+      "filter_col": null,
+      "category_col": 1,
+      "value_cols": [
+        2,
+        3,
+        4
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "",
+      "unit_prefix_he": "",
+      "unit_he": "",
+      "default_top_n": 15,
+      "chronological_asc": false
+    }
+  ]
+}
