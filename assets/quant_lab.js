@@ -234,8 +234,11 @@
       lastTable: { headers: [], rows: [], title: 'quant-export' }
     };
 
-    const pane = document.createElement('div');
-    pane.className = 'idh-pane-quant idh-pane-hidden';
+    let pane = root.querySelector('.idh-pane-quant');
+    if (!pane) {
+      pane = document.createElement('div');
+      pane.className = 'idh-pane-quant idh-pane-hidden';
+      }
     pane.innerHTML = `
       <div class="idh-q-subtabs"></div>
       <div class="idh-q-controls"></div>
@@ -313,7 +316,7 @@
           b.classList.toggle('is-active', b.classList.contains('idh-q-mode-btn'));
         });
       });
-      try { renderAll(); } catch (err) { clearStage(T[st.lang].msg.catLoading); }
+      try { renderAll(); } catch (err) { console.error('[QuantStudio]', err); clearStage(String(err && err.message || err)); }
       requestAnimationFrame(() => { resizeChart(); setTimeout(resizeChart, 180); });
     }
 
