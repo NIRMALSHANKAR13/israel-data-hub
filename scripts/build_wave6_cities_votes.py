@@ -26,17 +26,27 @@ HEADERS = {
 }
 
 
-def norm_he(s):
+def _clean_he(s):
     s = re.sub(r"['\"״׳\-–—]", " ", str(s or ""))
-    s = re.sub(r"\s+", " ", s).strip()
+    return re.sub(r"\s+", " ", s).strip()
+
+def norm_he(s):
+    raw = str(s or "")
+    candidates = [_clean_he(raw)]
+    if any("\u0590" <= ch <= "\u05ff" for ch in raw):
+        candidates.append(_clean_he(raw[::-1]))
     aliases = {
         "תל אביב": "תל אביב יפו",
         "תל אביב - יפו": "תל אביב יפו",
         "הרצלייה": "הרצליה",
         "נהרייה": "נהריה",
         "פתח תקווה": "פתח תקוה",
+        "מודיעין מכבים רעות": "מודיעין מכבים רעות",
     }
-    return aliases.get(s, s)
+    for cand in candidates:
+        if cand in aliases:
+            return aliases[cand]
+    return candidates[0]
 
 
 def decode_cec_bytes(raw):
