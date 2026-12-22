@@ -1,0 +1,235 @@
+/* Israel Data Hub: Quantitative Studio Companion (v1.0) */
+.idh-lab .idh-chooser-grid.idh-has-quant {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.idh-lab .idh-choice-card.is-quant {
+  border-top-color: #2A7B6F;
+}
+.idh-lab .idh-choice-card.is-quant::after {
+  background: radial-gradient(circle at 100% 0%, rgba(42, 123, 111, 0.16), transparent 52%);
+}
+.idh-lab .idh-choice-card.is-quant .idh-choice-badge {
+  color: #2A7B6F;
+  background: rgba(42, 123, 111, 0.12);
+}
+
+.idh-pane-quant {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.idh-q-subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--idh-border);
+}
+
+.idh-q-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border: 1px solid var(--idh-border);
+  border-radius: 8px;
+  background: var(--idh-surface-alt);
+}
+
+.idh-q-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.idh-q-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--idh-muted);
+}
+
+.idh-q-inline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid var(--idh-border);
+  border-inline-start: 3px solid var(--idh-navy);
+  border-radius: 8px;
+  background: var(--idh-surface-alt);
+}
+
+.idh-q-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 12.5px;
+  border-radius: 999px;
+  border: 1px solid var(--idh-border);
+  background: transparent !important;
+  color: var(--idh-text) !important;
+  cursor: pointer;
+}
+.idh-q-chip:hover {
+  border-color: var(--idh-accent);
+  color: var(--idh-accent) !important;
+}
+
+.idh-q-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.idh-q-kpi {
+  border: 1px solid var(--idh-border);
+  border-radius: 7px;
+  padding: 9px 11px;
+  background: var(--idh-surface-alt);
+  min-width: 0;
+}
+.idh-q-kpi-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--idh-muted);
+  margin-bottom: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.idh-q-kpi-val {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--idh-text);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+.idh-q-kpi-sub {
+  font-size: 11px;
+  color: var(--idh-muted);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.idh-q-equation {
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border: 1px solid var(--idh-border);
+  border-inline-start: 3px solid var(--idh-accent);
+  border-radius: 6px;
+  background: var(--idh-surface-alt);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--idh-text);
+  font-variant-numeric: tabular-nums;
+  overflow-x: auto;
+}
+
+.idh-q-note {
+  font-size: 12px;
+  color: var(--idh-muted);
+  margin: 6px 0 10px;
+  line-height: 1.45;
+}
+
+.idh-q-chart {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 390px;
+  overflow: hidden;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.idh-q-table-block {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.idh-q-table-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--idh-muted);
+  margin: 0 0 6px;
+}
+.idh-q-sig {
+  color: var(--idh-accent);
+  font-weight: 700;
+}
+.idh-q-warn {
+  color: #b45309;
+  font-weight: 700;
+}
+
+/* Mobile-safe PNG Export Modal (for iOS Safari / in-app webviews) */
+.idh-png-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(15, 23, 42, 0.72);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.idh-png-modal-card {
+  width: 100%;
+  max-width: 640px;
+  max-height: 90vh;
+  overflow: auto;
+  background: var(--global-palette9, #ffffff);
+  color: var(--global-palette3, #1e242b);
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.28);
+}
+.idh-png-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 13.5px;
+  font-weight: 700;
+}
+.idh-png-modal-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+}
+
+@media (max-width: 900px) {
+  .idh-lab .idh-chooser-grid.idh-has-quant {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+@media (max-width: 780px) {
+  .idh-q-controls {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .idh-q-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .idh-q-chart {
+    height: 310px !important;
+  }
+}
