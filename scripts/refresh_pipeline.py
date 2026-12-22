@@ -37,6 +37,7 @@ SCOPES = {
         ('scripts/build_polity_core.py', 240),
         ('scripts/build_polity_gov.py', 240),
         ('scripts/build_wave3b.py', 240),
+        ('scripts/build_wave6_vdem.py', 240),
     ],
 }
 

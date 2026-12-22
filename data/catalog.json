@@ -1304,11 +1304,11 @@
       "id": "large_cities_wellbeing",
       "axis": "CITY",
       "domain": "culture",
-      "span": "19 cities",
+      "span": "18 cities",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/large_cities_wellbeing_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/large_cities_wellbeing_he.csv",
-      "title_en": "19 Major Cities Quality of Life & Housing",
-      "title_he": "איכות חיים ודיור – 19 ערים גדולות",
+      "title_en": "18 Major Cities Quality of Life & Housing",
+      "title_he": "איכות חיים ודיור — 18 הערים הגדולות",
       "source_en": "Israel Central Bureau of Statistics (CBS)",
       "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
       "series": [
@@ -3232,6 +3232,50 @@
           "col": 2,
           "en": "Avg. Years of Schooling",
           "he": "שנות לימוד ממוצעות"
+        }
+      ]
+    },
+    {
+      "id": "vdem_democracy_israel",
+      "axis": "YEAR",
+      "domain": "polity",
+      "span": "1948–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/vdem_democracy_israel_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/vdem_democracy_israel_he.csv",
+      "title_en": "Varieties of Democracy Indices (V-Dem)",
+      "title_he": "מדדי דמוקרטיה ואיזון מוסדי (V-Dem)",
+      "source_en": "V-Dem Institute (Dataset v16, via Our World in Data)",
+      "source_he": "מכון V-Dem (מערך v16, באמצעות Our World in Data)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Electoral Democracy Index (0–1)",
+          "he": "מדד הדמוקרטיה האלקטורלית (0–1)"
+        },
+        {
+          "col": 2,
+          "en": "Liberal Democracy Index (0–1)",
+          "he": "מדד הדמוקרטיה הליברלית (0–1)"
+        },
+        {
+          "col": 3,
+          "en": "Participatory Democracy Index (0–1)",
+          "he": "מדד הדמוקרטיה ההשתתפותית (0–1)"
+        },
+        {
+          "col": 4,
+          "en": "Deliberative Democracy Index (0–1)",
+          "he": "מדד הדמוקרטיה הדיונית (0–1)"
+        },
+        {
+          "col": 5,
+          "en": "Egalitarian Democracy Index (0–1)",
+          "he": "מדד הדמוקרטיה השוויונית (0–1)"
+        },
+        {
+          "col": 6,
+          "en": "Judicial Constraints on Executive (0–1)",
+          "he": "מגבלות שיפוטיות על הרשות המבצעת (0–1)"
         }
       ]
     }
