@@ -9,6 +9,7 @@ CATALOG_FILES = {DATA / 'catalog.json', DATA / 'explore_catalog.json'}
 SCOPES = {
     'demography': [
         ('fetch_demography.py', 180),
+        ('scripts/build_aliyah_waves.py', 180),
     ],
     'worldbank_oecd': [
         ('scripts/build_lab_waves_1_2.py', 240),

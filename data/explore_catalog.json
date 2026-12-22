@@ -314,6 +314,30 @@
       "unit_he": "",
       "default_top_n": 0,
       "chronological_asc": false
+    },
+    {
+      "id": "explore_aliyah_waves",
+      "title_en": "Long-Run Aliyah Waves by Continent (1948–2025)",
+      "title_he": "גלי עלייה ארוכי טווח לפי יבשת מוצא (1948–2025)",
+      "subtitle_en": "Annual immigration to Israel by continent of last residence since statehood (CBS Statistical Abstract Table 2.35).",
+      "subtitle_he": "עולים לישראל לפי יבשת מגורים אחרונה מאז קום המדינה (שנתון סטטיסטי למ\"ס, לוח 2.35).",
+      "span": "1948–2025",
+      "source_en": "Central Bureau of Statistics (CBS Statistical Abstract, Table 2.35)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (שנתון סטטיסטי, לוח 2.35)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_aliyah_waves_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_aliyah_waves_he.csv",
+      "time_col": 0,
+      "filter_col": null,
+      "category_col": 1,
+      "value_cols": [
+        2
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "",
+      "unit_prefix_he": "",
+      "unit_he": "",
+      "default_top_n": 5,
+      "chronological_asc": false
     }
   ]
 }

@@ -3015,6 +3015,55 @@
           "he": "פער מחירי דירות מול אינפלציה (נ\"א)"
         }
       ]
+    },
+    {
+      "id": "lab_aliyah_waves_annual",
+      "axis": "YEAR",
+      "domain": "demography",
+      "span": "1948–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_aliyah_waves_annual_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_aliyah_waves_annual_he.csv",
+      "title_en": "Long-Run Aliyah Waves by Continent",
+      "title_he": "גלי עלייה ארוכי טווח לפי יבשת מוצא",
+      "source_en": "Central Bureau of Statistics (CBS Table 2.35)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (לוח 2.35)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Total Immigrants (Olim)",
+          "he": "סה\"כ עולים"
+        },
+        {
+          "col": 2,
+          "en": "Europe",
+          "he": "אירופה"
+        },
+        {
+          "col": 3,
+          "en": "Asia",
+          "he": "אסיה"
+        },
+        {
+          "col": 4,
+          "en": "Africa",
+          "he": "אפריקה"
+        },
+        {
+          "col": 5,
+          "en": "America & Oceania",
+          "he": "אמריקה ואוקיאניה"
+        },
+        {
+          "col": 6,
+          "en": "Europe / America Share (%)",
+          "he": "חלק אירופה ואמריקה (%)"
+        },
+        {
+          "col": 7,
+          "en": "Asia / Africa Share (%)",
+          "he": "חלק אסיה ואפריקה (%)"
+        }
+      ]
     }
   ]
 }
