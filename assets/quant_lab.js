@@ -1,4 +1,4 @@
-/* Israel Data Hub: Quantitative Studio Companion UI (v2.0.0 — Clean On-Demand Architecture) */
+/* Israel Data Hub: Quantitative Studio Companion UI (v2.2.0 — Cite, Deep-Links, Presets, Residuals) */
 (function () {
   'use strict';
 
@@ -40,10 +40,11 @@
       },
       views: {
         scatter: 'Scatter + 95% CI', lag: 'Lag Correlation (CCF)',
-        fit: 'Actual vs. Fitted', coef: 'Std. Beta Plot',
+        fit: 'Actual vs. Fitted', coef: 'Std. Beta Plot', resid: 'Residuals vs. Fitted',
         lorenz: 'Lorenz Curve', hist: 'Frequency Histogram'
       },
-      btn: { cite: 'Cite', copy: 'Copy', png: 'PNG', csv: 'Download CSV', md: 'Copy Markdown', tex: 'Copy LaTeX', copied: 'Copied!', close: 'Close', pngHint: 'Long-press or tap image to save on mobile', citeTitle: 'Cite This Analysis' },
+      presetsLabel: 'Presets:',
+      btn: { cite: 'Cite', link: 'Copy Link', copy: 'Copy', png: 'PNG', csv: 'Download CSV', md: 'Copy Markdown', tex: 'Copy LaTeX', copied: 'Copied!', close: 'Close', pngHint: 'Long-press or tap image to save on mobile', citeTitle: 'Cite This Analysis' },
       msg: {
         pick: 'Select a dataset and indicator above to run quantitative diagnostics.',
         pickPair: 'Select both X and Y indicators to compute OLS regression and lag correlation.',
@@ -83,10 +84,11 @@
       },
       views: {
         scatter: 'פיזור + רווח סמך 95%', lag: 'מתאם פיגור (CCF)',
-        fit: 'בפועל מול חזוי', coef: 'מקדמי בטא מתוקננים',
+        fit: 'בפועל מול חזוי', coef: 'מקדמי בטא מתוקננים', resid: 'שאריות מול חזוי',
         lorenz: 'עקומת לורנץ', hist: 'היסטוגרמת שכיחויות'
       },
-      btn: { cite: 'ציטוט', copy: 'העתק', png: 'PNG', csv: 'הורדת CSV', md: 'העתק Markdown', tex: 'העתק LaTeX', copied: 'הועתק!', close: 'סגור', pngHint: 'לחיצה ארוכה על התמונה לשמירה בנייד', citeTitle: 'ציטוט הניתוח' },
+      presetsLabel: 'דוגמאות מהירות:',
+      btn: { cite: 'ציטוט', link: 'העתק קישור', copy: 'העתק', png: 'PNG', csv: 'הורדת CSV', md: 'העתק Markdown', tex: 'העתק LaTeX', copied: 'הועתק!', close: 'סגור', pngHint: 'לחיצה ארוכה על התמונה לשמירה בנייד', citeTitle: 'ציטוט הניתוח' },
       msg: {
         pick: 'בחרו מערך נתונים ומדד למעלה להצגת ניתוח כמותי.',
         pickPair: 'בחרו משתנה X ומשתנה Y לחישוב רגרסיית OLS ומתאם פיגור.',
@@ -106,7 +108,10 @@
     const style = document.createElement('style');
     style.id = 'idh-quant-v2-style';
     style.textContent = `
-      .idh-pane-quant .idh-q-subtabs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 14px; }
+      .idh-pane-quant .idh-q-subtabs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+      .idh-pane-quant .idh-q-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 14px; }
+      .idh-pane-quant .idh-q-preset-label { font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.72; margin-inline-end: 4px; }
+      .idh-pane-quant .idh-q-preset-btn { font-size: 12px; padding: 4px 10px; border-radius: 999px; }
       .idh-pane-quant .idh-q-back-pill { margin-inline-start: auto; white-space: nowrap; }
       .idh-pane-quant .idh-q-chart { width: 100%; height: 390px; display: none; }
       .idh-pane-quant .idh-q-chart.is-ready { display: block; }
@@ -339,6 +344,162 @@
     document.body.appendChild(modal);
   }
 
+  function syncUrl(st) {
+    try {
+      const url = new URL(window.location.href);
+      ['quant', 'axis', 'ds', 'col', 'tr', 'dsX', 'colX', 'dsY', 'colY', 'xs', 'view', 'p', 'f', 'm'].forEach(k => url.searchParams.delete(k));
+      if (st.active) {
+        url.searchParams.set('quant', st.sub);
+        if (st.sub === 'ts') {
+          url.searchParams.set('axis', st.axis);
+          if (st.ts.ds) {
+            url.searchParams.set('ds', st.ts.ds);
+            url.searchParams.set('col', String(st.ts.col));
+            if (st.ts.tr && st.ts.tr !== 'raw') url.searchParams.set('tr', st.ts.tr);
+          }
+        } else if (st.sub === 'biv') {
+          url.searchParams.set('axis', st.axis);
+          if (st.biv.dsX) { url.searchParams.set('dsX', st.biv.dsX); url.searchParams.set('colX', String(st.biv.colX)); }
+          if (st.biv.dsY) { url.searchParams.set('dsY', st.biv.dsY); url.searchParams.set('colY', String(st.biv.colY)); }
+          if (st.biv.view && st.biv.view !== 'scatter') url.searchParams.set('view', st.biv.view);
+        } else if (st.sub === 'ols') {
+          url.searchParams.set('axis', st.axis);
+          if (st.ols.dsY) { url.searchParams.set('dsY', st.ols.dsY); url.searchParams.set('colY', String(st.ols.colY)); }
+          if (st.ols.xs.length) url.searchParams.set('xs', st.ols.xs.map(x => `${x.ds}:${x.col}`).join(','));
+          if (st.ols.view && st.ols.view !== 'fit') url.searchParams.set('view', st.ols.view);
+        } else if (st.sub === 'cs') {
+          if (st.cs.dsId) {
+            url.searchParams.set('ds', st.cs.dsId);
+            if (st.cs.timeIdx) url.searchParams.set('p', String(st.cs.timeIdx));
+            if (st.cs.filterIdx) url.searchParams.set('f', String(st.cs.filterIdx));
+            if (st.cs.valIdx) url.searchParams.set('m', String(st.cs.valIdx));
+          }
+          if (st.cs.view && st.cs.view !== 'lorenz') url.searchParams.set('view', st.cs.view);
+        }
+      }
+      window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+    } catch (e) {}
+  }
+
+  function applyUrlParams(st) {
+    const sp = new URLSearchParams(window.location.search);
+    const q = sp.get('quant');
+    if (!q || !['ts', 'biv', 'ols', 'cs'].includes(q)) return false;
+    st.sub = q;
+    const ax = sp.get('axis');
+    if (ax && ['YEAR', 'MONTH', 'KNESSET', 'CITY'].includes(ax)) st.axis = ax;
+    const num = (k, def) => { const v = sp.get(k); if (v === null || v === '') return def; const n = Number(v); return Number.isFinite(n) ? n : def; };
+
+    if (q === 'ts') {
+      const ds = sp.get('ds');
+      if (ds && getDs(st, ds)) {
+        st.ts.ds = ds;
+        const d = getDs(st, ds);
+        st.ts.col = num('col', d?.series?.[0]?.col ?? 1);
+      }
+      const tr = sp.get('tr');
+      if (tr && T.en.transforms[tr]) st.ts.tr = tr;
+    } else if (q === 'biv') {
+      const dx = sp.get('dsX'), dy = sp.get('dsY');
+      if (dx && getDs(st, dx)) { st.biv.dsX = dx; st.biv.colX = num('colX', getDs(st, dx)?.series?.[0]?.col ?? 1); }
+      if (dy && getDs(st, dy)) { st.biv.dsY = dy; st.biv.colY = num('colY', getDs(st, dy)?.series?.[0]?.col ?? 1); }
+      const v = sp.get('view');
+      if (v && ['scatter', 'lag'].includes(v)) st.biv.view = v;
+    } else if (q === 'ols') {
+      const dy = sp.get('dsY');
+      if (dy && getDs(st, dy)) { st.ols.dsY = dy; st.ols.colY = num('colY', getDs(st, dy)?.series?.[0]?.col ?? 1); }
+      const xsRaw = sp.get('xs');
+      if (xsRaw) {
+        st.ols.xs = xsRaw.split(',').slice(0, 5).map(tok => {
+          const [id, c] = tok.split(':');
+          const d = getDs(st, id);
+          return d ? { ds: id, col: Number.isFinite(Number(c)) ? Number(c) : (d.series?.[0]?.col ?? 1) } : null;
+        }).filter(Boolean);
+      }
+      const v = sp.get('view');
+      if (v && ['fit', 'coef', 'resid'].includes(v)) st.ols.view = v;
+    } else if (q === 'cs') {
+      const ds = sp.get('ds');
+      if (ds && (st.expCat?.datasets || []).some(d => d.id === ds)) {
+        st.cs.dsId = ds;
+        st.cs.timeIdx = Math.max(0, num('p', 0));
+        st.cs.filterIdx = Math.max(0, num('f', 0));
+        st.cs.valIdx = Math.max(0, num('m', 0));
+        st.cs.csv = null;
+      }
+      const v = sp.get('view');
+      if (v && ['lorenz', 'hist'].includes(v)) st.cs.view = v;
+    }
+    return true;
+  }
+
+  function resolvePresets(st) {
+    const out = [];
+    const yr = (st.cmpCat?.datasets || []).filter(d => d.axis === 'YEAR' && d.series && d.series.length);
+    const findYr = (re, excludeIds = []) => yr.find(d => !excludeIds.includes(d.id) && re.test(`${d.id} ${d.title_en || ''}`));
+    const firstCol = d => d?.series?.[0]?.col ?? 1;
+
+    const aliyah = findYr(/aliyah|immigra/i);
+    const fiscal = findYr(/fiscal|deficit|budget|debt/i, aliyah ? [aliyah.id] : []);
+    const inflation = findYr(/inflation|cpi|consumer price/i, [aliyah?.id, fiscal?.id].filter(Boolean));
+    const gdp = findYr(/gdp|growth|product/i, [aliyah?.id, fiscal?.id, inflation?.id].filter(Boolean));
+    const labor = findYr(/unemploy|labor|labour|wage|housing/i, [aliyah?.id, fiscal?.id, inflation?.id, gdp?.id].filter(Boolean));
+
+    if (aliyah) {
+      out.push({
+        en: 'Aliyah Trend (TS)', he: 'מגמת עלייה (סדרה עתית)',
+        apply: () => { st.sub = 'ts'; st.axis = 'YEAR'; st.ts = { ds: aliyah.id, col: firstCol(aliyah), tr: 'raw' }; }
+      });
+    }
+    if (fiscal && (inflation || gdp)) {
+      const yDs = inflation || gdp;
+      out.push({
+        en: inflation ? 'Fiscal Balance vs. Inflation' : 'Fiscal Balance vs. GDP',
+        he: inflation ? 'מאזן פיסקלי מול אינפלציה' : 'מאזן פיסקלי מול תמ״ג',
+        apply: () => { st.sub = 'biv'; st.axis = 'YEAR'; st.biv = { dsX: fiscal.id, colX: firstCol(fiscal), dsY: yDs.id, colY: firstCol(yDs), view: 'scatter' }; }
+      });
+    }
+    if (aliyah && (labor || gdp || inflation)) {
+      const yDs = labor || gdp || inflation;
+      out.push({
+        en: 'Aliyah Lag Effect (CCF)', he: 'מתאם פיגור לעלייה (CCF)',
+        apply: () => { st.sub = 'biv'; st.axis = 'YEAR'; st.biv = { dsX: aliyah.id, colX: firstCol(aliyah), dsY: yDs.id, colY: firstCol(yDs), view: 'lag' }; }
+      });
+    }
+    const olsPool = [gdp, fiscal, inflation, labor, aliyah].filter(Boolean);
+    if (olsPool.length >= 3) {
+      const dep = olsPool[0], preds = olsPool.slice(1, 4);
+      out.push({
+        en: 'Macro Multiple OLS (VIF)', he: 'רגרסיית מאקרו מרובה (VIF)',
+        apply: () => { st.sub = 'ols'; st.axis = 'YEAR'; st.ols = { dsY: dep.id, colY: firstCol(dep), xs: preds.map(d => ({ ds: d.id, col: firstCol(d) })), view: 'fit' }; }
+      });
+    }
+    const expList = st.expCat?.datasets || [];
+    const csDs = expList.find(d => /localit|municipal|cit|trade|knesset|election|sector/i.test(`${d.id} ${d.title_en || ''}`)) || expList[0];
+    if (csDs) {
+      out.push({
+        en: 'Concentration (Gini & HHI)', he: 'מדדי ריכוזיות (ג׳יני ו-HHI)',
+        apply: () => { st.sub = 'cs'; st.cs = { dsId: csDs.id, timeIdx: 0, filterIdx: 0, valIdx: 0, view: 'lorenz', csv: null, csvLang: null, periods: [], filters: [] }; }
+      });
+    }
+    return out;
+  }
+
+  function renderPresets(root) {
+    const st = getState(root);
+    const u = uiParts(ensurePane(root));
+    const presets = resolvePresets(st);
+    st.presets = presets;
+    if (!presets.length) {
+      u.presetsEl.style.display = 'none';
+      return;
+    }
+    u.presetsEl.style.display = 'flex';
+    u.presetsEl.innerHTML =
+      `<span class="idh-q-preset-label">${esc(T[st.lang].presetsLabel)}</span>` +
+      presets.map((pr, i) => `<button type="button" class="idh-lab-btn idh-q-preset-btn" data-qpreset="${i}">${esc(st.lang === 'he' ? pr.he : pr.en)}</button>`).join('');
+  }
+
   function getState(root) {
     let st = stateByRoot.get(root);
     if (!st) {
@@ -390,6 +551,7 @@
       pane.className = 'idh-pane-quant idh-pane-hidden';
       pane.innerHTML = `
         <div class="idh-q-subtabs"></div>
+        <div class="idh-q-presets" style="display:none"></div>
         <div class="idh-q-controls"></div>
         <div class="idh-q-inline-bar" style="display:none"></div>
         <div class="idh-q-kpi-grid"></div>
@@ -406,6 +568,7 @@
           <span class="idh-q-sources"></span>
           <div class="idh-lab-group">
             <button type="button" class="idh-lab-btn idh-q-cite"></button>
+            <button type="button" class="idh-lab-btn idh-q-link"></button>
             <button type="button" class="idh-lab-btn idh-q-md"></button>
             <button type="button" class="idh-lab-btn idh-q-tex"></button>
             <button type="button" class="idh-lab-btn idh-q-png"></button>
@@ -511,6 +674,7 @@
   function uiParts(pane) {
     return {
       subtabsEl: pane.querySelector('.idh-q-subtabs'),
+      presetsEl: pane.querySelector('.idh-q-presets'),
       controlsEl: pane.querySelector('.idh-q-controls'),
       inlineBar: pane.querySelector('.idh-q-inline-bar'),
       kpiEl: pane.querySelector('.idh-q-kpi-grid'),
@@ -524,6 +688,7 @@
       footerEl: pane.querySelector('.idh-lab-footer'),
       srcEl: pane.querySelector('.idh-q-sources'),
       citeBtn: pane.querySelector('.idh-q-cite'),
+      linkBtn: pane.querySelector('.idh-q-link'),
       mdBtn: pane.querySelector('.idh-q-md'),
       texBtn: pane.querySelector('.idh-q-tex'),
       pngBtn: pane.querySelector('.idh-q-png'),
@@ -570,10 +735,12 @@
       `<button type="button" class="idh-lab-btn idh-q-back-pill">${esc(t.back)}</button>`;
     const b = t.btn;
     u.citeBtn.textContent = b.cite;
+    u.linkBtn.textContent = b.link;
     u.mdBtn.textContent = b.md;
     u.texBtn.textContent = b.tex;
     u.pngBtn.textContent = b.png;
     u.csvBtn.textContent = b.csv;
+    renderPresets(root);
   }
 
   function renderControls(root) {
@@ -611,7 +778,7 @@
     }
 
     if (st.sub === 'ols') {
-      u.controlsEl.innerHTML = `${axisField}<div class="idh-q-field"><label class="idh-q-label">${esc(L.depDs)}</label><select class="idh-lab-select idh-q-oy-ds">${dsOptionsHTML(st, st.axis, st.ols.dsY)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.depCol)}</label><select class="idh-lab-select idh-q-oy-col">${colOptionsHTML(st, st.ols.dsY, st.ols.colY)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.view)}</label><select class="idh-lab-select idh-q-o-view"><option value="fit"${st.ols.view === 'fit' ? ' selected' : ''}>${esc(t.views.fit)}</option><option value="coef"${st.ols.view === 'coef' ? ' selected' : ''}>${esc(t.views.coef)}</option></select></div>`;
+      u.controlsEl.innerHTML = `${axisField}<div class="idh-q-field"><label class="idh-q-label">${esc(L.depDs)}</label><select class="idh-lab-select idh-q-oy-ds">${dsOptionsHTML(st, st.axis, st.ols.dsY)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.depCol)}</label><select class="idh-lab-select idh-q-oy-col">${colOptionsHTML(st, st.ols.dsY, st.ols.colY)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.view)}</label><select class="idh-lab-select idh-q-o-view"><option value="fit"${st.ols.view === 'fit' ? ' selected' : ''}>${esc(t.views.fit)}</option><option value="coef"${st.ols.view === 'coef' ? ' selected' : ''}>${esc(t.views.coef)}</option><option value="resid"${st.ols.view === 'resid' ? ' selected' : ''}>${esc(t.views.resid)}</option></select></div>`;
       u.controlsEl.querySelector('.idh-q-axis').onchange = e => { st.axis = e.target.value; st.ols.dsY = ''; st.ols.xs = []; renderAll(root); };
       u.controlsEl.querySelector('.idh-q-oy-ds').onchange = e => { st.ols.dsY = e.target.value; const d = getDs(st, st.ols.dsY); st.ols.colY = d?.series?.[0]?.col ?? 1; renderAll(root); };
       u.controlsEl.querySelector('.idh-q-oy-col').onchange = e => { st.ols.colY = Number(e.target.value); runCurrent(root); };
@@ -696,11 +863,11 @@
         backgroundColor: 'transparent', animationDuration: 260,
         tooltip: { trigger: 'axis', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text, fontSize: 12.5 } },
         legend: { top: 0, textStyle: { color: th.text, fontSize: 12 } },
-        grid: { top: 36, left: 16, right: 20, bottom: 32, containLabel: true },
+        grid: { top: 36, left: 16, right: 24, bottom: 32, containLabel: true },
         xAxis: { type: 'category', data: rows.map(r => r.label), axisLabel: { color: th.muted, fontSize: 10.5, rotate: rows.length > 14 ? 35 : 0 } },
         yAxis: { type: 'value', scale: true, axisLabel: { color: th.muted, fontSize: 11 }, splitLine: { lineStyle: { color: th.grid } } },
         series: [
-          { name: `${lbl} (${t.transforms[st.ts.tr]})`, type: 'line', showSymbol: rows.length <= 24, lineStyle: { width: 2.4, color: COLOR_A }, itemStyle: { color: COLOR_A }, markLine: { silent: true, symbol: 'none', lineStyle: { type: 'dotted', color: COLOR_C }, data: [{ yAxis: d.mean, name: 'Mean' }] }, data: rows.map(r => +r.val.toFixed(4)) },
+          { name: `${lbl} (${t.transforms[st.ts.tr]})`, type: 'line', showSymbol: rows.length <= 24, lineStyle: { width: 2.4, color: COLOR_A }, itemStyle: { color: COLOR_A }, markLine: { silent: true, symbol: 'none', lineStyle: { type: 'dotted', color: COLOR_C }, label: { position: 'insideEndTop', color: COLOR_C, fontSize: 11, formatter: () => (st.lang === 'he' ? 'ממוצע: ' : 'Mean: ') + fmt(d.mean, 2) }, data: [{ yAxis: d.mean, name: 'Mean' }] }, data: rows.map(r => +r.val.toFixed(4)) },
           ...(trendLine.length ? [{ name: st.lang === 'he' ? 'מגמה (OLS)' : 'OLS Trend', type: 'line', showSymbol: false, lineStyle: { width: 2, type: 'dashed', color: COLOR_B }, data: trendLine }] : [])
         ]
       }, true);
@@ -782,6 +949,34 @@
       if (st.ols.view === 'coef') {
         const preds = res.coefs.slice(1);
         ch.setOption({ backgroundColor: 'transparent', animationDuration: 260, tooltip: { trigger: 'axis', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text } }, grid: { top: 20, left: 160, right: 32, bottom: 28, containLabel: false }, xAxis: { type: 'value', name: 'Std. β', axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, yAxis: { type: 'category', data: xLabels, axisLabel: { color: th.text, width: 145, overflow: 'truncate' } }, series: [{ type: 'bar', barMaxWidth: 24, data: preds.map(c => ({ value: +(c.stdBeta || 0).toFixed(3), itemStyle: { color: (c.stdBeta || 0) >= 0 ? COLOR_A : COLOR_B } })) }] }, true);
+      } else if (st.ols.view === 'resid') {
+        const resids = res.fitted.map(f => ({ label: f.label, yhat: f.yhat, e: f.y - f.yhat }));
+        const rss = resids.reduce((acc, r) => acc + r.e * r.e, 0);
+        const rmse = Math.sqrt(rss / Math.max(1, res.dfResid || resids.length));
+        const band2 = +(2 * rmse).toFixed(4);
+        ch.setOption({
+          backgroundColor: 'transparent', animationDuration: 260,
+          tooltip: {
+            trigger: 'item', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text, fontSize: 12.5 },
+            formatter: p => `<strong>${esc(p.data.name)}</strong><br/>Fitted (Ŷ): ${fmt(p.data.value[0], 3)}<br/>Residual (Y − Ŷ): ${fmt(p.data.value[1], 3)}`
+          },
+          grid: { top: 28, left: 16, right: 24, bottom: 42, containLabel: true },
+          xAxis: { type: 'value', scale: true, name: 'Fitted (Ŷ)', nameLocation: 'middle', nameGap: 28, nameTextStyle: { color: COLOR_A, fontSize: 11.5 }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } },
+          yAxis: { type: 'value', scale: true, name: 'Residual (Y − Ŷ)', nameTextStyle: { color: COLOR_B, fontSize: 11.5 }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } },
+          series: [{
+            name: 'Residuals', type: 'scatter', symbolSize: resids.length <= 28 ? 10 : 7,
+            itemStyle: { color: COLOR_A, opacity: 0.85 },
+            data: resids.map(r => ({ name: r.label, value: [+r.yhat.toFixed(4), +r.e.toFixed(4)] })),
+            markLine: {
+              silent: true, symbol: 'none',
+              data: [
+                { yAxis: 0, lineStyle: { color: COLOR_B, width: 1.8, type: 'dashed' }, label: { position: 'insideEndTop', color: COLOR_B, fontSize: 11, formatter: '0' } },
+                { yAxis: band2, lineStyle: { color: th.muted, width: 1, type: 'dotted' }, label: { position: 'insideEndTop', color: th.muted, fontSize: 10.5, formatter: '+2σ' } },
+                { yAxis: -band2, lineStyle: { color: th.muted, width: 1, type: 'dotted' }, label: { position: 'insideEndBottom', color: th.muted, fontSize: 10.5, formatter: '−2σ' } }
+              ]
+            }
+          }]
+        }, true);
       } else {
         ch.setOption({ backgroundColor: 'transparent', animationDuration: 260, tooltip: { trigger: 'axis', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text } }, legend: { top: 0, textStyle: { color: th.text } }, grid: { top: 36, left: 16, right: 20, bottom: 32, containLabel: true }, xAxis: { type: 'category', data: res.fitted.map(f => f.label), axisLabel: { color: th.muted, rotate: res.fitted.length > 14 ? 35 : 0 } }, yAxis: { type: 'value', scale: true, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, series: [{ name: 'Actual Y', type: 'line', lineStyle: { width: 2.4, color: COLOR_A }, itemStyle: { color: COLOR_A }, data: res.fitted.map(f => +f.y.toFixed(3)) }, { name: 'Fitted Ŷ', type: 'line', lineStyle: { width: 2.2, type: 'dashed', color: COLOR_B }, itemStyle: { color: COLOR_B }, data: res.fitted.map(f => +f.yhat.toFixed(3)) }] }, true);
       }
@@ -812,6 +1007,9 @@
       }
       renderControls(root);
     }
+    if (st.cs.periods.length && st.cs.timeIdx >= st.cs.periods.length) st.cs.timeIdx = 0;
+    if (st.cs.filters.length && st.cs.filterIdx >= st.cs.filters.length) st.cs.filterIdx = 0;
+    if (ds.value_cols.length && st.cs.valIdx >= ds.value_cols.length) st.cs.valIdx = 0;
     const activeP = st.cs.periods[st.cs.timeIdx], activeF = st.cs.filters[st.cs.filterIdx], vCol = ds.value_cols[st.cs.valIdx];
     const items = [];
     for (const r of st.cs.csv.rows) {
@@ -847,6 +1045,7 @@
 
   async function runCurrent(root) {
     const st = getState(root);
+    if (st.active) syncUrl(st);
     const t = T[st.lang];
     if (!window.IDHQuantMath) {
       clearStage(root, t.msg.mathMissing);
@@ -891,6 +1090,7 @@
     if (!st.cmpCat) {
       clearStage(root, T[st.lang].msg.catLoading);
       await loadCatalogs(root);
+      renderPresets(root);
     }
     renderControls(root);
     await runCurrent(root);
@@ -900,6 +1100,7 @@
   function closeStudio(root) {
     const st = getState(root);
     st.active = false;
+    syncUrl(st);
     root.querySelector('.idh-pane-quant')?.classList.add('idh-pane-hidden');
     root.querySelector('.idh-pane-chooser')?.classList.remove('idh-pane-hidden');
   }
@@ -909,6 +1110,17 @@
     if (card) {
       const root = card.closest('.idh-lab');
       if (root) { e.preventDefault(); e.stopPropagation(); openStudio(root); }
+      return;
+    }
+    const presetBtn = e.target.closest('.idh-pane-quant [data-qpreset]');
+    if (presetBtn) {
+      const root = presetBtn.closest('.idh-lab');
+      if (root) {
+        e.preventDefault();
+        const st = getState(root);
+        const pr = st.presets?.[Number(presetBtn.dataset.qpreset)];
+        if (pr) { pr.apply(); openStudio(root, st.sub); }
+      }
       return;
     }
     const subBtn = e.target.closest('.idh-pane-quant [data-qsub]');
@@ -941,7 +1153,11 @@
     const strip = s => String(s).replace(/<[^>]+>/g, '');
 
     if (e.target.closest('.idh-q-cite') && st.lastTable.rows.length) {
+      syncUrl(st);
       openCiteModal(root, st);
+    } else if (e.target.closest('.idh-q-link')) {
+      syncUrl(st);
+      copyText(window.location.href, e.target.closest('.idh-q-link'), st.lang, 'link');
     } else if (e.target.closest('.idh-q-png')) {
       exportPngMobileSafe(st.chart, `israel-data-quant-${st.sub}-${st.lang}.png`, root, st.lang);
     } else if (e.target.closest('.idh-q-csv') && st.lastTable.rows.length) {
@@ -957,7 +1173,10 @@
     if (root.dataset.quantV2Watched) return;
     root.dataset.quantV2Watched = '1';
     ensureCard(root);
-    loadCatalogs(root);
+    loadCatalogs(root).then(() => {
+      const st = getState(root);
+      if (applyUrlParams(st)) openStudio(root, st.sub);
+    });
 
     let raf = 0;
     const mo = new MutationObserver(() => {
@@ -985,10 +1204,7 @@
       }).observe(root);
     }
 
-    const qp = new URLSearchParams(window.location.search).get('quant');
-    if (qp && ['ts', 'biv', 'ols', 'cs'].includes(qp)) {
-      setTimeout(() => openStudio(root, qp), 250);
-    }
+
   }
 
   function boot() {
