@@ -1,0 +1,147 @@
+{
+  "last_refresh_utc": "2026-12-22T04:38:17Z",
+  "scope": "all",
+  "files_updated": 23,
+  "runs": [
+    {
+      "scope": "demography",
+      "script": "fetch_demography.py",
+      "status": "OK",
+      "changed": 3,
+      "note": "OK"
+    },
+    {
+      "scope": "demography",
+      "script": "scripts/build_aliyah_waves.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "worldbank_oecd",
+      "script": "scripts/build_lab_waves_1_2.py",
+      "status": "TIMEOUT",
+      "changed": 0,
+      "note": "Exceeded 240s (rolled back)"
+    },
+    {
+      "scope": "worldbank_oecd",
+      "script": "scripts/build_oecd_benchmarks.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "trade",
+      "script": "scripts/build_explore_datasets.py",
+      "status": "OK",
+      "changed": 4,
+      "note": "OK"
+    },
+    {
+      "scope": "trade",
+      "script": "scripts/build_bilateral_matrix.py",
+      "status": "TIMEOUT",
+      "changed": 0,
+      "note": "Exceeded 360s (rolled back)"
+    },
+    {
+      "scope": "trade",
+      "script": "scripts/build_hs_hierarchy.py",
+      "status": "OK",
+      "changed": 5,
+      "note": "OK"
+    },
+    {
+      "scope": "trade",
+      "script": "scripts/build_hs_tree.py",
+      "status": "OK",
+      "changed": 1,
+      "note": "OK"
+    },
+    {
+      "scope": "cbs_macro",
+      "script": "scripts/build_gdp_labor.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "cbs_macro",
+      "script": "scripts/build_prices_monetary.py",
+      "status": "OK",
+      "changed": 2,
+      "note": "OK"
+    },
+    {
+      "scope": "cbs_macro",
+      "script": "scripts/build_econ_extra.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "cbs_macro",
+      "script": "scripts/build_society_cbs.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "cbs_macro",
+      "script": "scripts/build_society_cbs_batch2.py",
+      "status": "OK",
+      "changed": 4,
+      "note": "OK"
+    },
+    {
+      "scope": "cbs_macro",
+      "script": "scripts/patch_society_cbs.py",
+      "status": "OK",
+      "changed": 4,
+      "note": "OK"
+    },
+    {
+      "scope": "cbs_macro",
+      "script": "scripts/build_wave3a.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "cbs_macro",
+      "script": "scripts/build_macro_monitor.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "polity",
+      "script": "scripts/build_polity_api.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "polity",
+      "script": "scripts/build_polity_core.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "polity",
+      "script": "scripts/build_polity_gov.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    },
+    {
+      "scope": "polity",
+      "script": "scripts/build_wave3b.py",
+      "status": "OK",
+      "changed": 0,
+      "note": "OK"
+    }
+  ]
+}
