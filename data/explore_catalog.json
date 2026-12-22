@@ -101,6 +101,32 @@
       "chronological_asc": false
     },
     {
+      "id": "explore_knesset_all_lists",
+      "title_en": "All Contesting Knesset Lists & Below-Threshold Parties (1949–2026)",
+      "title_he": "כל הרשימות המתמודדות לכנסת ומפלגות מתחת לאחוז החסימה (1949–2026)",
+      "subtitle_en": "Every competing slate across all 26 Knessets (690 lists), filterable by Passed Threshold, Near Miss, or Minor List.",
+      "subtitle_he": "כל 690 הרשימות שהתמודדו ב-26 מערכות הבחירות לכנסת, כולל סינון לפי עברה אחוז חסימה, קרובה לחסימה או רשימה קטנה.",
+      "span": "1949–2026",
+      "source_en": "Central Elections Committee (CEC), data.gov.il & Israel Democracy Institute (IDI)",
+      "source_he": "ועדת הבחירות המרכזית, data.gov.il והמכון הישראלי לדמוקרטיה",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_knesset_all_lists_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_knesset_all_lists_he.csv",
+      "time_col": 0,
+      "filter_col": 1,
+      "category_col": 2,
+      "value_cols": [
+        3,
+        4,
+        5
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "",
+      "unit_prefix_he": "",
+      "unit_he": "",
+      "default_top_n": 15,
+      "chronological_asc": false
+    },
+    {
       "id": "explore_gov_expenditure",
       "title_en": "General Government Expenditure by Function (COFOG)",
       "title_he": "הוצאות המגזר הממשלתי לפי מטרה (COFOG)",

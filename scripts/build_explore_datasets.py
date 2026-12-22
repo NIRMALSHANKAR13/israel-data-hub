@@ -362,6 +362,9 @@ explore_catalog = {
 
 with open(DATA / 'explore_catalog.json', 'w', encoding='utf-8') as f:
     json.dump(explore_catalog, f, ensure_ascii=False, indent=2)
+if (DATA / 'knesset_all_lists_1949_2026.csv').exists():
+    import subprocess, sys as _sys
+    subprocess.run([_sys.executable, str(Path(__file__).resolve().parent / 'sync_knesset_all_lists_catalog.py')], check=True)
 
 print("\n=== EXPLORE & SLICE QA SUMMARY ===")
 print(f"Trade Partners: {len(p_rows_en)} EN / {len(p_rows_he)} HE | Years: {p_span} | Unmapped Hebrew ISOs: {unmapped_isos or 'NONE'}")

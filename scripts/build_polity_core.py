@@ -135,13 +135,17 @@ WASTED = [
     ('K25 (2022)',      'כנסת 25 (2022)',       40, 3.25, 8.8, 0.42),
     ('K26 (2026)',      'כנסת 26 (2026)',       36, 3.25, 5.3, 0.31),
 ]
-write_bilingual(
-    'wasted_votes_threshold',
-    ['Knesset', 'Competing Lists', 'Wasted Votes Share (%)', 'Electoral Threshold (%)', 'Wasted Votes (Millions)'],
-    ['כנסת', 'רשימות מתמודדות', 'שיעור הקולות האבודים (%)', 'אחוז החסימה (%)', 'קולות אבודים (מיליונים)'],
-    [[r[0], r[2], r[4], r[3], r[5]] for r in WASTED],
-    [[r[1], r[2], r[4], r[3], r[5]] for r in WASTED],
-)
+if (DATA / 'knesset_threshold_summary_1949_2026.csv').exists():
+    import subprocess, sys as _sys
+    subprocess.run([_sys.executable, str(Path(__file__).resolve().parent / 'sync_knesset_all_lists_catalog.py')], check=True)
+else:
+    write_bilingual(
+        'wasted_votes_threshold',
+        ['Knesset', 'Competing Lists', 'Wasted Votes Share (%)', 'Electoral Threshold (%)', 'Wasted Votes (Millions)'],
+        ['כנסת', 'רשימות מתמודדות', 'שיעור הקולות האבודים (%)', 'אחוז החסימה (%)', 'קולות אבודים (מיליונים)'],
+        [[r[0], r[2], r[4], r[3], r[5]] for r in WASTED],
+        [[r[1], r[2], r[4], r[3], r[5]] for r in WASTED],
+    )
 
 # ------------------------------------------------------------------
 # MODULES 3 & 6: Live Knesset OData (Fragmentation / ENPP + Term Longevity)

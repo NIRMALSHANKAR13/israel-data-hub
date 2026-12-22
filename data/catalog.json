@@ -2051,13 +2051,13 @@
       "id": "wasted_votes_threshold",
       "axis": "KNESSET",
       "domain": "polity",
-      "span": "K1–K26 (15 terms)",
+      "span": "K1–K26 (26 terms)",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/wasted_votes_threshold_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/wasted_votes_threshold_he.csv",
       "title_en": "Wasted Votes & Electoral Threshold",
       "title_he": "קולות אבודים ואחוז החסימה",
-      "source_en": "Central Elections Committee (CEC)",
-      "source_he": "ועדת הבחירות המרכזית",
+      "source_en": "Central Elections Committee (CEC), data.gov.il & IDI",
+      "source_he": "ועדת הבחירות המרכזית, data.gov.il והמכון הישראלי לדמוקרטיה",
       "series": [
         {
           "col": 1,
@@ -2078,6 +2078,16 @@
           "col": 4,
           "en": "Wasted Votes (Millions)",
           "he": "קולות אבודים (מיליונים)"
+        },
+        {
+          "col": 5,
+          "en": "Effective Parties - Votes (ENPV)",
+          "he": "מספר מפלגות אפקטיבי - קולות (ENPV)"
+        },
+        {
+          "col": 6,
+          "en": "Gallagher Disproportionality (LSq)",
+          "he": "מדד אי-יחסיות גלאגר (LSq)"
         }
       ]
     },
