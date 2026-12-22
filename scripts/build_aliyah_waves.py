@@ -26,11 +26,12 @@ def parse_year_label(val):
     if val is None:
         return None
     s = str(val).strip()
-    if re.fullmatch(r'(?:19|20)\d{2}', s):
-        y = int(s)
-        return y if 1948 <= y <= 2026 else None
     if '15.5' in s and '31.12.1948' in s:
         return 1948
+    m = re.match(r'^((?:19|20)\d{2})(?:\s*[\(\*\-–—].*)?$', s)
+    if m:
+        y = int(m.group(1))
+        return y if 1948 <= y <= 2026 else None
     return None
 
 req = urllib.request.Request(URL, headers=HEADERS)
