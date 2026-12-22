@@ -118,7 +118,9 @@
       .idh-pane-quant .idh-q-preset-btn { font-size: 12px; padding: 4px 10px; border-radius: 999px; }
       .idh-pane-quant .idh-q-actions-end { margin-inline-start: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
       .idh-pane-quant .idh-q-back-pill, .idh-pane-quant .idh-q-guide-btn { white-space: nowrap; }
-      .idh-pane-quant .idh-q-kpi-label { text-transform: none !important; letter-spacing: 0.01em; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+      .idh-pane-quant .idh-q-kpi { overflow: visible; }
+      .idh-pane-quant .idh-q-kpi-label { text-transform: none !important; letter-spacing: 0.01em; white-space: normal !important; overflow: visible !important; line-height: 1.28; display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; }
+      .idh-pane-quant .idh-q-kpi-label > span:first-child { min-width: 0; }
       .idh-pane-quant .idh-q-kpi-tip { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%; border: 1px solid currentColor; font-size: 10px; line-height: 1; opacity: 0.55; cursor: help; flex-shrink: 0; }
       .idh-pane-quant .idh-q-kpi-tip:hover { opacity: 1; }
       .idh-q-guide-card { max-width: 760px; max-height: 84vh; overflow-y: auto; }
@@ -1022,9 +1024,9 @@
       { label: isHe ? 'תצפיות (n / df)' : 'Observations (n / df)', val: `${res.n} (${res.df})`, tip: isHe ? 'מספר התצפיות החופפות ודרגות החופש' : 'Overlapping observations (n) and residual degrees of freedom (df)' },
       { label: isHe ? 'מתאם ליניארי (r)' : 'Linear Correlation (r)', val: `${res.r >= 0 ? '+' : ''}${fmt(res.r, 3)}`, sub: `p = ${fmtP(res.pSlope)} ${M.sigStars(res.pSlope)}`, tip: isHe ? 'מתאם פירסון (‎−1 עד ‎+1) ומובהקות p' : 'Pearson r (−1 to +1): strength and direction of a linear relationship' },
       { label: isHe ? 'מתאם דרגות (ρ)' : 'Rank Correlation (ρ)', val: `${res.spearmanRho >= 0 ? '+' : ''}${fmt(res.spearmanRho, 3)}`, sub: `p = ${fmtP(res.pSpear)}`, tip: isHe ? 'מתאם ספירמן לפי דירוג — עמיד לחריגים' : 'Spearman ρ: rank-based correlation robust to outliers and curves' },
-      { label: isHe ? 'שונות מוסברת (R²)' : 'Variance Explained (R² / Adj. R²)', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות ב-Y שמוסבר על ידי X (0 עד 1)' : 'Share of Y variance explained by X (0 to 1); Adjusted R² penalizes complexity' },
+      { label: isHe ? 'שונות מוסברת (R²)' : 'Model Fit (R² / Adj.)', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות ב-Y שמוסבר על ידי X (0 עד 1)' : 'Share of Y variance explained by X (0 to 1); Adjusted R² penalizes complexity' },
       { label: isHe ? 'שגיאת חיזוי (RMSE)' : 'Avg. Error (RMSE)', val: fmt(res.rmse, 3), tip: isHe ? 'שגיאת חיזוי אופיינית ביחידות Y' : 'Root Mean Squared Error: typical prediction error in units of Y' },
-      { label: isHe ? 'מתאם עצמי (DW)' : 'Autocorrelation (Durbin-Watson)', val: fmt(res.durbinWatson, 2), tip: isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Tests residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation' }
+      { label: isHe ? 'מתאם עצמי (DW)' : 'Autocorrelation (DW)', val: fmt(res.durbinWatson, 2), tip: isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Tests residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation' }
     ]);
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
     if (ch) {
@@ -1064,11 +1066,11 @@
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Sources: ') + srcs.join(' · ');
     const isHe = st.lang === 'he';
     setKPIs(u, [
-      { label: isHe ? 'תצפיות / מסבירים (n / k)' : 'Observations / Predictors (n / k)', val: `${res.n} / ${res.k}`, sub: `df = ${res.dfResid}`, tip: isHe ? 'מספר תצפיות מלאות (n), משתנים מסבירים (k) ודרגות חופש' : 'Complete observations (n), number of predictors (k), and residual df' },
-      { label: isHe ? 'שונות מוסברת (R² / Adj.)' : 'Variance Explained (R² / Adj. R²)', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות המוסברת; העדיפו R² מתואם להשוואת מודלים' : 'Share of Y variance explained; prefer Adjusted R² when adding predictors' },
+      { label: isHe ? 'תצפיות / מסבירים (n / k)' : 'Sample / Predictors (n / k)', val: `${res.n} / ${res.k}`, sub: `df = ${res.dfResid}`, tip: isHe ? 'מספר תצפיות מלאות (n), משתנים מסבירים (k) ודרגות חופש' : 'Complete observations (n), number of predictors (k), and residual df' },
+      { label: isHe ? 'שונות מוסברת (R² / Adj.)' : 'Model Fit (R² / Adj.)', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות המוסברת; העדיפו R² מתואם להשוואת מודלים' : 'Share of Y variance explained; prefer Adjusted R² when adding predictors' },
       { label: isHe ? 'מבחן מודל כולל (F-stat)' : 'Overall Model Test (F-stat)', val: fmt(res.fStat, 2), sub: `p = ${fmtP(res.fP)} ${M.sigStars(res.fP)}`, tip: isHe ? 'בודק אם כל המסבירים יחד מובהקים' : 'Tests whether all predictors jointly explain Y better than a flat mean' },
       { label: isHe ? 'איזון התאמה (AIC / BIC)' : 'Model Fit Penalty (AIC / BIC)', val: `${fmt(res.aic, 1)} / ${fmt(res.bic, 1)}`, tip: isHe ? 'נמוך יותר עדיף בהשוואת מודלים על אותו מדגם' : 'Information criteria penalizing complexity; lower is better on the same n' },
-      { label: isHe ? 'מתאם עצמי (DW)' : 'Autocorrelation (Durbin-Watson)', val: fmt(res.durbinWatson, 2), tip: isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Checks residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation' }
+      { label: isHe ? 'מתאם עצמי (DW)' : 'Autocorrelation (DW)', val: fmt(res.durbinWatson, 2), tip: isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Checks residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation' }
     ]);
     const xLabels = st.ols.xs.map(x => seriesLabel(st, x.ds, x.col));
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
