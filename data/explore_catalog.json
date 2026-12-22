@@ -250,7 +250,8 @@
       "unit_prefix_he": "",
       "unit_he": "",
       "default_top_n": 5,
-      "chronological_asc": false
+      "chronological_asc": false,
+      "detail_col": 4
     }
   ]
 }
