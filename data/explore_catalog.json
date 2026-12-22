@@ -226,6 +226,31 @@
       "unit_he": "מיליון",
       "default_top_n": 10,
       "chronological_asc": false
+    },
+    {
+      "id": "explore_knesset_blocs",
+      "title_en": "Knesset Ideological Blocs (1949–2026)",
+      "title_he": "גושים אידיאולוגיים בכנסת (1949–2026)",
+      "subtitle_en": "Seats and vote shares grouped into 5 ideological blocs across all 26 Knessets.",
+      "subtitle_he": "מנדטים ואחוזי קולות מקובצים ל-5 גושים אידיאולוגיים לאורך כל 26 הכנסות.",
+      "span": "1949–2026",
+      "source_en": "Central Elections Committee (CEC) & Israel Democracy Institute (IDI)",
+      "source_he": "ועדת הבחירות המרכזית והמכון הישראלי לדמוקרטיה",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_knesset_blocs_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_knesset_blocs_he.csv",
+      "time_col": 0,
+      "filter_col": null,
+      "category_col": 1,
+      "value_cols": [
+        2,
+        3
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "",
+      "unit_prefix_he": "",
+      "unit_he": "",
+      "default_top_n": 5,
+      "chronological_asc": false
     }
   ]
 }

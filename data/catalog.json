@@ -2932,6 +2932,55 @@
           "he": "שיעור רציפות (%)"
         }
       ]
+    },
+    {
+      "id": "lab_knesset_blocs_coalition",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K1–K26 (26 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_knesset_blocs_coalition_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_knesset_blocs_coalition_he.csv",
+      "title_en": "Ideological Blocs & Inaugural Coalition Margins",
+      "title_he": "גושים אידיאולוגיים ומרווח קואליציוני בהשבעה",
+      "source_en": "Knesset, CEC & IDI",
+      "source_he": "הכנסת, ועדת הבחירות המרכזית והמכון הישראלי לדמוקרטיה",
+      "series": [
+        {
+          "col": 1,
+          "en": "Right & National-Religious Seats",
+          "he": "מנדטים: ימין וציונות דתית"
+        },
+        {
+          "col": 2,
+          "en": "Center Seats",
+          "he": "מנדטים: מרכז"
+        },
+        {
+          "col": 3,
+          "en": "Left & Labor Seats",
+          "he": "מנדטים: שמאל ועבודה"
+        },
+        {
+          "col": 4,
+          "en": "Haredi Seats",
+          "he": "מנדטים: חרדים"
+        },
+        {
+          "col": 5,
+          "en": "Arab & Non-Zionist Seats",
+          "he": "מנדטים: רשימות ערביות ולא-ציוניות"
+        },
+        {
+          "col": 6,
+          "en": "Inaugural Coalition Seats",
+          "he": "מנדטי קואליציה בהשבעה"
+        },
+        {
+          "col": 7,
+          "en": "Coalition Margin (vs. 61)",
+          "he": "מרווח רוב קואליציוני (מול 61)"
+        }
+      ]
     }
   ]
 }
