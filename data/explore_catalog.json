@@ -252,6 +252,37 @@
       "default_top_n": 5,
       "chronological_asc": false,
       "detail_col": 4
+    },
+    {
+      "id": "explore_districts_wellbeing",
+      "title_en": "Israel Districts Atlas: Well-Being & Quality of Life",
+      "title_he": "אטלס מחוזות ישראל: איכות חיים ורווחה",
+      "subtitle_en": "Interactive district choropleth comparing employment, housing burden, healthcare trust, life satisfaction, and safety across Israel's districts.",
+      "subtitle_he": "מפת מחוזות אינטראקטיבית המשווה תעסוקה, עומס דיור, אמון בבריאות, שביעות רצון מהחיים וביטחון אישי.",
+      "span": "6 Districts",
+      "source_en": "Central Bureau of Statistics (CBS) & geoBoundaries (CC BY 4.0)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס) ו-geoBoundaries",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_districts_wellbeing_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_districts_wellbeing_he.csv",
+      "map_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/israel_districts.geojson",
+      "map_name": "israel_districts",
+      "default_view": "map",
+      "time_col": 0,
+      "filter_col": null,
+      "category_col": 1,
+      "value_cols": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "%",
+      "unit_prefix_he": "",
+      "unit_he": "%",
+      "default_top_n": 0,
+      "chronological_asc": false
     }
   ]
 }
