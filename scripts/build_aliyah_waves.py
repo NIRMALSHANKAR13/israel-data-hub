@@ -184,7 +184,7 @@ cat['datasets'] = [d for d in cat['datasets'] if d['id'] != 'lab_aliyah_waves_an
 cat['datasets'].append({
     'id': 'lab_aliyah_waves_annual',
     'axis': 'YEAR',
-    'domain': 'demography',
+    'domain': 'demographics',
     'span': span,
     'en_url': f'{RAW_LAB}/lab_aliyah_waves_annual_en.csv',
     'he_url': f'{RAW_LAB}/lab_aliyah_waves_annual_he.csv',

@@ -2800,8 +2800,8 @@
       "span": "1960–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_demographics_structure_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_demographics_structure_he.csv",
-      "title_en": "Urbanization & Age Structure (1960–2024)",
-      "title_he": "עיור ומבנה גילאים (1960–2024)",
+      "title_en": "Urbanization & Age Structure (1960–2025)",
+      "title_he": "עיור ומבנה גילאים (1960–2025)",
       "source_en": "World Bank / UN Population Division",
       "source_he": "הבנק העולמי / האו\"ם",
       "series": [
@@ -3029,7 +3029,7 @@
     {
       "id": "lab_aliyah_waves_annual",
       "axis": "YEAR",
-      "domain": "demography",
+      "domain": "demographics",
       "span": "1948–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_aliyah_waves_annual_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_aliyah_waves_annual_he.csv",
@@ -3072,6 +3072,166 @@
           "col": 7,
           "en": "Asia / Africa Share (%)",
           "he": "חלק אסיה ואפריקה (%)"
+        }
+      ]
+    },
+    {
+      "id": "wb_governance_wgi",
+      "axis": "YEAR",
+      "domain": "polity",
+      "span": "1996–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_governance_wgi_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_governance_wgi_he.csv",
+      "title_en": "Governance & Institutional Quality (WGI)",
+      "title_he": "איכות ממשל ומוסדות (מדדי WGI)",
+      "source_en": "World Bank Worldwide Governance Indicators (WGI)",
+      "source_he": "הבנק העולמי — מדדי ממשל עולמיים (WGI)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Rule of Law (Estimate, -2.5 to +2.5)",
+          "he": "שלטון החוק (אומדן, 2.5− עד 2.5+)"
+        },
+        {
+          "col": 2,
+          "en": "Political Stability & Absence of Violence",
+          "he": "יציבות פוליטית והיעדר אלימות"
+        },
+        {
+          "col": 3,
+          "en": "Government Effectiveness",
+          "he": "אפקטיביות הממשל"
+        },
+        {
+          "col": 4,
+          "en": "Voice & Accountability",
+          "he": "חופש ביטוי ואחריותיות"
+        },
+        {
+          "col": 5,
+          "en": "Regulatory Quality",
+          "he": "איכות הרגולציה"
+        },
+        {
+          "col": 6,
+          "en": "Control of Corruption",
+          "he": "שליטה בשחיתות"
+        }
+      ]
+    },
+    {
+      "id": "wb_arms_security_trade",
+      "axis": "YEAR",
+      "domain": "defense",
+      "span": "1960–2025",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_arms_security_trade_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_arms_security_trade_he.csv",
+      "title_en": "Arms Transfers & Armed Forces Personnel",
+      "title_he": "סחר בנשק וכוח אדם צבאי (SIPRI)",
+      "source_en": "World Bank / SIPRI",
+      "source_he": "הבנק העולמי / SIPRI",
+      "series": [
+        {
+          "col": 1,
+          "en": "Arms Imports (SIPRI TIV, USD M)",
+          "he": "יבוא נשק (מדד SIPRI, מיליוני $)"
+        },
+        {
+          "col": 2,
+          "en": "Arms Exports (SIPRI TIV, USD M)",
+          "he": "יצוא נשק (מדד SIPRI, מיליוני $)"
+        },
+        {
+          "col": 3,
+          "en": "Armed Forces Personnel (Total)",
+          "he": "כוחות מזוינים (סה״כ)"
+        }
+      ]
+    },
+    {
+      "id": "wb_water_land_climate",
+      "axis": "YEAR",
+      "domain": "climate",
+      "span": "1961–2024",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_water_land_climate_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/wb_water_land_climate_he.csv",
+      "title_en": "Water Stress, Air Quality & Land Use",
+      "title_he": "עומס מים, איכות אוויר ושימושי קרקע",
+      "source_en": "World Bank / FAO / WHO",
+      "source_he": "הבנק העולמי / FAO / ארגון הבריאות העולמי",
+      "series": [
+        {
+          "col": 1,
+          "en": "Freshwater Stress (% Available Resources)",
+          "he": "עומס מים מתוקים (% מהמשאבים)"
+        },
+        {
+          "col": 2,
+          "en": "PM2.5 Air Pollution (µg/m³)",
+          "he": "זיהום אוויר PM2.5 (מק״ג/מ״ק)"
+        },
+        {
+          "col": 3,
+          "en": "Agricultural Land (% of Land Area)",
+          "he": "שטח חקלאי (% משטח המדינה)"
+        },
+        {
+          "col": 4,
+          "en": "Forest Area (% of Land Area)",
+          "he": "שטח יערות (% משטח המדינה)"
+        }
+      ]
+    },
+    {
+      "id": "lab_cities_income_age",
+      "axis": "CITY",
+      "domain": "economy",
+      "span": "20 cities",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cities_income_age_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cities_income_age_he.csv",
+      "title_en": "Top 20 Cities Income & Age Profile",
+      "title_he": "הכנסה וגיל חציוני — 20 הערים הגדולות",
+      "source_en": "Israel Central Bureau of Statistics (CBS Pub. 1955)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס, פרסום 1955)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Avg. Monthly Income Per Capita (NIS)",
+          "he": "הכנסה חודשית ממוצעת לנפש (ש\"ח)"
+        },
+        {
+          "col": 2,
+          "en": "Median Age (Years)",
+          "he": "גיל חציוני (שנים)"
+        },
+        {
+          "col": 3,
+          "en": "Population",
+          "he": "אוכלוסייה"
+        }
+      ]
+    },
+    {
+      "id": "lab_cities_education",
+      "axis": "CITY",
+      "domain": "society",
+      "span": "20 cities",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cities_education_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cities_education_he.csv",
+      "title_en": "Top 20 Cities Educational Attainment",
+      "title_he": "השכלה אקדמית ושנות לימוד — 20 הערים הגדולות",
+      "source_en": "Israel Central Bureau of Statistics (CBS Pub. 1955)",
+      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס, פרסום 1955)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Academic Degree Holders (%)",
+          "he": "בעלי תואר אקדמי (%)"
+        },
+        {
+          "col": 2,
+          "en": "Avg. Years of Schooling",
+          "he": "שנות לימוד ממוצעות"
         }
       ]
     }

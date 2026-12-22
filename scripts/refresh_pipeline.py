@@ -14,6 +14,7 @@ SCOPES = {
     'worldbank_oecd': [
         ('scripts/build_lab_waves_1_2.py', 240),
         ('scripts/build_oecd_benchmarks.py', 240),
+        ('scripts/build_wave5.py', 240),
     ],
     'trade': [
         ('scripts/build_explore_datasets.py', 300),
