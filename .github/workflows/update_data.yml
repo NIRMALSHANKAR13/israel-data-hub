@@ -37,6 +37,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -63,10 +65,30 @@ jobs:
           git add data/
           if git diff --staged --quiet; then
             echo "No dataset changes to commit."
-          else
-            SCOPE="${{ inputs.scope || 'all' }}"
-            STAMP=$(date -u +"%Y-%m-%d")
-            git commit -m "Auto-refresh Israel Data Hub (${SCOPE}, ${STAMP})"
-            git pull --rebase origin main
-            git push
+            exit 0
           fi
+
+          SCOPE="${{ inputs.scope || 'all' }}"
+          STAMP=$(date -u +"%Y-%m-%d")
+          git commit -m "Auto-refresh Israel Data Hub (${SCOPE}, ${STAMP})"
+
+          git fetch origin main
+          if ! git rebase origin/main; then
+            echo "Rebase conflict detected; resolving catalog JSON files in favor of incoming branch metadata..."
+            for f in $(git diff --name-only --diff-filter=U); do
+              case "$f" in
+                data/catalog.json|data/explore_catalog.json)
+                  git checkout --theirs "$f"
+                  git add "$f"
+                  ;;
+                *)
+                  echo "Unresolved conflict in $f; aborting rebase."
+                  git rebase --abort
+                  exit 1
+                  ;;
+              esac
+            done
+            git rebase --continue || { git rebase --abort; exit 1; }
+          fi
+
+          git push origin HEAD:main
