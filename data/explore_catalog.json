@@ -199,6 +199,32 @@
       "unit_he": "",
       "default_top_n": 7,
       "chronological_asc": false
+    },
+    {
+      "id": "explore_trade_bilateral",
+      "title_en": "Bilateral Trade: Partner × Product Matrix",
+      "title_he": "סחר דו-צדדי: מדינה × ענף מוצר",
+      "subtitle_en": "Exports, imports, and net trade balance by HS product sector for Israel's major bilateral trade partners.",
+      "subtitle_he": "יצוא, יבוא ומאזן סחר נטו לפי ענף HS מול שותפות הסחר המרכזיות של ישראל.",
+      "span": "2025–2025",
+      "source_en": "UN Comtrade (HS-2 Bilateral)",
+      "source_he": "UN Comtrade (דו-צדדי HS-2)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_bilateral_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_bilateral_he.csv",
+      "time_col": 0,
+      "filter_col": 1,
+      "category_col": 2,
+      "value_cols": [
+        3,
+        4,
+        5
+      ],
+      "unit_prefix_en": "$",
+      "unit_en": "M",
+      "unit_prefix_he": "$",
+      "unit_he": "מיליון",
+      "default_top_n": 10,
+      "chronological_asc": false
     }
   ]
 }
