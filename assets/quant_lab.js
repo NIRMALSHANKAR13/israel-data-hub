@@ -43,7 +43,7 @@
         fit: 'Actual vs. Fitted', coef: 'Std. Beta Plot',
         lorenz: 'Lorenz Curve', hist: 'Frequency Histogram'
       },
-      btn: { png: 'PNG', csv: 'Download CSV', md: 'Copy Markdown', tex: 'Copy LaTeX', copied: 'Copied!', close: 'Close', pngHint: 'Long-press or tap image to save on mobile' },
+      btn: { cite: 'Cite', copy: 'Copy', png: 'PNG', csv: 'Download CSV', md: 'Copy Markdown', tex: 'Copy LaTeX', copied: 'Copied!', close: 'Close', pngHint: 'Long-press or tap image to save on mobile', citeTitle: 'Cite This Analysis' },
       msg: {
         pick: 'Select a dataset and indicator above to run quantitative diagnostics.',
         pickPair: 'Select both X and Y indicators to compute OLS regression and lag correlation.',
@@ -86,7 +86,7 @@
         fit: 'בפועל מול חזוי', coef: 'מקדמי בטא מתוקננים',
         lorenz: 'עקומת לורנץ', hist: 'היסטוגרמת שכיחויות'
       },
-      btn: { png: 'PNG', csv: 'הורדת CSV', md: 'העתק Markdown', tex: 'העתק LaTeX', copied: 'הועתק!', close: 'סגור', pngHint: 'לחיצה ארוכה על התמונה לשמירה בנייד' },
+      btn: { cite: 'ציטוט', copy: 'העתק', png: 'PNG', csv: 'הורדת CSV', md: 'העתק Markdown', tex: 'העתק LaTeX', copied: 'הועתק!', close: 'סגור', pngHint: 'לחיצה ארוכה על התמונה לשמירה בנייד', citeTitle: 'ציטוט הניתוח' },
       msg: {
         pick: 'בחרו מערך נתונים ומדד למעלה להצגת ניתוח כמותי.',
         pickPair: 'בחרו משתנה X ומשתנה Y לחישוב רגרסיית OLS ומתאם פיגור.',
@@ -111,6 +111,13 @@
       .idh-pane-quant .idh-q-chart { width: 100%; height: 390px; display: none; }
       .idh-pane-quant .idh-q-chart.is-ready { display: block; }
       .idh-pane-quant .idh-lab-footer.is-empty { display: none; }
+      .idh-q-cite-modal { position: fixed; inset: 0; z-index: 99999; background: rgba(15,23,32,0.55); display: flex; align-items: center; justify-content: center; padding: 16px; }
+      .idh-q-cite-card { width: 100%; max-width: 640px; border-radius: 10px; padding: 18px 20px; box-shadow: 0 18px 48px rgba(0,0,0,0.28); border: 1px solid rgba(128,128,128,0.25); }
+      .idh-q-cite-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; font-weight: 600; font-size: 15px; }
+      .idh-q-cite-item { margin-bottom: 12px; }
+      .idh-q-cite-item:last-child { margin-bottom: 0; }
+      .idh-q-cite-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; font-size: 12px; font-weight: 600; opacity: 0.82; }
+      .idh-q-cite-pre { margin: 0; padding: 10px 12px; border-radius: 6px; font-size: 12.5px; line-height: 1.48; white-space: pre-wrap; word-break: break-word; border: 1px solid rgba(128,128,128,0.22); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
       @media (max-width: 680px) {
         .idh-pane-quant .idh-q-back-pill { margin-inline-start: 0; }
         .idh-pane-quant .idh-q-chart { height: 320px; }
@@ -256,6 +263,82 @@
     }
   }
 
+  function buildCitations(root, st) {
+    const title = (st.lastTable && st.lastTable.title) ? st.lastTable.title : 'Quantitative Analysis Studio';
+    const rawSrc = (root.querySelector('.idh-pane-quant .idh-q-sources')?.textContent || '').replace(/^(Sources?|מקור):\s*/i, '').trim();
+    const now = new Date();
+    const year = now.getFullYear();
+    const accessDate = now.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+    const pageUrl = window.location.origin + window.location.pathname + window.location.search;
+    const srcClause = rawSrc ? ` (compiled from ${rawSrc})` : '';
+    const slug = (st.sub + '_' + title).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 28) || 'analysis';
+
+    const notesBib = `Nirmalshankar M. "${title}." Israel Data Hub: Quantitative Analysis Studio${srcClause}. Accessed ${accessDate}. ${pageUrl}.`;
+    const authorDate = `Nirmalshankar M. ${year}. "${title}." Israel Data Hub: Quantitative Analysis Studio${srcClause}. Accessed ${accessDate}. ${pageUrl}.`;
+    const bibtex = [
+      `@misc{nirmalshankar${year}_${slug},`,
+      `  author       = {Nirmalshankar M},`,
+      `  title        = {{${title.replace(/[{}]/g, '')}}},`,
+      `  howpublished = {Israel Data Hub: Quantitative Analysis Studio},`,
+      `  year         = {${year}},`,
+      `  note         = {${rawSrc ? 'Compiled from ' + rawSrc + '. ' : ''}Accessed ${accessDate}},`,
+      `  url          = {${pageUrl}}`,
+      `}`
+    ].join('\n');
+
+    return [
+      { label: 'Chicago (Notes & Bibliography)', text: notesBib },
+      { label: 'Chicago (Author-Date)', text: authorDate },
+      { label: 'BibTeX', text: bibtex }
+    ];
+  }
+
+  function openCiteModal(root, st) {
+    document.querySelectorAll('.idh-q-cite-modal').forEach(m => m.remove());
+    const th = getTheme(root);
+    const b = T[st.lang].btn;
+    const items = buildCitations(root, st);
+    const cardBg = th.isDark ? '#1a2027' : '#ffffff';
+    const preBg = th.isDark ? '#11161c' : '#f7f8fa';
+
+    const modal = document.createElement('div');
+    modal.className = 'idh-q-cite-modal';
+    modal.innerHTML = `
+      <div class="idh-q-cite-card" dir="${isRtl(root) ? 'rtl' : 'ltr'}" style="background:${cardBg};color:${th.text}">
+        <div class="idh-q-cite-head">
+          <span>${esc(b.citeTitle)}</span>
+          <button type="button" class="idh-lab-btn idh-q-cite-close">${esc(b.close)}</button>
+        </div>
+        ${items.map((it, i) => `
+          <div class="idh-q-cite-item">
+            <div class="idh-q-cite-bar">
+              <span>${esc(it.label)}</span>
+              <button type="button" class="idh-lab-btn idh-q-cite-copy" data-idx="${i}">${esc(b.copy)}</button>
+            </div>
+            <pre class="idh-q-cite-pre" dir="ltr" style="background:${preBg};color:${th.text}">${esc(it.text)}</pre>
+          </div>
+        `).join('')}
+      </div>
+    `;
+    modal.addEventListener('click', e => {
+      if (e.target === modal || e.target.closest('.idh-q-cite-close')) { modal.remove(); return; }
+      const cbtn = e.target.closest('.idh-q-cite-copy');
+      if (cbtn) {
+        const text = items[Number(cbtn.dataset.idx)]?.text || '';
+        const done = () => { cbtn.textContent = b.copied; setTimeout(() => { cbtn.textContent = b.copy; }, 1400); };
+        if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done).catch(() => {});
+        else {
+          const ta = document.createElement('textarea');
+          ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); done(); } catch (err) {}
+          ta.remove();
+        }
+      }
+    });
+    document.body.appendChild(modal);
+  }
+
   function getState(root) {
     let st = stateByRoot.get(root);
     if (!st) {
@@ -322,6 +405,7 @@
         <div class="idh-lab-footer is-empty">
           <span class="idh-q-sources"></span>
           <div class="idh-lab-group">
+            <button type="button" class="idh-lab-btn idh-q-cite"></button>
             <button type="button" class="idh-lab-btn idh-q-md"></button>
             <button type="button" class="idh-lab-btn idh-q-tex"></button>
             <button type="button" class="idh-lab-btn idh-q-png"></button>
@@ -439,6 +523,7 @@
       tblBody: pane.querySelector('.idh-q-table tbody'),
       footerEl: pane.querySelector('.idh-lab-footer'),
       srcEl: pane.querySelector('.idh-q-sources'),
+      citeBtn: pane.querySelector('.idh-q-cite'),
       mdBtn: pane.querySelector('.idh-q-md'),
       texBtn: pane.querySelector('.idh-q-tex'),
       pngBtn: pane.querySelector('.idh-q-png'),
@@ -484,6 +569,7 @@
       ['ts', 'biv', 'ols', 'cs'].map(k => `<button type="button" class="idh-lab-btn${st.sub === k ? ' is-active' : ''}" data-qsub="${k}">${esc(t.subtabs[k])}</button>`).join('') +
       `<button type="button" class="idh-lab-btn idh-q-back-pill">${esc(t.back)}</button>`;
     const b = t.btn;
+    u.citeBtn.textContent = b.cite;
     u.mdBtn.textContent = b.md;
     u.texBtn.textContent = b.tex;
     u.pngBtn.textContent = b.png;
@@ -854,7 +940,9 @@
     const st = getState(root);
     const strip = s => String(s).replace(/<[^>]+>/g, '');
 
-    if (e.target.closest('.idh-q-png')) {
+    if (e.target.closest('.idh-q-cite') && st.lastTable.rows.length) {
+      openCiteModal(root, st);
+    } else if (e.target.closest('.idh-q-png')) {
       exportPngMobileSafe(st.chart, `israel-data-quant-${st.sub}-${st.lang}.png`, root, st.lang);
     } else if (e.target.closest('.idh-q-csv') && st.lastTable.rows.length) {
       downloadCSV(st.lastTable.headers, st.lastTable.rows.map(r => r.map(strip)), `israel-data-quant-${st.sub}-${st.lang}.csv`);
