@@ -1,0 +1,3233 @@
+﻿Month,Indicator Group,Indicator,Value
+2026-12,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2026-12,Exchange Rates (NIS),USD / ILS,3.306
+2026-12,Exchange Rates (NIS),EUR / ILS,3.572
+2026-12,Exchange Rates (NIS),GBP / ILS,4.273
+2026-11,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2026-11,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2026-11,Rates & Inflation (%),Real Policy Rate (%),1.85
+2026-11,Rates & Inflation (%),Food CPI (YoY %),-0.6
+2026-11,Rates & Inflation (%),Housing CPI (YoY %),4.1
+2026-11,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2026-11,Exchange Rates (NIS),USD / ILS,3.241
+2026-11,Exchange Rates (NIS),EUR / ILS,3.585
+2026-11,Exchange Rates (NIS),GBP / ILS,4.292
+2026-10,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2026-10,Rates & Inflation (%),Headline CPI (YoY %),1.1
+2026-10,Rates & Inflation (%),Real Policy Rate (%),2.15
+2026-10,Rates & Inflation (%),Food CPI (YoY %),-0.3
+2026-10,Rates & Inflation (%),Housing CPI (YoY %),4.2
+2026-10,Rates & Inflation (%),Rent CPI (YoY %),3.1
+2026-10,Exchange Rates (NIS),USD / ILS,3.088
+2026-10,Exchange Rates (NIS),EUR / ILS,3.461
+2026-10,Exchange Rates (NIS),GBP / ILS,4.104
+2026-09,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2026-09,Rates & Inflation (%),Headline CPI (YoY %),1.6
+2026-09,Rates & Inflation (%),Real Policy Rate (%),1.65
+2026-09,Rates & Inflation (%),Food CPI (YoY %),1.1
+2026-09,Rates & Inflation (%),Housing CPI (YoY %),3.8
+2026-09,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2026-09,Rates & Inflation (%),Dwelling Prices (YoY %),-0.7
+2026-09,Exchange Rates (NIS),USD / ILS,3.033
+2026-09,Exchange Rates (NIS),EUR / ILS,3.491
+2026-09,Exchange Rates (NIS),GBP / ILS,4.068
+2026-08,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2026-08,Rates & Inflation (%),Headline CPI (YoY %),1.5
+2026-08,Rates & Inflation (%),Real Policy Rate (%),2.0
+2026-08,Rates & Inflation (%),Food CPI (YoY %),1.0
+2026-08,Rates & Inflation (%),Housing CPI (YoY %),3.8
+2026-08,Rates & Inflation (%),Rent CPI (YoY %),3.1
+2026-08,Rates & Inflation (%),Dwelling Prices (YoY %),-1.6
+2026-08,Exchange Rates (NIS),USD / ILS,2.992
+2026-08,Exchange Rates (NIS),EUR / ILS,3.468
+2026-08,Exchange Rates (NIS),GBP / ILS,4.051
+2026-07,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2026-07,Rates & Inflation (%),Headline CPI (YoY %),1.5
+2026-07,Rates & Inflation (%),Real Policy Rate (%),2.0
+2026-07,Rates & Inflation (%),Food CPI (YoY %),1.5
+2026-07,Rates & Inflation (%),Housing CPI (YoY %),3.9
+2026-07,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2026-07,Rates & Inflation (%),Dwelling Prices (YoY %),-1.9
+2026-07,Exchange Rates (NIS),USD / ILS,3.031
+2026-07,Exchange Rates (NIS),EUR / ILS,3.462
+2026-07,Exchange Rates (NIS),GBP / ILS,4.054
+2026-06,Rates & Inflation (%),BOI Policy Rate (%),3.75
+2026-06,Rates & Inflation (%),Headline CPI (YoY %),1.6
+2026-06,Rates & Inflation (%),Real Policy Rate (%),2.15
+2026-06,Rates & Inflation (%),Food CPI (YoY %),1.5
+2026-06,Rates & Inflation (%),Housing CPI (YoY %),4.2
+2026-06,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2026-06,Rates & Inflation (%),Dwelling Prices (YoY %),-1.4
+2026-06,Exchange Rates (NIS),USD / ILS,2.936
+2026-06,Exchange Rates (NIS),EUR / ILS,3.381
+2026-06,Exchange Rates (NIS),GBP / ILS,3.914
+2026-05,Rates & Inflation (%),BOI Policy Rate (%),3.75
+2026-05,Rates & Inflation (%),Headline CPI (YoY %),1.9
+2026-05,Rates & Inflation (%),Real Policy Rate (%),1.85
+2026-05,Rates & Inflation (%),Food CPI (YoY %),1.8
+2026-05,Rates & Inflation (%),Housing CPI (YoY %),4.0
+2026-05,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2026-05,Rates & Inflation (%),Dwelling Prices (YoY %),-1.6
+2026-05,Exchange Rates (NIS),USD / ILS,2.901
+2026-05,Exchange Rates (NIS),EUR / ILS,3.39
+2026-05,Exchange Rates (NIS),GBP / ILS,3.915
+2026-04,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2026-04,Rates & Inflation (%),Headline CPI (YoY %),1.9
+2026-04,Rates & Inflation (%),Real Policy Rate (%),2.1
+2026-04,Rates & Inflation (%),Food CPI (YoY %),2.0
+2026-04,Rates & Inflation (%),Housing CPI (YoY %),3.3
+2026-04,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2026-04,Rates & Inflation (%),Dwelling Prices (YoY %),-2.1
+2026-04,Exchange Rates (NIS),USD / ILS,3.015
+2026-04,Exchange Rates (NIS),EUR / ILS,3.534
+2026-04,Exchange Rates (NIS),GBP / ILS,4.066
+2026-03,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2026-03,Rates & Inflation (%),Headline CPI (YoY %),1.9
+2026-03,Rates & Inflation (%),Real Policy Rate (%),2.1
+2026-03,Rates & Inflation (%),Food CPI (YoY %),2.1
+2026-03,Rates & Inflation (%),Housing CPI (YoY %),3.8
+2026-03,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2026-03,Rates & Inflation (%),Dwelling Prices (YoY %),-1.3
+2026-03,Exchange Rates (NIS),USD / ILS,3.116
+2026-03,Exchange Rates (NIS),EUR / ILS,3.599
+2026-03,Exchange Rates (NIS),GBP / ILS,4.158
+2026-02,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2026-02,Rates & Inflation (%),Headline CPI (YoY %),2.0
+2026-02,Rates & Inflation (%),Real Policy Rate (%),2.0
+2026-02,Rates & Inflation (%),Food CPI (YoY %),2.2
+2026-02,Rates & Inflation (%),Housing CPI (YoY %),4.2
+2026-02,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2026-02,Rates & Inflation (%),Dwelling Prices (YoY %),-1.1
+2026-02,Exchange Rates (NIS),USD / ILS,3.103
+2026-02,Exchange Rates (NIS),EUR / ILS,3.669
+2026-02,Exchange Rates (NIS),GBP / ILS,4.214
+2026-01,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2026-01,Rates & Inflation (%),Headline CPI (YoY %),1.8
+2026-01,Rates & Inflation (%),Real Policy Rate (%),2.2
+2026-01,Rates & Inflation (%),Food CPI (YoY %),2.2
+2026-01,Rates & Inflation (%),Housing CPI (YoY %),3.8
+2026-01,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2026-01,Rates & Inflation (%),Dwelling Prices (YoY %),-1.7
+2026-01,Exchange Rates (NIS),USD / ILS,3.146
+2026-01,Exchange Rates (NIS),EUR / ILS,3.692
+2026-01,Exchange Rates (NIS),GBP / ILS,4.252
+2025-12,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2025-12,Rates & Inflation (%),Headline CPI (YoY %),2.6
+2025-12,Rates & Inflation (%),Real Policy Rate (%),1.65
+2025-12,Rates & Inflation (%),Food CPI (YoY %),3.2
+2025-12,Rates & Inflation (%),Housing CPI (YoY %),3.7
+2025-12,Rates & Inflation (%),Rent CPI (YoY %),3.4
+2025-12,Rates & Inflation (%),Dwelling Prices (YoY %),-1.0
+2025-12,Exchange Rates (NIS),USD / ILS,3.215
+2025-12,Exchange Rates (NIS),EUR / ILS,3.764
+2025-12,Exchange Rates (NIS),GBP / ILS,4.301
+2025-11,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2025-11,Rates & Inflation (%),Headline CPI (YoY %),2.4
+2025-11,Rates & Inflation (%),Real Policy Rate (%),1.85
+2025-11,Rates & Inflation (%),Food CPI (YoY %),4.2
+2025-11,Rates & Inflation (%),Housing CPI (YoY %),3.3
+2025-11,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2025-11,Rates & Inflation (%),Dwelling Prices (YoY %),0.3
+2025-11,Exchange Rates (NIS),USD / ILS,3.255
+2025-11,Exchange Rates (NIS),EUR / ILS,3.761
+2025-11,Exchange Rates (NIS),GBP / ILS,4.273
+2025-10,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-10,Rates & Inflation (%),Headline CPI (YoY %),2.5
+2025-10,Rates & Inflation (%),Real Policy Rate (%),2.0
+2025-10,Rates & Inflation (%),Food CPI (YoY %),4.1
+2025-10,Rates & Inflation (%),Housing CPI (YoY %),3.6
+2025-10,Rates & Inflation (%),Rent CPI (YoY %),3.4
+2025-10,Rates & Inflation (%),Dwelling Prices (YoY %),-0.1
+2025-10,Exchange Rates (NIS),USD / ILS,3.281
+2025-10,Exchange Rates (NIS),EUR / ILS,3.815
+2025-10,Exchange Rates (NIS),GBP / ILS,4.376
+2025-09,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-09,Rates & Inflation (%),Headline CPI (YoY %),2.5
+2025-09,Rates & Inflation (%),Real Policy Rate (%),2.0
+2025-09,Rates & Inflation (%),Food CPI (YoY %),3.0
+2025-09,Rates & Inflation (%),Housing CPI (YoY %),4.2
+2025-09,Rates & Inflation (%),Rent CPI (YoY %),3.4
+2025-09,Rates & Inflation (%),Dwelling Prices (YoY %),-0.1
+2025-09,Exchange Rates (NIS),USD / ILS,3.343
+2025-09,Exchange Rates (NIS),EUR / ILS,3.921
+2025-09,Exchange Rates (NIS),GBP / ILS,4.516
+2025-08,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-08,Rates & Inflation (%),Headline CPI (YoY %),2.9
+2025-08,Rates & Inflation (%),Real Policy Rate (%),1.6
+2025-08,Rates & Inflation (%),Food CPI (YoY %),3.5
+2025-08,Rates & Inflation (%),Housing CPI (YoY %),4.4
+2025-08,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2025-08,Rates & Inflation (%),Dwelling Prices (YoY %),0.8
+2025-08,Exchange Rates (NIS),USD / ILS,3.396
+2025-08,Exchange Rates (NIS),EUR / ILS,3.951
+2025-08,Exchange Rates (NIS),GBP / ILS,4.566
+2025-07,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-07,Rates & Inflation (%),Headline CPI (YoY %),3.1
+2025-07,Rates & Inflation (%),Real Policy Rate (%),1.4
+2025-07,Rates & Inflation (%),Food CPI (YoY %),3.7
+2025-07,Rates & Inflation (%),Housing CPI (YoY %),4.2
+2025-07,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2025-07,Rates & Inflation (%),Dwelling Prices (YoY %),1.3
+2025-07,Exchange Rates (NIS),USD / ILS,3.352
+2025-07,Exchange Rates (NIS),EUR / ILS,3.915
+2025-07,Exchange Rates (NIS),GBP / ILS,4.528
+2025-06,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-06,Rates & Inflation (%),Headline CPI (YoY %),3.3
+2025-06,Rates & Inflation (%),Real Policy Rate (%),1.2
+2025-06,Rates & Inflation (%),Food CPI (YoY %),4.2
+2025-06,Rates & Inflation (%),Housing CPI (YoY %),4.0
+2025-06,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2025-06,Rates & Inflation (%),Dwelling Prices (YoY %),1.7
+2025-06,Exchange Rates (NIS),USD / ILS,3.483
+2025-06,Exchange Rates (NIS),EUR / ILS,4.013
+2025-06,Exchange Rates (NIS),GBP / ILS,4.721
+2025-05,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-05,Rates & Inflation (%),Headline CPI (YoY %),3.1
+2025-05,Rates & Inflation (%),Real Policy Rate (%),1.4
+2025-05,Rates & Inflation (%),Food CPI (YoY %),3.8
+2025-05,Rates & Inflation (%),Housing CPI (YoY %),4.0
+2025-05,Rates & Inflation (%),Rent CPI (YoY %),3.4
+2025-05,Rates & Inflation (%),Dwelling Prices (YoY %),2.6
+2025-05,Exchange Rates (NIS),USD / ILS,3.563
+2025-05,Exchange Rates (NIS),EUR / ILS,4.017
+2025-05,Exchange Rates (NIS),GBP / ILS,4.76
+2025-04,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-04,Rates & Inflation (%),Headline CPI (YoY %),3.6
+2025-04,Rates & Inflation (%),Real Policy Rate (%),0.9
+2025-04,Rates & Inflation (%),Food CPI (YoY %),4.7
+2025-04,Rates & Inflation (%),Housing CPI (YoY %),4.4
+2025-04,Rates & Inflation (%),Rent CPI (YoY %),3.4
+2025-04,Rates & Inflation (%),Dwelling Prices (YoY %),3.7
+2025-04,Exchange Rates (NIS),USD / ILS,3.697
+2025-04,Exchange Rates (NIS),EUR / ILS,4.15
+2025-04,Exchange Rates (NIS),GBP / ILS,4.859
+2025-03,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-03,Rates & Inflation (%),Headline CPI (YoY %),3.3
+2025-03,Rates & Inflation (%),Real Policy Rate (%),1.2
+2025-03,Rates & Inflation (%),Food CPI (YoY %),4.8
+2025-03,Rates & Inflation (%),Housing CPI (YoY %),4.4
+2025-03,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2025-03,Rates & Inflation (%),Dwelling Prices (YoY %),4.8
+2025-03,Exchange Rates (NIS),USD / ILS,3.655
+2025-03,Exchange Rates (NIS),EUR / ILS,3.95
+2025-03,Exchange Rates (NIS),GBP / ILS,4.72
+2025-02,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-02,Rates & Inflation (%),Headline CPI (YoY %),3.4
+2025-02,Rates & Inflation (%),Real Policy Rate (%),1.1
+2025-02,Rates & Inflation (%),Food CPI (YoY %),4.7
+2025-02,Rates & Inflation (%),Housing CPI (YoY %),4.1
+2025-02,Rates & Inflation (%),Rent CPI (YoY %),3.5
+2025-02,Rates & Inflation (%),Dwelling Prices (YoY %),5.9
+2025-02,Exchange Rates (NIS),USD / ILS,3.568
+2025-02,Exchange Rates (NIS),EUR / ILS,3.715
+2025-02,Exchange Rates (NIS),GBP / ILS,4.471
+2025-01,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2025-01,Rates & Inflation (%),Headline CPI (YoY %),3.8
+2025-01,Rates & Inflation (%),Real Policy Rate (%),0.7
+2025-01,Rates & Inflation (%),Food CPI (YoY %),5.1
+2025-01,Rates & Inflation (%),Housing CPI (YoY %),3.9
+2025-01,Rates & Inflation (%),Rent CPI (YoY %),3.5
+2025-01,Rates & Inflation (%),Dwelling Prices (YoY %),7.1
+2025-01,Exchange Rates (NIS),USD / ILS,3.615
+2025-01,Exchange Rates (NIS),EUR / ILS,3.742
+2025-01,Exchange Rates (NIS),GBP / ILS,4.461
+2024-12,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-12,Rates & Inflation (%),Headline CPI (YoY %),3.2
+2024-12,Rates & Inflation (%),Real Policy Rate (%),1.3
+2024-12,Rates & Inflation (%),Food CPI (YoY %),4.3
+2024-12,Rates & Inflation (%),Housing CPI (YoY %),4.1
+2024-12,Rates & Inflation (%),Rent CPI (YoY %),3.5
+2024-12,Rates & Inflation (%),Dwelling Prices (YoY %),7.7
+2024-12,Exchange Rates (NIS),USD / ILS,3.618
+2024-12,Exchange Rates (NIS),EUR / ILS,3.789
+2024-12,Exchange Rates (NIS),GBP / ILS,4.575
+2024-11,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-11,Rates & Inflation (%),Headline CPI (YoY %),3.4
+2024-11,Rates & Inflation (%),Real Policy Rate (%),1.1
+2024-11,Rates & Inflation (%),Food CPI (YoY %),4.1
+2024-11,Rates & Inflation (%),Housing CPI (YoY %),4.1
+2024-11,Rates & Inflation (%),Rent CPI (YoY %),3.6
+2024-11,Rates & Inflation (%),Dwelling Prices (YoY %),7.3
+2024-11,Exchange Rates (NIS),USD / ILS,3.719
+2024-11,Exchange Rates (NIS),EUR / ILS,3.95
+2024-11,Exchange Rates (NIS),GBP / ILS,4.739
+2024-10,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-10,Rates & Inflation (%),Headline CPI (YoY %),3.5
+2024-10,Rates & Inflation (%),Real Policy Rate (%),1.0
+2024-10,Rates & Inflation (%),Food CPI (YoY %),4.3
+2024-10,Rates & Inflation (%),Housing CPI (YoY %),3.5
+2024-10,Rates & Inflation (%),Rent CPI (YoY %),3.7
+2024-10,Rates & Inflation (%),Dwelling Prices (YoY %),7.6
+2024-10,Exchange Rates (NIS),USD / ILS,3.752
+2024-10,Exchange Rates (NIS),EUR / ILS,4.085
+2024-10,Exchange Rates (NIS),GBP / ILS,4.893
+2024-09,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-09,Rates & Inflation (%),Headline CPI (YoY %),3.5
+2024-09,Rates & Inflation (%),Real Policy Rate (%),1.0
+2024-09,Rates & Inflation (%),Food CPI (YoY %),4.7
+2024-09,Rates & Inflation (%),Housing CPI (YoY %),3.1
+2024-09,Rates & Inflation (%),Rent CPI (YoY %),3.8
+2024-09,Rates & Inflation (%),Dwelling Prices (YoY %),6.5
+2024-09,Exchange Rates (NIS),USD / ILS,3.733
+2024-09,Exchange Rates (NIS),EUR / ILS,4.146
+2024-09,Exchange Rates (NIS),GBP / ILS,4.934
+2024-08,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-08,Rates & Inflation (%),Headline CPI (YoY %),3.6
+2024-08,Rates & Inflation (%),Real Policy Rate (%),0.9
+2024-08,Rates & Inflation (%),Food CPI (YoY %),4.2
+2024-08,Rates & Inflation (%),Housing CPI (YoY %),3.1
+2024-08,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2024-08,Rates & Inflation (%),Dwelling Prices (YoY %),6.1
+2024-08,Exchange Rates (NIS),USD / ILS,3.732
+2024-08,Exchange Rates (NIS),EUR / ILS,4.11
+2024-08,Exchange Rates (NIS),GBP / ILS,4.827
+2024-07,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-07,Rates & Inflation (%),Headline CPI (YoY %),3.2
+2024-07,Rates & Inflation (%),Real Policy Rate (%),1.3
+2024-07,Rates & Inflation (%),Food CPI (YoY %),3.7
+2024-07,Rates & Inflation (%),Housing CPI (YoY %),3.1
+2024-07,Rates & Inflation (%),Rent CPI (YoY %),4.2
+2024-07,Rates & Inflation (%),Dwelling Prices (YoY %),6.0
+2024-07,Exchange Rates (NIS),USD / ILS,3.681
+2024-07,Exchange Rates (NIS),EUR / ILS,3.992
+2024-07,Exchange Rates (NIS),GBP / ILS,4.732
+2024-06,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-06,Rates & Inflation (%),Headline CPI (YoY %),2.9
+2024-06,Rates & Inflation (%),Real Policy Rate (%),1.6
+2024-06,Rates & Inflation (%),Food CPI (YoY %),3.6
+2024-06,Rates & Inflation (%),Housing CPI (YoY %),2.9
+2024-06,Rates & Inflation (%),Rent CPI (YoY %),4.4
+2024-06,Rates & Inflation (%),Dwelling Prices (YoY %),5.6
+2024-06,Exchange Rates (NIS),USD / ILS,3.725
+2024-06,Exchange Rates (NIS),EUR / ILS,4.008
+2024-06,Exchange Rates (NIS),GBP / ILS,4.733
+2024-05,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-05,Rates & Inflation (%),Headline CPI (YoY %),2.8
+2024-05,Rates & Inflation (%),Real Policy Rate (%),1.7
+2024-05,Rates & Inflation (%),Food CPI (YoY %),3.9
+2024-05,Rates & Inflation (%),Housing CPI (YoY %),2.6
+2024-05,Rates & Inflation (%),Rent CPI (YoY %),4.6
+2024-05,Rates & Inflation (%),Dwelling Prices (YoY %),4.6
+2024-05,Exchange Rates (NIS),USD / ILS,3.708
+2024-05,Exchange Rates (NIS),EUR / ILS,4.004
+2024-05,Exchange Rates (NIS),GBP / ILS,4.68
+2024-04,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-04,Rates & Inflation (%),Headline CPI (YoY %),2.8
+2024-04,Rates & Inflation (%),Real Policy Rate (%),1.7
+2024-04,Rates & Inflation (%),Food CPI (YoY %),2.9
+2024-04,Rates & Inflation (%),Housing CPI (YoY %),2.7
+2024-04,Rates & Inflation (%),Rent CPI (YoY %),4.7
+2024-04,Rates & Inflation (%),Dwelling Prices (YoY %),3.3
+2024-04,Exchange Rates (NIS),USD / ILS,3.743
+2024-04,Exchange Rates (NIS),EUR / ILS,4.021
+2024-04,Exchange Rates (NIS),GBP / ILS,4.697
+2024-03,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-03,Rates & Inflation (%),Headline CPI (YoY %),2.7
+2024-03,Rates & Inflation (%),Real Policy Rate (%),1.8
+2024-03,Rates & Inflation (%),Food CPI (YoY %),3.0
+2024-03,Rates & Inflation (%),Housing CPI (YoY %),2.6
+2024-03,Rates & Inflation (%),Rent CPI (YoY %),4.8
+2024-03,Rates & Inflation (%),Dwelling Prices (YoY %),2.1
+2024-03,Exchange Rates (NIS),USD / ILS,3.628
+2024-03,Exchange Rates (NIS),EUR / ILS,3.946
+2024-03,Exchange Rates (NIS),GBP / ILS,4.614
+2024-02,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-02,Rates & Inflation (%),Headline CPI (YoY %),2.5
+2024-02,Rates & Inflation (%),Real Policy Rate (%),2.0
+2024-02,Rates & Inflation (%),Food CPI (YoY %),3.4
+2024-02,Rates & Inflation (%),Housing CPI (YoY %),2.6
+2024-02,Rates & Inflation (%),Rent CPI (YoY %),5.0
+2024-02,Rates & Inflation (%),Dwelling Prices (YoY %),1.1
+2024-02,Exchange Rates (NIS),USD / ILS,3.646
+2024-02,Exchange Rates (NIS),EUR / ILS,3.934
+2024-02,Exchange Rates (NIS),GBP / ILS,4.603
+2024-01,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2024-01,Rates & Inflation (%),Headline CPI (YoY %),2.6
+2024-01,Rates & Inflation (%),Real Policy Rate (%),1.9
+2024-01,Rates & Inflation (%),Food CPI (YoY %),3.5
+2024-01,Rates & Inflation (%),Housing CPI (YoY %),3.3
+2024-01,Rates & Inflation (%),Rent CPI (YoY %),5.2
+2024-01,Rates & Inflation (%),Dwelling Prices (YoY %),0.1
+2024-01,Exchange Rates (NIS),USD / ILS,3.713
+2024-01,Exchange Rates (NIS),EUR / ILS,4.049
+2024-01,Exchange Rates (NIS),GBP / ILS,4.717
+2023-12,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2023-12,Rates & Inflation (%),Headline CPI (YoY %),3.0
+2023-12,Rates & Inflation (%),Real Policy Rate (%),1.75
+2023-12,Rates & Inflation (%),Food CPI (YoY %),4.2
+2023-12,Rates & Inflation (%),Housing CPI (YoY %),3.5
+2023-12,Rates & Inflation (%),Rent CPI (YoY %),5.5
+2023-12,Rates & Inflation (%),Dwelling Prices (YoY %),-1.0
+2023-12,Exchange Rates (NIS),USD / ILS,3.671
+2023-12,Exchange Rates (NIS),EUR / ILS,4.004
+2023-12,Exchange Rates (NIS),GBP / ILS,4.646
+2023-11,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2023-11,Rates & Inflation (%),Headline CPI (YoY %),3.3
+2023-11,Rates & Inflation (%),Real Policy Rate (%),1.45
+2023-11,Rates & Inflation (%),Food CPI (YoY %),4.2
+2023-11,Rates & Inflation (%),Housing CPI (YoY %),3.9
+2023-11,Rates & Inflation (%),Rent CPI (YoY %),5.6
+2023-11,Rates & Inflation (%),Dwelling Prices (YoY %),-1.7
+2023-11,Exchange Rates (NIS),USD / ILS,3.806
+2023-11,Exchange Rates (NIS),EUR / ILS,4.11
+2023-11,Exchange Rates (NIS),GBP / ILS,4.722
+2023-10,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2023-10,Rates & Inflation (%),Headline CPI (YoY %),3.7
+2023-10,Rates & Inflation (%),Real Policy Rate (%),1.05
+2023-10,Rates & Inflation (%),Food CPI (YoY %),3.9
+2023-10,Rates & Inflation (%),Housing CPI (YoY %),4.8
+2023-10,Rates & Inflation (%),Rent CPI (YoY %),5.8
+2023-10,Rates & Inflation (%),Dwelling Prices (YoY %),-2.2
+2023-10,Exchange Rates (NIS),USD / ILS,3.978
+2023-10,Exchange Rates (NIS),EUR / ILS,4.202
+2023-10,Exchange Rates (NIS),GBP / ILS,4.84
+2023-09,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2023-09,Rates & Inflation (%),Headline CPI (YoY %),3.8
+2023-09,Rates & Inflation (%),Real Policy Rate (%),0.95
+2023-09,Rates & Inflation (%),Food CPI (YoY %),4.1
+2023-09,Rates & Inflation (%),Housing CPI (YoY %),5.8
+2023-09,Rates & Inflation (%),Rent CPI (YoY %),5.9
+2023-09,Rates & Inflation (%),Dwelling Prices (YoY %),-1.4
+2023-09,Exchange Rates (NIS),USD / ILS,3.82
+2023-09,Exchange Rates (NIS),EUR / ILS,4.083
+2023-09,Exchange Rates (NIS),GBP / ILS,4.74
+2023-08,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2023-08,Rates & Inflation (%),Headline CPI (YoY %),4.1
+2023-08,Rates & Inflation (%),Real Policy Rate (%),0.65
+2023-08,Rates & Inflation (%),Food CPI (YoY %),4.2
+2023-08,Rates & Inflation (%),Housing CPI (YoY %),6.2
+2023-08,Rates & Inflation (%),Rent CPI (YoY %),6.1
+2023-08,Rates & Inflation (%),Dwelling Prices (YoY %),-0.2
+2023-08,Exchange Rates (NIS),USD / ILS,3.746
+2023-08,Exchange Rates (NIS),EUR / ILS,4.086
+2023-08,Exchange Rates (NIS),GBP / ILS,4.758
+2023-07,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2023-07,Rates & Inflation (%),Headline CPI (YoY %),3.3
+2023-07,Rates & Inflation (%),Real Policy Rate (%),1.45
+2023-07,Rates & Inflation (%),Food CPI (YoY %),4.3
+2023-07,Rates & Inflation (%),Housing CPI (YoY %),6.3
+2023-07,Rates & Inflation (%),Rent CPI (YoY %),6.1
+2023-07,Rates & Inflation (%),Dwelling Prices (YoY %),1.0
+2023-07,Exchange Rates (NIS),USD / ILS,3.668
+2023-07,Exchange Rates (NIS),EUR / ILS,4.054
+2023-07,Exchange Rates (NIS),GBP / ILS,4.724
+2023-06,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2023-06,Rates & Inflation (%),Headline CPI (YoY %),4.2
+2023-06,Rates & Inflation (%),Real Policy Rate (%),0.55
+2023-06,Rates & Inflation (%),Food CPI (YoY %),4.4
+2023-06,Rates & Inflation (%),Housing CPI (YoY %),6.9
+2023-06,Rates & Inflation (%),Rent CPI (YoY %),6.3
+2023-06,Rates & Inflation (%),Dwelling Prices (YoY %),3.0
+2023-06,Exchange Rates (NIS),USD / ILS,3.645
+2023-06,Exchange Rates (NIS),EUR / ILS,3.95
+2023-06,Exchange Rates (NIS),GBP / ILS,4.6
+2023-05,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2023-05,Rates & Inflation (%),Headline CPI (YoY %),4.6
+2023-05,Rates & Inflation (%),Real Policy Rate (%),0.15
+2023-05,Rates & Inflation (%),Food CPI (YoY %),4.2
+2023-05,Rates & Inflation (%),Housing CPI (YoY %),7.5
+2023-05,Rates & Inflation (%),Rent CPI (YoY %),6.2
+2023-05,Rates & Inflation (%),Dwelling Prices (YoY %),4.7
+2023-05,Exchange Rates (NIS),USD / ILS,3.66
+2023-05,Exchange Rates (NIS),EUR / ILS,3.984
+2023-05,Exchange Rates (NIS),GBP / ILS,4.573
+2023-04,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2023-04,Rates & Inflation (%),Headline CPI (YoY %),5.0
+2023-04,Rates & Inflation (%),Real Policy Rate (%),-0.5
+2023-04,Rates & Inflation (%),Food CPI (YoY %),5.1
+2023-04,Rates & Inflation (%),Housing CPI (YoY %),7.2
+2023-04,Rates & Inflation (%),Rent CPI (YoY %),5.9
+2023-04,Rates & Inflation (%),Dwelling Prices (YoY %),7.5
+2023-04,Exchange Rates (NIS),USD / ILS,3.638
+2023-04,Exchange Rates (NIS),EUR / ILS,3.992
+2023-04,Exchange Rates (NIS),GBP / ILS,4.528
+2023-03,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2023-03,Rates & Inflation (%),Headline CPI (YoY %),5.0
+2023-03,Rates & Inflation (%),Real Policy Rate (%),-0.75
+2023-03,Rates & Inflation (%),Food CPI (YoY %),5.3
+2023-03,Rates & Inflation (%),Housing CPI (YoY %),6.7
+2023-03,Rates & Inflation (%),Rent CPI (YoY %),5.8
+2023-03,Rates & Inflation (%),Dwelling Prices (YoY %),9.8
+2023-03,Exchange Rates (NIS),USD / ILS,3.62
+2023-03,Exchange Rates (NIS),EUR / ILS,3.88
+2023-03,Exchange Rates (NIS),GBP / ILS,4.402
+2023-02,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2023-02,Rates & Inflation (%),Headline CPI (YoY %),5.2
+2023-02,Rates & Inflation (%),Real Policy Rate (%),-0.95
+2023-02,Rates & Inflation (%),Food CPI (YoY %),4.8
+2023-02,Rates & Inflation (%),Housing CPI (YoY %),6.8
+2023-02,Rates & Inflation (%),Rent CPI (YoY %),5.4
+2023-02,Rates & Inflation (%),Dwelling Prices (YoY %),11.1
+2023-02,Exchange Rates (NIS),USD / ILS,3.543
+2023-02,Exchange Rates (NIS),EUR / ILS,3.796
+2023-02,Exchange Rates (NIS),GBP / ILS,4.286
+2023-01,Rates & Inflation (%),BOI Policy Rate (%),3.75
+2023-01,Rates & Inflation (%),Headline CPI (YoY %),5.4
+2023-01,Rates & Inflation (%),Real Policy Rate (%),-1.65
+2023-01,Rates & Inflation (%),Food CPI (YoY %),4.6
+2023-01,Rates & Inflation (%),Housing CPI (YoY %),6.6
+2023-01,Rates & Inflation (%),Rent CPI (YoY %),5.1
+2023-01,Rates & Inflation (%),Dwelling Prices (YoY %),12.9
+2023-01,Exchange Rates (NIS),USD / ILS,3.445
+2023-01,Exchange Rates (NIS),EUR / ILS,3.711
+2023-01,Exchange Rates (NIS),GBP / ILS,4.209
+2022-12,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2022-12,Rates & Inflation (%),Headline CPI (YoY %),5.3
+2022-12,Rates & Inflation (%),Real Policy Rate (%),-2.05
+2022-12,Rates & Inflation (%),Food CPI (YoY %),4.9
+2022-12,Rates & Inflation (%),Housing CPI (YoY %),6.3
+2022-12,Rates & Inflation (%),Rent CPI (YoY %),4.6
+2022-12,Rates & Inflation (%),Dwelling Prices (YoY %),14.7
+2022-12,Exchange Rates (NIS),USD / ILS,3.452
+2022-12,Exchange Rates (NIS),EUR / ILS,3.654
+2022-12,Exchange Rates (NIS),GBP / ILS,4.203
+2022-11,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2022-11,Rates & Inflation (%),Headline CPI (YoY %),5.3
+2022-11,Rates & Inflation (%),Real Policy Rate (%),-2.05
+2022-11,Rates & Inflation (%),Food CPI (YoY %),5.5
+2022-11,Rates & Inflation (%),Housing CPI (YoY %),6.4
+2022-11,Rates & Inflation (%),Rent CPI (YoY %),4.3
+2022-11,Rates & Inflation (%),Dwelling Prices (YoY %),16.9
+2022-11,Exchange Rates (NIS),USD / ILS,3.48
+2022-11,Exchange Rates (NIS),EUR / ILS,3.55
+2022-11,Exchange Rates (NIS),GBP / ILS,4.087
+2022-10,Rates & Inflation (%),BOI Policy Rate (%),2.75
+2022-10,Rates & Inflation (%),Headline CPI (YoY %),5.1
+2022-10,Rates & Inflation (%),Real Policy Rate (%),-2.35
+2022-10,Rates & Inflation (%),Food CPI (YoY %),5.0
+2022-10,Rates & Inflation (%),Housing CPI (YoY %),6.2
+2022-10,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2022-10,Rates & Inflation (%),Dwelling Prices (YoY %),18.7
+2022-10,Exchange Rates (NIS),USD / ILS,3.548
+2022-10,Exchange Rates (NIS),EUR / ILS,3.488
+2022-10,Exchange Rates (NIS),GBP / ILS,4.004
+2022-09,Rates & Inflation (%),BOI Policy Rate (%),2.0
+2022-09,Rates & Inflation (%),Headline CPI (YoY %),4.6
+2022-09,Rates & Inflation (%),Real Policy Rate (%),-2.6
+2022-09,Rates & Inflation (%),Food CPI (YoY %),4.8
+2022-09,Rates & Inflation (%),Housing CPI (YoY %),5.6
+2022-09,Rates & Inflation (%),Rent CPI (YoY %),3.7
+2022-09,Rates & Inflation (%),Dwelling Prices (YoY %),20.0
+2022-09,Exchange Rates (NIS),USD / ILS,3.442
+2022-09,Exchange Rates (NIS),EUR / ILS,3.42
+2022-09,Exchange Rates (NIS),GBP / ILS,3.924
+2022-08,Rates & Inflation (%),BOI Policy Rate (%),2.0
+2022-08,Rates & Inflation (%),Headline CPI (YoY %),4.6
+2022-08,Rates & Inflation (%),Real Policy Rate (%),-2.6
+2022-08,Rates & Inflation (%),Food CPI (YoY %),5.8
+2022-08,Rates & Inflation (%),Housing CPI (YoY %),5.3
+2022-08,Rates & Inflation (%),Rent CPI (YoY %),3.1
+2022-08,Rates & Inflation (%),Dwelling Prices (YoY %),19.8
+2022-08,Exchange Rates (NIS),USD / ILS,3.299
+2022-08,Exchange Rates (NIS),EUR / ILS,3.341
+2022-08,Exchange Rates (NIS),GBP / ILS,3.955
+2022-07,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2022-07,Rates & Inflation (%),Headline CPI (YoY %),5.2
+2022-07,Rates & Inflation (%),Real Policy Rate (%),-3.95
+2022-07,Rates & Inflation (%),Food CPI (YoY %),5.5
+2022-07,Rates & Inflation (%),Housing CPI (YoY %),5.0
+2022-07,Rates & Inflation (%),Rent CPI (YoY %),2.5
+2022-07,Rates & Inflation (%),Dwelling Prices (YoY %),19.0
+2022-07,Exchange Rates (NIS),USD / ILS,3.466
+2022-07,Exchange Rates (NIS),EUR / ILS,3.528
+2022-07,Exchange Rates (NIS),GBP / ILS,4.156
+2022-06,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2022-06,Rates & Inflation (%),Headline CPI (YoY %),4.4
+2022-06,Rates & Inflation (%),Real Policy Rate (%),-3.65
+2022-06,Rates & Inflation (%),Food CPI (YoY %),5.2
+2022-06,Rates & Inflation (%),Housing CPI (YoY %),4.2
+2022-06,Rates & Inflation (%),Rent CPI (YoY %),1.9
+2022-06,Rates & Inflation (%),Dwelling Prices (YoY %),18.2
+2022-06,Exchange Rates (NIS),USD / ILS,3.414
+2022-06,Exchange Rates (NIS),EUR / ILS,3.607
+2022-06,Exchange Rates (NIS),GBP / ILS,4.204
+2022-05,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2022-05,Rates & Inflation (%),Headline CPI (YoY %),4.1
+2022-05,Rates & Inflation (%),Real Policy Rate (%),-3.35
+2022-05,Rates & Inflation (%),Food CPI (YoY %),5.6
+2022-05,Rates & Inflation (%),Housing CPI (YoY %),3.7
+2022-05,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2022-05,Rates & Inflation (%),Dwelling Prices (YoY %),18.0
+2022-05,Exchange Rates (NIS),USD / ILS,3.382
+2022-05,Exchange Rates (NIS),EUR / ILS,3.576
+2022-05,Exchange Rates (NIS),GBP / ILS,4.21
+2022-04,Rates & Inflation (%),BOI Policy Rate (%),0.35
+2022-04,Rates & Inflation (%),Headline CPI (YoY %),4.0
+2022-04,Rates & Inflation (%),Real Policy Rate (%),-3.65
+2022-04,Rates & Inflation (%),Food CPI (YoY %),4.7
+2022-04,Rates & Inflation (%),Housing CPI (YoY %),3.4
+2022-04,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2022-04,Rates & Inflation (%),Dwelling Prices (YoY %),16.2
+2022-04,Exchange Rates (NIS),USD / ILS,3.242
+2022-04,Exchange Rates (NIS),EUR / ILS,3.509
+2022-04,Exchange Rates (NIS),GBP / ILS,4.194
+2022-03,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2022-03,Rates & Inflation (%),Headline CPI (YoY %),3.5
+2022-03,Rates & Inflation (%),Real Policy Rate (%),-3.4
+2022-03,Rates & Inflation (%),Food CPI (YoY %),4.8
+2022-03,Rates & Inflation (%),Housing CPI (YoY %),3.3
+2022-03,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2022-03,Rates & Inflation (%),Dwelling Prices (YoY %),15.3
+2022-03,Exchange Rates (NIS),USD / ILS,3.243
+2022-03,Exchange Rates (NIS),EUR / ILS,3.572
+2022-03,Exchange Rates (NIS),GBP / ILS,4.274
+2022-02,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2022-02,Rates & Inflation (%),Headline CPI (YoY %),3.5
+2022-02,Rates & Inflation (%),Real Policy Rate (%),-3.4
+2022-02,Rates & Inflation (%),Food CPI (YoY %),5.0
+2022-02,Rates & Inflation (%),Housing CPI (YoY %),3.2
+2022-02,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2022-02,Rates & Inflation (%),Dwelling Prices (YoY %),15.6
+2022-02,Exchange Rates (NIS),USD / ILS,3.214
+2022-02,Exchange Rates (NIS),EUR / ILS,3.645
+2022-02,Exchange Rates (NIS),GBP / ILS,4.351
+2022-01,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2022-01,Rates & Inflation (%),Headline CPI (YoY %),3.1
+2022-01,Rates & Inflation (%),Real Policy Rate (%),-3.0
+2022-01,Rates & Inflation (%),Food CPI (YoY %),4.5
+2022-01,Rates & Inflation (%),Housing CPI (YoY %),3.2
+2022-01,Rates & Inflation (%),Rent CPI (YoY %),1.3
+2022-01,Rates & Inflation (%),Dwelling Prices (YoY %),14.7
+2022-01,Exchange Rates (NIS),USD / ILS,3.134
+2022-01,Exchange Rates (NIS),EUR / ILS,3.547
+2022-01,Exchange Rates (NIS),GBP / ILS,4.248
+2021-12,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-12,Rates & Inflation (%),Headline CPI (YoY %),2.8
+2021-12,Rates & Inflation (%),Real Policy Rate (%),-2.7
+2021-12,Rates & Inflation (%),Food CPI (YoY %),3.5
+2021-12,Rates & Inflation (%),Housing CPI (YoY %),3.4
+2021-12,Rates & Inflation (%),Rent CPI (YoY %),1.1
+2021-12,Rates & Inflation (%),Dwelling Prices (YoY %),13.1
+2021-12,Exchange Rates (NIS),USD / ILS,3.132
+2021-12,Exchange Rates (NIS),EUR / ILS,3.541
+2021-12,Exchange Rates (NIS),GBP / ILS,4.172
+2021-11,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-11,Rates & Inflation (%),Headline CPI (YoY %),2.4
+2021-11,Rates & Inflation (%),Real Policy Rate (%),-2.3
+2021-11,Rates & Inflation (%),Food CPI (YoY %),2.8
+2021-11,Rates & Inflation (%),Housing CPI (YoY %),2.6
+2021-11,Rates & Inflation (%),Rent CPI (YoY %),1.1
+2021-11,Rates & Inflation (%),Dwelling Prices (YoY %),11.5
+2021-11,Exchange Rates (NIS),USD / ILS,3.12
+2021-11,Exchange Rates (NIS),EUR / ILS,3.562
+2021-11,Exchange Rates (NIS),GBP / ILS,4.201
+2021-10,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-10,Rates & Inflation (%),Headline CPI (YoY %),2.3
+2021-10,Rates & Inflation (%),Real Policy Rate (%),-2.2
+2021-10,Rates & Inflation (%),Food CPI (YoY %),3.2
+2021-10,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2021-10,Rates & Inflation (%),Rent CPI (YoY %),1.0
+2021-10,Rates & Inflation (%),Dwelling Prices (YoY %),10.6
+2021-10,Exchange Rates (NIS),USD / ILS,3.216
+2021-10,Exchange Rates (NIS),EUR / ILS,3.73
+2021-10,Exchange Rates (NIS),GBP / ILS,4.402
+2021-09,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-09,Rates & Inflation (%),Headline CPI (YoY %),2.5
+2021-09,Rates & Inflation (%),Real Policy Rate (%),-2.4
+2021-09,Rates & Inflation (%),Food CPI (YoY %),2.7
+2021-09,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2021-09,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2021-09,Rates & Inflation (%),Dwelling Prices (YoY %),10.1
+2021-09,Exchange Rates (NIS),USD / ILS,3.208
+2021-09,Exchange Rates (NIS),EUR / ILS,3.772
+2021-09,Exchange Rates (NIS),GBP / ILS,4.403
+2021-08,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-08,Rates & Inflation (%),Headline CPI (YoY %),2.2
+2021-08,Rates & Inflation (%),Real Policy Rate (%),-2.1
+2021-08,Rates & Inflation (%),Food CPI (YoY %),1.4
+2021-08,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2021-08,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2021-08,Rates & Inflation (%),Dwelling Prices (YoY %),9.5
+2021-08,Exchange Rates (NIS),USD / ILS,3.224
+2021-08,Exchange Rates (NIS),EUR / ILS,3.795
+2021-08,Exchange Rates (NIS),GBP / ILS,4.45
+2021-07,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-07,Rates & Inflation (%),Headline CPI (YoY %),1.9
+2021-07,Rates & Inflation (%),Real Policy Rate (%),-1.8
+2021-07,Rates & Inflation (%),Food CPI (YoY %),1.8
+2021-07,Rates & Inflation (%),Housing CPI (YoY %),1.2
+2021-07,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2021-07,Rates & Inflation (%),Dwelling Prices (YoY %),9.2
+2021-07,Exchange Rates (NIS),USD / ILS,3.271
+2021-07,Exchange Rates (NIS),EUR / ILS,3.867
+2021-07,Exchange Rates (NIS),GBP / ILS,4.516
+2021-06,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-06,Rates & Inflation (%),Headline CPI (YoY %),1.7
+2021-06,Rates & Inflation (%),Real Policy Rate (%),-1.6
+2021-06,Rates & Inflation (%),Food CPI (YoY %),1.7
+2021-06,Rates & Inflation (%),Housing CPI (YoY %),1.0
+2021-06,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2021-06,Rates & Inflation (%),Dwelling Prices (YoY %),7.9
+2021-06,Exchange Rates (NIS),USD / ILS,3.252
+2021-06,Exchange Rates (NIS),EUR / ILS,3.918
+2021-06,Exchange Rates (NIS),GBP / ILS,4.562
+2021-05,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-05,Rates & Inflation (%),Headline CPI (YoY %),1.5
+2021-05,Rates & Inflation (%),Real Policy Rate (%),-1.4
+2021-05,Rates & Inflation (%),Food CPI (YoY %),0.7
+2021-05,Rates & Inflation (%),Housing CPI (YoY %),0.7
+2021-05,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2021-05,Rates & Inflation (%),Dwelling Prices (YoY %),7.7
+2021-05,Exchange Rates (NIS),USD / ILS,3.262
+2021-05,Exchange Rates (NIS),EUR / ILS,3.963
+2021-05,Exchange Rates (NIS),GBP / ILS,4.592
+2021-04,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-04,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2021-04,Rates & Inflation (%),Real Policy Rate (%),-0.7
+2021-04,Rates & Inflation (%),Food CPI (YoY %),-0.1
+2021-04,Rates & Inflation (%),Housing CPI (YoY %),0.5
+2021-04,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2021-04,Rates & Inflation (%),Dwelling Prices (YoY %),7.5
+2021-04,Exchange Rates (NIS),USD / ILS,3.276
+2021-04,Exchange Rates (NIS),EUR / ILS,3.92
+2021-04,Exchange Rates (NIS),GBP / ILS,4.535
+2021-03,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-03,Rates & Inflation (%),Headline CPI (YoY %),0.2
+2021-03,Rates & Inflation (%),Real Policy Rate (%),-0.1
+2021-03,Rates & Inflation (%),Food CPI (YoY %),-0.1
+2021-03,Rates & Inflation (%),Housing CPI (YoY %),0.4
+2021-03,Rates & Inflation (%),Rent CPI (YoY %),0.4
+2021-03,Rates & Inflation (%),Dwelling Prices (YoY %),5.9
+2021-03,Exchange Rates (NIS),USD / ILS,3.311
+2021-03,Exchange Rates (NIS),EUR / ILS,3.942
+2021-03,Exchange Rates (NIS),GBP / ILS,4.591
+2021-02,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-02,Rates & Inflation (%),Headline CPI (YoY %),0.0
+2021-02,Rates & Inflation (%),Real Policy Rate (%),0.1
+2021-02,Rates & Inflation (%),Food CPI (YoY %),0.3
+2021-02,Rates & Inflation (%),Housing CPI (YoY %),0.7
+2021-02,Rates & Inflation (%),Rent CPI (YoY %),0.4
+2021-02,Rates & Inflation (%),Dwelling Prices (YoY %),4.4
+2021-02,Exchange Rates (NIS),USD / ILS,3.27
+2021-02,Exchange Rates (NIS),EUR / ILS,3.955
+2021-02,Exchange Rates (NIS),GBP / ILS,4.531
+2021-01,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2021-01,Rates & Inflation (%),Headline CPI (YoY %),-0.4
+2021-01,Rates & Inflation (%),Real Policy Rate (%),0.5
+2021-01,Rates & Inflation (%),Food CPI (YoY %),0.2
+2021-01,Rates & Inflation (%),Housing CPI (YoY %),0.5
+2021-01,Rates & Inflation (%),Rent CPI (YoY %),0.4
+2021-01,Rates & Inflation (%),Dwelling Prices (YoY %),3.7
+2021-01,Exchange Rates (NIS),USD / ILS,3.222
+2021-01,Exchange Rates (NIS),EUR / ILS,3.922
+2021-01,Exchange Rates (NIS),GBP / ILS,4.395
+2020-12,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-12,Rates & Inflation (%),Headline CPI (YoY %),-0.7
+2020-12,Rates & Inflation (%),Real Policy Rate (%),0.8
+2020-12,Rates & Inflation (%),Food CPI (YoY %),-0.6
+2020-12,Rates & Inflation (%),Housing CPI (YoY %),-0.2
+2020-12,Rates & Inflation (%),Rent CPI (YoY %),0.6
+2020-12,Rates & Inflation (%),Dwelling Prices (YoY %),4.0
+2020-12,Exchange Rates (NIS),USD / ILS,3.248
+2020-12,Exchange Rates (NIS),EUR / ILS,3.951
+2020-12,Exchange Rates (NIS),GBP / ILS,4.361
+2020-11,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-11,Rates & Inflation (%),Headline CPI (YoY %),-0.6
+2020-11,Rates & Inflation (%),Real Policy Rate (%),0.7
+2020-11,Rates & Inflation (%),Food CPI (YoY %),-0.7
+2020-11,Rates & Inflation (%),Housing CPI (YoY %),0.4
+2020-11,Rates & Inflation (%),Rent CPI (YoY %),0.6
+2020-11,Rates & Inflation (%),Dwelling Prices (YoY %),4.0
+2020-11,Exchange Rates (NIS),USD / ILS,3.359
+2020-11,Exchange Rates (NIS),EUR / ILS,3.977
+2020-11,Exchange Rates (NIS),GBP / ILS,4.439
+2020-10,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-10,Rates & Inflation (%),Headline CPI (YoY %),-0.8
+2020-10,Rates & Inflation (%),Real Policy Rate (%),0.9
+2020-10,Rates & Inflation (%),Food CPI (YoY %),-0.6
+2020-10,Rates & Inflation (%),Housing CPI (YoY %),0.8
+2020-10,Rates & Inflation (%),Rent CPI (YoY %),0.8
+2020-10,Rates & Inflation (%),Dwelling Prices (YoY %),3.1
+2020-10,Exchange Rates (NIS),USD / ILS,3.395
+2020-10,Exchange Rates (NIS),EUR / ILS,3.996
+2020-10,Exchange Rates (NIS),GBP / ILS,4.407
+2020-09,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-09,Rates & Inflation (%),Headline CPI (YoY %),-0.7
+2020-09,Rates & Inflation (%),Real Policy Rate (%),0.8
+2020-09,Rates & Inflation (%),Food CPI (YoY %),-0.3
+2020-09,Rates & Inflation (%),Housing CPI (YoY %),0.8
+2020-09,Rates & Inflation (%),Rent CPI (YoY %),0.8
+2020-09,Rates & Inflation (%),Dwelling Prices (YoY %),2.7
+2020-09,Exchange Rates (NIS),USD / ILS,3.417
+2020-09,Exchange Rates (NIS),EUR / ILS,4.032
+2020-09,Exchange Rates (NIS),GBP / ILS,4.435
+2020-08,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-08,Rates & Inflation (%),Headline CPI (YoY %),-0.8
+2020-08,Rates & Inflation (%),Real Policy Rate (%),0.9
+2020-08,Rates & Inflation (%),Food CPI (YoY %),-0.2
+2020-08,Rates & Inflation (%),Housing CPI (YoY %),0.7
+2020-08,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2020-08,Rates & Inflation (%),Dwelling Prices (YoY %),2.9
+2020-08,Exchange Rates (NIS),USD / ILS,3.401
+2020-08,Exchange Rates (NIS),EUR / ILS,4.024
+2020-08,Exchange Rates (NIS),GBP / ILS,4.467
+2020-07,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-07,Rates & Inflation (%),Headline CPI (YoY %),-0.6
+2020-07,Rates & Inflation (%),Real Policy Rate (%),0.7
+2020-07,Rates & Inflation (%),Food CPI (YoY %),-0.2
+2020-07,Rates & Inflation (%),Housing CPI (YoY %),1.2
+2020-07,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2020-07,Rates & Inflation (%),Dwelling Prices (YoY %),2.7
+2020-07,Exchange Rates (NIS),USD / ILS,3.433
+2020-07,Exchange Rates (NIS),EUR / ILS,3.93
+2020-07,Exchange Rates (NIS),GBP / ILS,4.343
+2020-06,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-06,Rates & Inflation (%),Headline CPI (YoY %),-1.1
+2020-06,Rates & Inflation (%),Real Policy Rate (%),1.2
+2020-06,Rates & Inflation (%),Food CPI (YoY %),0.0
+2020-06,Rates & Inflation (%),Housing CPI (YoY %),1.4
+2020-06,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2020-06,Rates & Inflation (%),Dwelling Prices (YoY %),3.0
+2020-06,Exchange Rates (NIS),USD / ILS,3.458
+2020-06,Exchange Rates (NIS),EUR / ILS,3.892
+2020-06,Exchange Rates (NIS),GBP / ILS,4.332
+2020-05,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-05,Rates & Inflation (%),Headline CPI (YoY %),-1.6
+2020-05,Rates & Inflation (%),Real Policy Rate (%),1.7
+2020-05,Rates & Inflation (%),Food CPI (YoY %),0.3
+2020-05,Rates & Inflation (%),Housing CPI (YoY %),1.6
+2020-05,Rates & Inflation (%),Rent CPI (YoY %),0.9
+2020-05,Rates & Inflation (%),Dwelling Prices (YoY %),1.9
+2020-05,Exchange Rates (NIS),USD / ILS,3.518
+2020-05,Exchange Rates (NIS),EUR / ILS,3.832
+2020-05,Exchange Rates (NIS),GBP / ILS,4.329
+2020-04,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2020-04,Rates & Inflation (%),Headline CPI (YoY %),-0.6
+2020-04,Rates & Inflation (%),Real Policy Rate (%),0.7
+2020-04,Rates & Inflation (%),Food CPI (YoY %),1.8
+2020-04,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2020-04,Rates & Inflation (%),Rent CPI (YoY %),1.0
+2020-04,Rates & Inflation (%),Dwelling Prices (YoY %),1.9
+2020-04,Exchange Rates (NIS),USD / ILS,3.568
+2020-04,Exchange Rates (NIS),EUR / ILS,3.871
+2020-04,Exchange Rates (NIS),GBP / ILS,4.426
+2020-03,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2020-03,Rates & Inflation (%),Headline CPI (YoY %),0.0
+2020-03,Rates & Inflation (%),Real Policy Rate (%),0.25
+2020-03,Rates & Inflation (%),Food CPI (YoY %),0.8
+2020-03,Rates & Inflation (%),Housing CPI (YoY %),2.0
+2020-03,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2020-03,Rates & Inflation (%),Dwelling Prices (YoY %),3.1
+2020-03,Exchange Rates (NIS),USD / ILS,3.618
+2020-03,Exchange Rates (NIS),EUR / ILS,3.989
+2020-03,Exchange Rates (NIS),GBP / ILS,4.443
+2020-02,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2020-02,Rates & Inflation (%),Headline CPI (YoY %),0.1
+2020-02,Rates & Inflation (%),Real Policy Rate (%),0.15
+2020-02,Rates & Inflation (%),Food CPI (YoY %),0.0
+2020-02,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2020-02,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2020-02,Rates & Inflation (%),Dwelling Prices (YoY %),3.5
+2020-02,Exchange Rates (NIS),USD / ILS,3.434
+2020-02,Exchange Rates (NIS),EUR / ILS,3.745
+2020-02,Exchange Rates (NIS),GBP / ILS,4.45
+2020-01,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2020-01,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2020-01,Rates & Inflation (%),Real Policy Rate (%),-0.05
+2020-01,Rates & Inflation (%),Food CPI (YoY %),0.2
+2020-01,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2020-01,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2020-01,Rates & Inflation (%),Dwelling Prices (YoY %),3.8
+2020-01,Exchange Rates (NIS),USD / ILS,3.46
+2020-01,Exchange Rates (NIS),EUR / ILS,3.841
+2020-01,Exchange Rates (NIS),GBP / ILS,4.524
+2019-12,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-12,Rates & Inflation (%),Headline CPI (YoY %),0.6
+2019-12,Rates & Inflation (%),Real Policy Rate (%),-0.35
+2019-12,Rates & Inflation (%),Food CPI (YoY %),1.1
+2019-12,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2019-12,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2019-12,Rates & Inflation (%),Dwelling Prices (YoY %),4.2
+2019-12,Exchange Rates (NIS),USD / ILS,3.475
+2019-12,Exchange Rates (NIS),EUR / ILS,3.862
+2019-12,Exchange Rates (NIS),GBP / ILS,4.557
+2019-11,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-11,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2019-11,Rates & Inflation (%),Real Policy Rate (%),-0.05
+2019-11,Rates & Inflation (%),Food CPI (YoY %),1.3
+2019-11,Rates & Inflation (%),Housing CPI (YoY %),1.5
+2019-11,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2019-11,Rates & Inflation (%),Dwelling Prices (YoY %),3.4
+2019-11,Exchange Rates (NIS),USD / ILS,3.483
+2019-11,Exchange Rates (NIS),EUR / ILS,3.849
+2019-11,Exchange Rates (NIS),GBP / ILS,4.487
+2019-10,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-10,Rates & Inflation (%),Headline CPI (YoY %),0.4
+2019-10,Rates & Inflation (%),Real Policy Rate (%),-0.15
+2019-10,Rates & Inflation (%),Food CPI (YoY %),0.7
+2019-10,Rates & Inflation (%),Housing CPI (YoY %),1.3
+2019-10,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2019-10,Rates & Inflation (%),Dwelling Prices (YoY %),3.2
+2019-10,Exchange Rates (NIS),USD / ILS,3.519
+2019-10,Exchange Rates (NIS),EUR / ILS,3.892
+2019-10,Exchange Rates (NIS),GBP / ILS,4.46
+2019-09,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-09,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2019-09,Rates & Inflation (%),Real Policy Rate (%),-0.05
+2019-09,Rates & Inflation (%),Food CPI (YoY %),0.2
+2019-09,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2019-09,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2019-09,Rates & Inflation (%),Dwelling Prices (YoY %),2.5
+2019-09,Exchange Rates (NIS),USD / ILS,3.524
+2019-09,Exchange Rates (NIS),EUR / ILS,3.881
+2019-09,Exchange Rates (NIS),GBP / ILS,4.351
+2019-08,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-08,Rates & Inflation (%),Headline CPI (YoY %),0.6
+2019-08,Rates & Inflation (%),Real Policy Rate (%),-0.35
+2019-08,Rates & Inflation (%),Food CPI (YoY %),1.5
+2019-08,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2019-08,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2019-08,Rates & Inflation (%),Dwelling Prices (YoY %),1.7
+2019-08,Exchange Rates (NIS),USD / ILS,3.511
+2019-08,Exchange Rates (NIS),EUR / ILS,3.906
+2019-08,Exchange Rates (NIS),GBP / ILS,4.266
+2019-07,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-07,Rates & Inflation (%),Headline CPI (YoY %),0.5
+2019-07,Rates & Inflation (%),Real Policy Rate (%),-0.25
+2019-07,Rates & Inflation (%),Food CPI (YoY %),1.2
+2019-07,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2019-07,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2019-07,Rates & Inflation (%),Dwelling Prices (YoY %),1.7
+2019-07,Exchange Rates (NIS),USD / ILS,3.545
+2019-07,Exchange Rates (NIS),EUR / ILS,3.978
+2019-07,Exchange Rates (NIS),GBP / ILS,4.422
+2019-06,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-06,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2019-06,Rates & Inflation (%),Real Policy Rate (%),-0.55
+2019-06,Rates & Inflation (%),Food CPI (YoY %),1.4
+2019-06,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2019-06,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2019-06,Rates & Inflation (%),Dwelling Prices (YoY %),0.8
+2019-06,Exchange Rates (NIS),USD / ILS,3.597
+2019-06,Exchange Rates (NIS),EUR / ILS,4.062
+2019-06,Exchange Rates (NIS),GBP / ILS,4.56
+2019-05,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-05,Rates & Inflation (%),Headline CPI (YoY %),1.5
+2019-05,Rates & Inflation (%),Real Policy Rate (%),-1.25
+2019-05,Rates & Inflation (%),Food CPI (YoY %),1.8
+2019-05,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2019-05,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2019-05,Rates & Inflation (%),Dwelling Prices (YoY %),1.2
+2019-05,Exchange Rates (NIS),USD / ILS,3.593
+2019-05,Exchange Rates (NIS),EUR / ILS,4.019
+2019-05,Exchange Rates (NIS),GBP / ILS,4.617
+2019-04,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-04,Rates & Inflation (%),Headline CPI (YoY %),1.3
+2019-04,Rates & Inflation (%),Real Policy Rate (%),-1.05
+2019-04,Rates & Inflation (%),Food CPI (YoY %),0.6
+2019-04,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2019-04,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2019-04,Rates & Inflation (%),Dwelling Prices (YoY %),1.6
+2019-04,Exchange Rates (NIS),USD / ILS,3.595
+2019-04,Exchange Rates (NIS),EUR / ILS,4.042
+2019-04,Exchange Rates (NIS),GBP / ILS,4.69
+2019-03,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-03,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2019-03,Rates & Inflation (%),Real Policy Rate (%),-1.15
+2019-03,Rates & Inflation (%),Food CPI (YoY %),1.4
+2019-03,Rates & Inflation (%),Housing CPI (YoY %),2.6
+2019-03,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2019-03,Rates & Inflation (%),Dwelling Prices (YoY %),1.1
+2019-03,Exchange Rates (NIS),USD / ILS,3.619
+2019-03,Exchange Rates (NIS),EUR / ILS,4.089
+2019-03,Exchange Rates (NIS),GBP / ILS,4.766
+2019-02,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-02,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2019-02,Rates & Inflation (%),Real Policy Rate (%),-0.95
+2019-02,Rates & Inflation (%),Food CPI (YoY %),1.3
+2019-02,Rates & Inflation (%),Housing CPI (YoY %),2.7
+2019-02,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2019-02,Rates & Inflation (%),Dwelling Prices (YoY %),0.9
+2019-02,Exchange Rates (NIS),USD / ILS,3.626
+2019-02,Exchange Rates (NIS),EUR / ILS,4.116
+2019-02,Exchange Rates (NIS),GBP / ILS,4.716
+2019-01,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2019-01,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2019-01,Rates & Inflation (%),Real Policy Rate (%),-0.95
+2019-01,Rates & Inflation (%),Food CPI (YoY %),1.4
+2019-01,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2019-01,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2019-01,Rates & Inflation (%),Dwelling Prices (YoY %),0.5
+2019-01,Exchange Rates (NIS),USD / ILS,3.687
+2019-01,Exchange Rates (NIS),EUR / ILS,4.21
+2019-01,Exchange Rates (NIS),GBP / ILS,4.751
+2018-12,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2018-12,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2018-12,Rates & Inflation (%),Real Policy Rate (%),-0.55
+2018-12,Rates & Inflation (%),Food CPI (YoY %),1.3
+2018-12,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2018-12,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2018-12,Rates & Inflation (%),Dwelling Prices (YoY %),-0.8
+2018-12,Exchange Rates (NIS),USD / ILS,3.753
+2018-12,Exchange Rates (NIS),EUR / ILS,4.273
+2018-12,Exchange Rates (NIS),GBP / ILS,4.758
+2018-11,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2018-11,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2018-11,Rates & Inflation (%),Real Policy Rate (%),-0.95
+2018-11,Rates & Inflation (%),Food CPI (YoY %),0.9
+2018-11,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2018-11,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2018-11,Rates & Inflation (%),Dwelling Prices (YoY %),-1.6
+2018-11,Exchange Rates (NIS),USD / ILS,3.705
+2018-11,Exchange Rates (NIS),EUR / ILS,4.212
+2018-11,Exchange Rates (NIS),GBP / ILS,4.778
+2018-10,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-10,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2018-10,Rates & Inflation (%),Real Policy Rate (%),-1.1
+2018-10,Rates & Inflation (%),Food CPI (YoY %),1.2
+2018-10,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2018-10,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2018-10,Rates & Inflation (%),Dwelling Prices (YoY %),-2.1
+2018-10,Exchange Rates (NIS),USD / ILS,3.656
+2018-10,Exchange Rates (NIS),EUR / ILS,4.199
+2018-10,Exchange Rates (NIS),GBP / ILS,4.761
+2018-09,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-09,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2018-09,Rates & Inflation (%),Real Policy Rate (%),-1.1
+2018-09,Rates & Inflation (%),Food CPI (YoY %),1.3
+2018-09,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2018-09,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2018-09,Rates & Inflation (%),Dwelling Prices (YoY %),-1.9
+2018-09,Exchange Rates (NIS),USD / ILS,3.592
+2018-09,Exchange Rates (NIS),EUR / ILS,4.191
+2018-09,Exchange Rates (NIS),GBP / ILS,4.684
+2018-08,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-08,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2018-08,Rates & Inflation (%),Real Policy Rate (%),-1.1
+2018-08,Rates & Inflation (%),Food CPI (YoY %),0.6
+2018-08,Rates & Inflation (%),Housing CPI (YoY %),1.7
+2018-08,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2018-08,Rates & Inflation (%),Dwelling Prices (YoY %),-2.0
+2018-08,Exchange Rates (NIS),USD / ILS,3.666
+2018-08,Exchange Rates (NIS),EUR / ILS,4.234
+2018-08,Exchange Rates (NIS),GBP / ILS,4.721
+2018-07,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-07,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2018-07,Rates & Inflation (%),Real Policy Rate (%),-1.3
+2018-07,Rates & Inflation (%),Food CPI (YoY %),1.1
+2018-07,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2018-07,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2018-07,Rates & Inflation (%),Dwelling Prices (YoY %),-1.5
+2018-07,Exchange Rates (NIS),USD / ILS,3.645
+2018-07,Exchange Rates (NIS),EUR / ILS,4.258
+2018-07,Exchange Rates (NIS),GBP / ILS,4.801
+2018-06,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-06,Rates & Inflation (%),Headline CPI (YoY %),1.3
+2018-06,Rates & Inflation (%),Real Policy Rate (%),-1.2
+2018-06,Rates & Inflation (%),Food CPI (YoY %),0.4
+2018-06,Rates & Inflation (%),Housing CPI (YoY %),2.8
+2018-06,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2018-06,Rates & Inflation (%),Dwelling Prices (YoY %),-0.6
+2018-06,Exchange Rates (NIS),USD / ILS,3.604
+2018-06,Exchange Rates (NIS),EUR / ILS,4.21
+2018-06,Exchange Rates (NIS),GBP / ILS,4.788
+2018-05,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-05,Rates & Inflation (%),Headline CPI (YoY %),0.5
+2018-05,Rates & Inflation (%),Real Policy Rate (%),-0.4
+2018-05,Rates & Inflation (%),Food CPI (YoY %),-0.2
+2018-05,Rates & Inflation (%),Housing CPI (YoY %),2.5
+2018-05,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2018-05,Rates & Inflation (%),Dwelling Prices (YoY %),-0.1
+2018-05,Exchange Rates (NIS),USD / ILS,3.591
+2018-05,Exchange Rates (NIS),EUR / ILS,4.248
+2018-05,Exchange Rates (NIS),GBP / ILS,4.841
+2018-04,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-04,Rates & Inflation (%),Headline CPI (YoY %),0.4
+2018-04,Rates & Inflation (%),Real Policy Rate (%),-0.3
+2018-04,Rates & Inflation (%),Food CPI (YoY %),0.1
+2018-04,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2018-04,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2018-04,Rates & Inflation (%),Dwelling Prices (YoY %),-0.4
+2018-04,Exchange Rates (NIS),USD / ILS,3.539
+2018-04,Exchange Rates (NIS),EUR / ILS,4.344
+2018-04,Exchange Rates (NIS),GBP / ILS,4.983
+2018-03,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-03,Rates & Inflation (%),Headline CPI (YoY %),0.2
+2018-03,Rates & Inflation (%),Real Policy Rate (%),-0.1
+2018-03,Rates & Inflation (%),Food CPI (YoY %),-0.3
+2018-03,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2018-03,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2018-03,Rates & Inflation (%),Dwelling Prices (YoY %),-0.1
+2018-03,Exchange Rates (NIS),USD / ILS,3.469
+2018-03,Exchange Rates (NIS),EUR / ILS,4.282
+2018-03,Exchange Rates (NIS),GBP / ILS,4.853
+2018-02,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-02,Rates & Inflation (%),Headline CPI (YoY %),0.2
+2018-02,Rates & Inflation (%),Real Policy Rate (%),-0.1
+2018-02,Rates & Inflation (%),Food CPI (YoY %),0.0
+2018-02,Rates & Inflation (%),Housing CPI (YoY %),1.7
+2018-02,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2018-02,Rates & Inflation (%),Dwelling Prices (YoY %),0.2
+2018-02,Exchange Rates (NIS),USD / ILS,3.494
+2018-02,Exchange Rates (NIS),EUR / ILS,4.317
+2018-02,Exchange Rates (NIS),GBP / ILS,4.884
+2018-01,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2018-01,Rates & Inflation (%),Headline CPI (YoY %),0.1
+2018-01,Rates & Inflation (%),Real Policy Rate (%),0.0
+2018-01,Rates & Inflation (%),Food CPI (YoY %),0.0
+2018-01,Rates & Inflation (%),Housing CPI (YoY %),2.3
+2018-01,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2018-01,Rates & Inflation (%),Dwelling Prices (YoY %),0.9
+2018-01,Exchange Rates (NIS),USD / ILS,3.423
+2018-01,Exchange Rates (NIS),EUR / ILS,4.176
+2018-01,Exchange Rates (NIS),GBP / ILS,4.726
+2017-12,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-12,Rates & Inflation (%),Headline CPI (YoY %),0.4
+2017-12,Rates & Inflation (%),Real Policy Rate (%),-0.3
+2017-12,Rates & Inflation (%),Food CPI (YoY %),0.2
+2017-12,Rates & Inflation (%),Housing CPI (YoY %),2.4
+2017-12,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2017-12,Rates & Inflation (%),Dwelling Prices (YoY %),1.4
+2017-12,Exchange Rates (NIS),USD / ILS,3.503
+2017-12,Exchange Rates (NIS),EUR / ILS,4.146
+2017-12,Exchange Rates (NIS),GBP / ILS,4.698
+2017-11,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-11,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2017-11,Rates & Inflation (%),Real Policy Rate (%),-0.2
+2017-11,Rates & Inflation (%),Food CPI (YoY %),0.2
+2017-11,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2017-11,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2017-11,Rates & Inflation (%),Dwelling Prices (YoY %),2.3
+2017-11,Exchange Rates (NIS),USD / ILS,3.517
+2017-11,Exchange Rates (NIS),EUR / ILS,4.128
+2017-11,Exchange Rates (NIS),GBP / ILS,4.647
+2017-10,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-10,Rates & Inflation (%),Headline CPI (YoY %),0.2
+2017-10,Rates & Inflation (%),Real Policy Rate (%),-0.1
+2017-10,Rates & Inflation (%),Food CPI (YoY %),-0.1
+2017-10,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2017-10,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2017-10,Rates & Inflation (%),Dwelling Prices (YoY %),2.5
+2017-10,Exchange Rates (NIS),USD / ILS,3.512
+2017-10,Exchange Rates (NIS),EUR / ILS,4.127
+2017-10,Exchange Rates (NIS),GBP / ILS,4.635
+2017-09,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-09,Rates & Inflation (%),Headline CPI (YoY %),0.1
+2017-09,Rates & Inflation (%),Real Policy Rate (%),0.0
+2017-09,Rates & Inflation (%),Food CPI (YoY %),0.2
+2017-09,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2017-09,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2017-09,Rates & Inflation (%),Dwelling Prices (YoY %),2.6
+2017-09,Exchange Rates (NIS),USD / ILS,3.537
+2017-09,Exchange Rates (NIS),EUR / ILS,4.213
+2017-09,Exchange Rates (NIS),GBP / ILS,4.689
+2017-08,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-08,Rates & Inflation (%),Headline CPI (YoY %),-0.1
+2017-08,Rates & Inflation (%),Real Policy Rate (%),0.2
+2017-08,Rates & Inflation (%),Food CPI (YoY %),0.2
+2017-08,Rates & Inflation (%),Housing CPI (YoY %),1.5
+2017-08,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2017-08,Rates & Inflation (%),Dwelling Prices (YoY %),4.0
+2017-08,Exchange Rates (NIS),USD / ILS,3.601
+2017-08,Exchange Rates (NIS),EUR / ILS,4.251
+2017-08,Exchange Rates (NIS),GBP / ILS,4.663
+2017-07,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-07,Rates & Inflation (%),Headline CPI (YoY %),-0.7
+2017-07,Rates & Inflation (%),Real Policy Rate (%),0.8
+2017-07,Rates & Inflation (%),Food CPI (YoY %),0.1
+2017-07,Rates & Inflation (%),Housing CPI (YoY %),1.3
+2017-07,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2017-07,Rates & Inflation (%),Dwelling Prices (YoY %),4.6
+2017-07,Exchange Rates (NIS),USD / ILS,3.551
+2017-07,Exchange Rates (NIS),EUR / ILS,4.087
+2017-07,Exchange Rates (NIS),GBP / ILS,4.612
+2017-06,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-06,Rates & Inflation (%),Headline CPI (YoY %),-0.2
+2017-06,Rates & Inflation (%),Real Policy Rate (%),0.3
+2017-06,Rates & Inflation (%),Food CPI (YoY %),0.2
+2017-06,Rates & Inflation (%),Housing CPI (YoY %),1.6
+2017-06,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2017-06,Rates & Inflation (%),Dwelling Prices (YoY %),4.9
+2017-06,Exchange Rates (NIS),USD / ILS,3.532
+2017-06,Exchange Rates (NIS),EUR / ILS,3.965
+2017-06,Exchange Rates (NIS),GBP / ILS,4.52
+2017-05,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-05,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2017-05,Rates & Inflation (%),Real Policy Rate (%),-0.7
+2017-05,Rates & Inflation (%),Food CPI (YoY %),-0.2
+2017-05,Rates & Inflation (%),Housing CPI (YoY %),1.5
+2017-05,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2017-05,Rates & Inflation (%),Dwelling Prices (YoY %),4.7
+2017-05,Exchange Rates (NIS),USD / ILS,3.597
+2017-05,Exchange Rates (NIS),EUR / ILS,3.974
+2017-05,Exchange Rates (NIS),GBP / ILS,4.654
+2017-04,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-04,Rates & Inflation (%),Headline CPI (YoY %),0.7
+2017-04,Rates & Inflation (%),Real Policy Rate (%),-0.6
+2017-04,Rates & Inflation (%),Food CPI (YoY %),0.4
+2017-04,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2017-04,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2017-04,Rates & Inflation (%),Dwelling Prices (YoY %),4.5
+2017-04,Exchange Rates (NIS),USD / ILS,3.65
+2017-04,Exchange Rates (NIS),EUR / ILS,3.92
+2017-04,Exchange Rates (NIS),GBP / ILS,4.626
+2017-03,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-03,Rates & Inflation (%),Headline CPI (YoY %),0.9
+2017-03,Rates & Inflation (%),Real Policy Rate (%),-0.8
+2017-03,Rates & Inflation (%),Food CPI (YoY %),0.0
+2017-03,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2017-03,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2017-03,Rates & Inflation (%),Dwelling Prices (YoY %),4.5
+2017-03,Exchange Rates (NIS),USD / ILS,3.649
+2017-03,Exchange Rates (NIS),EUR / ILS,3.899
+2017-03,Exchange Rates (NIS),GBP / ILS,4.505
+2017-02,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-02,Rates & Inflation (%),Headline CPI (YoY %),0.4
+2017-02,Rates & Inflation (%),Real Policy Rate (%),-0.3
+2017-02,Rates & Inflation (%),Food CPI (YoY %),-0.5
+2017-02,Rates & Inflation (%),Housing CPI (YoY %),1.7
+2017-02,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2017-02,Rates & Inflation (%),Dwelling Prices (YoY %),5.4
+2017-02,Exchange Rates (NIS),USD / ILS,3.729
+2017-02,Exchange Rates (NIS),EUR / ILS,3.968
+2017-02,Exchange Rates (NIS),GBP / ILS,4.657
+2017-01,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2017-01,Rates & Inflation (%),Headline CPI (YoY %),0.1
+2017-01,Rates & Inflation (%),Real Policy Rate (%),0.0
+2017-01,Rates & Inflation (%),Food CPI (YoY %),-0.8
+2017-01,Rates & Inflation (%),Housing CPI (YoY %),1.5
+2017-01,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2017-01,Rates & Inflation (%),Dwelling Prices (YoY %),5.6
+2017-01,Exchange Rates (NIS),USD / ILS,3.818
+2017-01,Exchange Rates (NIS),EUR / ILS,4.057
+2017-01,Exchange Rates (NIS),GBP / ILS,4.707
+2016-12,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-12,Rates & Inflation (%),Headline CPI (YoY %),-0.2
+2016-12,Rates & Inflation (%),Real Policy Rate (%),0.3
+2016-12,Rates & Inflation (%),Food CPI (YoY %),-1.5
+2016-12,Rates & Inflation (%),Housing CPI (YoY %),1.4
+2016-12,Rates & Inflation (%),Rent CPI (YoY %),1.3
+2016-12,Rates & Inflation (%),Dwelling Prices (YoY %),5.7
+2016-12,Exchange Rates (NIS),USD / ILS,3.829
+2016-12,Exchange Rates (NIS),EUR / ILS,4.039
+2016-12,Exchange Rates (NIS),GBP / ILS,4.781
+2016-11,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-11,Rates & Inflation (%),Headline CPI (YoY %),-0.3
+2016-11,Rates & Inflation (%),Real Policy Rate (%),0.4
+2016-11,Rates & Inflation (%),Food CPI (YoY %),-1.4
+2016-11,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2016-11,Rates & Inflation (%),Rent CPI (YoY %),1.3
+2016-11,Rates & Inflation (%),Dwelling Prices (YoY %),6.7
+2016-11,Exchange Rates (NIS),USD / ILS,3.843
+2016-11,Exchange Rates (NIS),EUR / ILS,4.151
+2016-11,Exchange Rates (NIS),GBP / ILS,4.777
+2016-10,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-10,Rates & Inflation (%),Headline CPI (YoY %),-0.3
+2016-10,Rates & Inflation (%),Real Policy Rate (%),0.4
+2016-10,Rates & Inflation (%),Food CPI (YoY %),-1.8
+2016-10,Rates & Inflation (%),Housing CPI (YoY %),2.0
+2016-10,Rates & Inflation (%),Rent CPI (YoY %),1.3
+2016-10,Rates & Inflation (%),Dwelling Prices (YoY %),8.0
+2016-10,Exchange Rates (NIS),USD / ILS,3.822
+2016-10,Exchange Rates (NIS),EUR / ILS,4.208
+2016-10,Exchange Rates (NIS),GBP / ILS,4.708
+2016-09,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-09,Rates & Inflation (%),Headline CPI (YoY %),-0.4
+2016-09,Rates & Inflation (%),Real Policy Rate (%),0.5
+2016-09,Rates & Inflation (%),Food CPI (YoY %),-1.6
+2016-09,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2016-09,Rates & Inflation (%),Rent CPI (YoY %),1.3
+2016-09,Rates & Inflation (%),Dwelling Prices (YoY %),8.9
+2016-09,Exchange Rates (NIS),USD / ILS,3.766
+2016-09,Exchange Rates (NIS),EUR / ILS,4.222
+2016-09,Exchange Rates (NIS),GBP / ILS,4.953
+2016-08,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-08,Rates & Inflation (%),Headline CPI (YoY %),-0.7
+2016-08,Rates & Inflation (%),Real Policy Rate (%),0.8
+2016-08,Rates & Inflation (%),Food CPI (YoY %),-1.7
+2016-08,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2016-08,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2016-08,Rates & Inflation (%),Dwelling Prices (YoY %),8.4
+2016-08,Exchange Rates (NIS),USD / ILS,3.795
+2016-08,Exchange Rates (NIS),EUR / ILS,4.255
+2016-08,Exchange Rates (NIS),GBP / ILS,4.977
+2016-07,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-07,Rates & Inflation (%),Headline CPI (YoY %),-0.6
+2016-07,Rates & Inflation (%),Real Policy Rate (%),0.7
+2016-07,Rates & Inflation (%),Food CPI (YoY %),-2.0
+2016-07,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2016-07,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2016-07,Rates & Inflation (%),Dwelling Prices (YoY %),7.3
+2016-07,Exchange Rates (NIS),USD / ILS,3.857
+2016-07,Exchange Rates (NIS),EUR / ILS,4.269
+2016-07,Exchange Rates (NIS),GBP / ILS,5.078
+2016-06,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-06,Rates & Inflation (%),Headline CPI (YoY %),-0.8
+2016-06,Rates & Inflation (%),Real Policy Rate (%),0.9
+2016-06,Rates & Inflation (%),Food CPI (YoY %),-1.7
+2016-06,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2016-06,Rates & Inflation (%),Rent CPI (YoY %),1.3
+2016-06,Rates & Inflation (%),Dwelling Prices (YoY %),6.8
+2016-06,Exchange Rates (NIS),USD / ILS,3.857
+2016-06,Exchange Rates (NIS),EUR / ILS,4.332
+2016-06,Exchange Rates (NIS),GBP / ILS,5.482
+2016-05,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-05,Rates & Inflation (%),Headline CPI (YoY %),-0.8
+2016-05,Rates & Inflation (%),Real Policy Rate (%),0.9
+2016-05,Rates & Inflation (%),Food CPI (YoY %),-1.0
+2016-05,Rates & Inflation (%),Housing CPI (YoY %),2.4
+2016-05,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2016-05,Rates & Inflation (%),Dwelling Prices (YoY %),7.3
+2016-05,Exchange Rates (NIS),USD / ILS,3.813
+2016-05,Exchange Rates (NIS),EUR / ILS,4.314
+2016-05,Exchange Rates (NIS),GBP / ILS,5.541
+2016-04,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-04,Rates & Inflation (%),Headline CPI (YoY %),-0.9
+2016-04,Rates & Inflation (%),Real Policy Rate (%),1.0
+2016-04,Rates & Inflation (%),Food CPI (YoY %),-1.2
+2016-04,Rates & Inflation (%),Housing CPI (YoY %),2.7
+2016-04,Rates & Inflation (%),Rent CPI (YoY %),1.3
+2016-04,Rates & Inflation (%),Dwelling Prices (YoY %),7.9
+2016-04,Exchange Rates (NIS),USD / ILS,3.778
+2016-04,Exchange Rates (NIS),EUR / ILS,4.284
+2016-04,Exchange Rates (NIS),GBP / ILS,5.398
+2016-03,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-03,Rates & Inflation (%),Headline CPI (YoY %),-0.7
+2016-03,Rates & Inflation (%),Real Policy Rate (%),0.8
+2016-03,Rates & Inflation (%),Food CPI (YoY %),-0.7
+2016-03,Rates & Inflation (%),Housing CPI (YoY %),2.4
+2016-03,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2016-03,Rates & Inflation (%),Dwelling Prices (YoY %),7.9
+2016-03,Exchange Rates (NIS),USD / ILS,3.868
+2016-03,Exchange Rates (NIS),EUR / ILS,4.292
+2016-03,Exchange Rates (NIS),GBP / ILS,5.501
+2016-02,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-02,Rates & Inflation (%),Headline CPI (YoY %),-0.2
+2016-02,Rates & Inflation (%),Real Policy Rate (%),0.3
+2016-02,Rates & Inflation (%),Food CPI (YoY %),-0.3
+2016-02,Rates & Inflation (%),Housing CPI (YoY %),2.7
+2016-02,Rates & Inflation (%),Rent CPI (YoY %),1.3
+2016-02,Rates & Inflation (%),Dwelling Prices (YoY %),7.2
+2016-02,Exchange Rates (NIS),USD / ILS,3.908
+2016-02,Exchange Rates (NIS),EUR / ILS,4.335
+2016-02,Exchange Rates (NIS),GBP / ILS,5.591
+2016-01,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2016-01,Rates & Inflation (%),Headline CPI (YoY %),-0.6
+2016-01,Rates & Inflation (%),Real Policy Rate (%),0.7
+2016-01,Rates & Inflation (%),Food CPI (YoY %),-0.1
+2016-01,Rates & Inflation (%),Housing CPI (YoY %),2.6
+2016-01,Rates & Inflation (%),Rent CPI (YoY %),1.4
+2016-01,Rates & Inflation (%),Dwelling Prices (YoY %),7.5
+2016-01,Exchange Rates (NIS),USD / ILS,3.951
+2016-01,Exchange Rates (NIS),EUR / ILS,4.293
+2016-01,Exchange Rates (NIS),GBP / ILS,5.689
+2015-12,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-12,Rates & Inflation (%),Headline CPI (YoY %),-1.0
+2015-12,Rates & Inflation (%),Real Policy Rate (%),1.1
+2015-12,Rates & Inflation (%),Food CPI (YoY %),-0.1
+2015-12,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2015-12,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2015-12,Rates & Inflation (%),Dwelling Prices (YoY %),7.9
+2015-12,Exchange Rates (NIS),USD / ILS,3.881
+2015-12,Exchange Rates (NIS),EUR / ILS,4.219
+2015-12,Exchange Rates (NIS),GBP / ILS,5.817
+2015-11,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-11,Rates & Inflation (%),Headline CPI (YoY %),-0.9
+2015-11,Rates & Inflation (%),Real Policy Rate (%),1.0
+2015-11,Rates & Inflation (%),Food CPI (YoY %),0.1
+2015-11,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2015-11,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2015-11,Rates & Inflation (%),Dwelling Prices (YoY %),7.8
+2015-11,Exchange Rates (NIS),USD / ILS,3.889
+2015-11,Exchange Rates (NIS),EUR / ILS,4.176
+2015-11,Exchange Rates (NIS),GBP / ILS,5.914
+2015-10,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-10,Rates & Inflation (%),Headline CPI (YoY %),-0.7
+2015-10,Rates & Inflation (%),Real Policy Rate (%),0.8
+2015-10,Rates & Inflation (%),Food CPI (YoY %),0.7
+2015-10,Rates & Inflation (%),Housing CPI (YoY %),2.0
+2015-10,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2015-10,Rates & Inflation (%),Dwelling Prices (YoY %),7.2
+2015-10,Exchange Rates (NIS),USD / ILS,3.863
+2015-10,Exchange Rates (NIS),EUR / ILS,4.34
+2015-10,Exchange Rates (NIS),GBP / ILS,5.926
+2015-09,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-09,Rates & Inflation (%),Headline CPI (YoY %),-0.5
+2015-09,Rates & Inflation (%),Real Policy Rate (%),0.6
+2015-09,Rates & Inflation (%),Food CPI (YoY %),0.6
+2015-09,Rates & Inflation (%),Housing CPI (YoY %),2.6
+2015-09,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2015-09,Rates & Inflation (%),Dwelling Prices (YoY %),6.7
+2015-09,Exchange Rates (NIS),USD / ILS,3.913
+2015-09,Exchange Rates (NIS),EUR / ILS,4.395
+2015-09,Exchange Rates (NIS),GBP / ILS,6.006
+2015-08,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-08,Rates & Inflation (%),Headline CPI (YoY %),-0.4
+2015-08,Rates & Inflation (%),Real Policy Rate (%),0.5
+2015-08,Rates & Inflation (%),Food CPI (YoY %),-0.3
+2015-08,Rates & Inflation (%),Housing CPI (YoY %),2.5
+2015-08,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2015-08,Rates & Inflation (%),Dwelling Prices (YoY %),6.9
+2015-08,Exchange Rates (NIS),USD / ILS,3.845
+2015-08,Exchange Rates (NIS),EUR / ILS,4.281
+2015-08,Exchange Rates (NIS),GBP / ILS,5.994
+2015-07,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-07,Rates & Inflation (%),Headline CPI (YoY %),-0.3
+2015-07,Rates & Inflation (%),Real Policy Rate (%),0.4
+2015-07,Rates & Inflation (%),Food CPI (YoY %),0.0
+2015-07,Rates & Inflation (%),Housing CPI (YoY %),2.3
+2015-07,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2015-07,Rates & Inflation (%),Dwelling Prices (YoY %),6.9
+2015-07,Exchange Rates (NIS),USD / ILS,3.789
+2015-07,Exchange Rates (NIS),EUR / ILS,4.168
+2015-07,Exchange Rates (NIS),GBP / ILS,5.896
+2015-06,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-06,Rates & Inflation (%),Headline CPI (YoY %),-0.4
+2015-06,Rates & Inflation (%),Real Policy Rate (%),0.5
+2015-06,Rates & Inflation (%),Food CPI (YoY %),-0.6
+2015-06,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2015-06,Rates & Inflation (%),Rent CPI (YoY %),1.7
+2015-06,Rates & Inflation (%),Dwelling Prices (YoY %),5.9
+2015-06,Exchange Rates (NIS),USD / ILS,3.825
+2015-06,Exchange Rates (NIS),EUR / ILS,4.291
+2015-06,Exchange Rates (NIS),GBP / ILS,5.95
+2015-05,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-05,Rates & Inflation (%),Headline CPI (YoY %),-0.4
+2015-05,Rates & Inflation (%),Real Policy Rate (%),0.5
+2015-05,Rates & Inflation (%),Food CPI (YoY %),-1.1
+2015-05,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2015-05,Rates & Inflation (%),Rent CPI (YoY %),1.6
+2015-05,Rates & Inflation (%),Dwelling Prices (YoY %),4.9
+2015-05,Exchange Rates (NIS),USD / ILS,3.862
+2015-05,Exchange Rates (NIS),EUR / ILS,4.314
+2015-05,Exchange Rates (NIS),GBP / ILS,5.973
+2015-04,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-04,Rates & Inflation (%),Headline CPI (YoY %),-0.5
+2015-04,Rates & Inflation (%),Real Policy Rate (%),0.6
+2015-04,Rates & Inflation (%),Food CPI (YoY %),-1.2
+2015-04,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2015-04,Rates & Inflation (%),Rent CPI (YoY %),1.7
+2015-04,Rates & Inflation (%),Dwelling Prices (YoY %),3.8
+2015-04,Exchange Rates (NIS),USD / ILS,3.938
+2015-04,Exchange Rates (NIS),EUR / ILS,4.25
+2015-04,Exchange Rates (NIS),GBP / ILS,5.886
+2015-03,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-03,Rates & Inflation (%),Headline CPI (YoY %),-1.0
+2015-03,Rates & Inflation (%),Real Policy Rate (%),1.1
+2015-03,Rates & Inflation (%),Food CPI (YoY %),-1.7
+2015-03,Rates & Inflation (%),Housing CPI (YoY %),2.3
+2015-03,Rates & Inflation (%),Rent CPI (YoY %),1.8
+2015-03,Rates & Inflation (%),Dwelling Prices (YoY %),4.0
+2015-03,Exchange Rates (NIS),USD / ILS,3.998
+2015-03,Exchange Rates (NIS),EUR / ILS,4.329
+2015-03,Exchange Rates (NIS),GBP / ILS,5.983
+2015-02,Rates & Inflation (%),BOI Policy Rate (%),0.1
+2015-02,Rates & Inflation (%),Headline CPI (YoY %),-1.0
+2015-02,Rates & Inflation (%),Real Policy Rate (%),1.1
+2015-02,Rates & Inflation (%),Food CPI (YoY %),-1.5
+2015-02,Rates & Inflation (%),Housing CPI (YoY %),2.4
+2015-02,Rates & Inflation (%),Rent CPI (YoY %),1.8
+2015-02,Rates & Inflation (%),Dwelling Prices (YoY %),4.3
+2015-02,Exchange Rates (NIS),USD / ILS,3.893
+2015-02,Exchange Rates (NIS),EUR / ILS,4.421
+2015-02,Exchange Rates (NIS),GBP / ILS,5.966
+2015-01,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2015-01,Rates & Inflation (%),Headline CPI (YoY %),-0.5
+2015-01,Rates & Inflation (%),Real Policy Rate (%),0.75
+2015-01,Rates & Inflation (%),Food CPI (YoY %),-1.9
+2015-01,Rates & Inflation (%),Housing CPI (YoY %),2.7
+2015-01,Rates & Inflation (%),Rent CPI (YoY %),1.8
+2015-01,Rates & Inflation (%),Dwelling Prices (YoY %),3.9
+2015-01,Exchange Rates (NIS),USD / ILS,3.946
+2015-01,Exchange Rates (NIS),EUR / ILS,4.587
+2015-01,Exchange Rates (NIS),GBP / ILS,5.981
+2014-12,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2014-12,Rates & Inflation (%),Headline CPI (YoY %),-0.2
+2014-12,Rates & Inflation (%),Real Policy Rate (%),0.45
+2014-12,Rates & Inflation (%),Food CPI (YoY %),-2.5
+2014-12,Rates & Inflation (%),Housing CPI (YoY %),3.1
+2014-12,Rates & Inflation (%),Rent CPI (YoY %),1.7
+2014-12,Rates & Inflation (%),Dwelling Prices (YoY %),4.3
+2014-12,Exchange Rates (NIS),USD / ILS,3.935
+2014-12,Exchange Rates (NIS),EUR / ILS,4.853
+2014-12,Exchange Rates (NIS),GBP / ILS,6.156
+2014-11,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2014-11,Rates & Inflation (%),Headline CPI (YoY %),-0.1
+2014-11,Rates & Inflation (%),Real Policy Rate (%),0.35
+2014-11,Rates & Inflation (%),Food CPI (YoY %),-2.2
+2014-11,Rates & Inflation (%),Housing CPI (YoY %),2.7
+2014-11,Rates & Inflation (%),Rent CPI (YoY %),1.7
+2014-11,Rates & Inflation (%),Dwelling Prices (YoY %),4.6
+2014-11,Exchange Rates (NIS),USD / ILS,3.829
+2014-11,Exchange Rates (NIS),EUR / ILS,4.777
+2014-11,Exchange Rates (NIS),GBP / ILS,6.041
+2014-10,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2014-10,Rates & Inflation (%),Headline CPI (YoY %),-0.3
+2014-10,Rates & Inflation (%),Real Policy Rate (%),0.55
+2014-10,Rates & Inflation (%),Food CPI (YoY %),-2.6
+2014-10,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2014-10,Rates & Inflation (%),Rent CPI (YoY %),1.7
+2014-10,Rates & Inflation (%),Dwelling Prices (YoY %),5.9
+2014-10,Exchange Rates (NIS),USD / ILS,3.736
+2014-10,Exchange Rates (NIS),EUR / ILS,4.732
+2014-10,Exchange Rates (NIS),GBP / ILS,6.0
+2014-09,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2014-09,Rates & Inflation (%),Headline CPI (YoY %),-0.3
+2014-09,Rates & Inflation (%),Real Policy Rate (%),0.55
+2014-09,Rates & Inflation (%),Food CPI (YoY %),-2.9
+2014-09,Rates & Inflation (%),Housing CPI (YoY %),2.1
+2014-09,Rates & Inflation (%),Rent CPI (YoY %),1.8
+2014-09,Rates & Inflation (%),Dwelling Prices (YoY %),5.9
+2014-09,Exchange Rates (NIS),USD / ILS,3.627
+2014-09,Exchange Rates (NIS),EUR / ILS,4.689
+2014-09,Exchange Rates (NIS),GBP / ILS,5.916
+2014-08,Rates & Inflation (%),BOI Policy Rate (%),0.25
+2014-08,Rates & Inflation (%),Headline CPI (YoY %),0.0
+2014-08,Rates & Inflation (%),Real Policy Rate (%),0.25
+2014-08,Rates & Inflation (%),Food CPI (YoY %),-1.5
+2014-08,Rates & Inflation (%),Housing CPI (YoY %),2.0
+2014-08,Rates & Inflation (%),Rent CPI (YoY %),1.8
+2014-08,Rates & Inflation (%),Dwelling Prices (YoY %),4.6
+2014-08,Exchange Rates (NIS),USD / ILS,3.5
+2014-08,Exchange Rates (NIS),EUR / ILS,4.66
+2014-08,Exchange Rates (NIS),GBP / ILS,5.844
+2014-07,Rates & Inflation (%),BOI Policy Rate (%),0.5
+2014-07,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2014-07,Rates & Inflation (%),Real Policy Rate (%),0.2
+2014-07,Rates & Inflation (%),Food CPI (YoY %),-1.4
+2014-07,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2014-07,Rates & Inflation (%),Rent CPI (YoY %),1.8
+2014-07,Rates & Inflation (%),Dwelling Prices (YoY %),5.2
+2014-07,Exchange Rates (NIS),USD / ILS,3.421
+2014-07,Exchange Rates (NIS),EUR / ILS,4.634
+2014-07,Exchange Rates (NIS),GBP / ILS,5.842
+2014-06,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2014-06,Rates & Inflation (%),Headline CPI (YoY %),0.5
+2014-06,Rates & Inflation (%),Real Policy Rate (%),0.25
+2014-06,Rates & Inflation (%),Food CPI (YoY %),-0.7
+2014-06,Rates & Inflation (%),Housing CPI (YoY %),2.3
+2014-06,Rates & Inflation (%),Rent CPI (YoY %),1.9
+2014-06,Rates & Inflation (%),Dwelling Prices (YoY %),6.6
+2014-06,Exchange Rates (NIS),USD / ILS,3.454
+2014-06,Exchange Rates (NIS),EUR / ILS,4.695
+2014-06,Exchange Rates (NIS),GBP / ILS,5.842
+2014-05,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2014-05,Rates & Inflation (%),Headline CPI (YoY %),1.0
+2014-05,Rates & Inflation (%),Real Policy Rate (%),-0.25
+2014-05,Rates & Inflation (%),Food CPI (YoY %),0.4
+2014-05,Rates & Inflation (%),Housing CPI (YoY %),2.3
+2014-05,Rates & Inflation (%),Rent CPI (YoY %),2.0
+2014-05,Rates & Inflation (%),Dwelling Prices (YoY %),7.7
+2014-05,Exchange Rates (NIS),USD / ILS,3.465
+2014-05,Exchange Rates (NIS),EUR / ILS,4.76
+2014-05,Exchange Rates (NIS),GBP / ILS,5.837
+2014-04,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2014-04,Rates & Inflation (%),Headline CPI (YoY %),1.0
+2014-04,Rates & Inflation (%),Real Policy Rate (%),-0.25
+2014-04,Rates & Inflation (%),Food CPI (YoY %),0.2
+2014-04,Rates & Inflation (%),Housing CPI (YoY %),2.3
+2014-04,Rates & Inflation (%),Rent CPI (YoY %),2.0
+2014-04,Rates & Inflation (%),Dwelling Prices (YoY %),9.0
+2014-04,Exchange Rates (NIS),USD / ILS,3.476
+2014-04,Exchange Rates (NIS),EUR / ILS,4.802
+2014-04,Exchange Rates (NIS),GBP / ILS,5.819
+2014-03,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2014-03,Rates & Inflation (%),Headline CPI (YoY %),1.3
+2014-03,Rates & Inflation (%),Real Policy Rate (%),-0.55
+2014-03,Rates & Inflation (%),Food CPI (YoY %),1.4
+2014-03,Rates & Inflation (%),Housing CPI (YoY %),3.2
+2014-03,Rates & Inflation (%),Rent CPI (YoY %),1.9
+2014-03,Rates & Inflation (%),Dwelling Prices (YoY %),8.3
+2014-03,Exchange Rates (NIS),USD / ILS,3.48
+2014-03,Exchange Rates (NIS),EUR / ILS,4.809
+2014-03,Exchange Rates (NIS),GBP / ILS,5.784
+2014-02,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2014-02,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2014-02,Rates & Inflation (%),Real Policy Rate (%),-0.45
+2014-02,Rates & Inflation (%),Food CPI (YoY %),1.0
+2014-02,Rates & Inflation (%),Housing CPI (YoY %),3.1
+2014-02,Rates & Inflation (%),Rent CPI (YoY %),2.1
+2014-02,Rates & Inflation (%),Dwelling Prices (YoY %),7.5
+2014-02,Exchange Rates (NIS),USD / ILS,3.518
+2014-02,Exchange Rates (NIS),EUR / ILS,4.804
+2014-02,Exchange Rates (NIS),GBP / ILS,5.825
+2014-01,Rates & Inflation (%),BOI Policy Rate (%),1.0
+2014-01,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2014-01,Rates & Inflation (%),Real Policy Rate (%),-0.4
+2014-01,Rates & Inflation (%),Food CPI (YoY %),2.3
+2014-01,Rates & Inflation (%),Housing CPI (YoY %),2.4
+2014-01,Rates & Inflation (%),Rent CPI (YoY %),2.0
+2014-01,Rates & Inflation (%),Dwelling Prices (YoY %),7.1
+2014-01,Exchange Rates (NIS),USD / ILS,3.493
+2014-01,Exchange Rates (NIS),EUR / ILS,4.757
+2014-01,Exchange Rates (NIS),GBP / ILS,5.754
+2013-12,Rates & Inflation (%),BOI Policy Rate (%),1.0
+2013-12,Rates & Inflation (%),Headline CPI (YoY %),1.8
+2013-12,Rates & Inflation (%),Real Policy Rate (%),-0.8
+2013-12,Rates & Inflation (%),Food CPI (YoY %),3.3
+2013-12,Rates & Inflation (%),Housing CPI (YoY %),2.9
+2013-12,Rates & Inflation (%),Rent CPI (YoY %),2.0
+2013-12,Rates & Inflation (%),Dwelling Prices (YoY %),7.3
+2013-12,Exchange Rates (NIS),USD / ILS,3.505
+2013-12,Exchange Rates (NIS),EUR / ILS,4.802
+2013-12,Exchange Rates (NIS),GBP / ILS,5.744
+2013-11,Rates & Inflation (%),BOI Policy Rate (%),1.0
+2013-11,Rates & Inflation (%),Headline CPI (YoY %),1.9
+2013-11,Rates & Inflation (%),Real Policy Rate (%),-0.9
+2013-11,Rates & Inflation (%),Food CPI (YoY %),3.8
+2013-11,Rates & Inflation (%),Housing CPI (YoY %),3.5
+2013-11,Rates & Inflation (%),Rent CPI (YoY %),2.0
+2013-11,Rates & Inflation (%),Dwelling Prices (YoY %),8.1
+2013-11,Exchange Rates (NIS),USD / ILS,3.537
+2013-11,Exchange Rates (NIS),EUR / ILS,4.773
+2013-11,Exchange Rates (NIS),GBP / ILS,5.696
+2013-10,Rates & Inflation (%),BOI Policy Rate (%),1.0
+2013-10,Rates & Inflation (%),Headline CPI (YoY %),1.8
+2013-10,Rates & Inflation (%),Real Policy Rate (%),-0.8
+2013-10,Rates & Inflation (%),Food CPI (YoY %),5.4
+2013-10,Rates & Inflation (%),Housing CPI (YoY %),3.7
+2013-10,Rates & Inflation (%),Rent CPI (YoY %),2.0
+2013-10,Rates & Inflation (%),Dwelling Prices (YoY %),7.9
+2013-10,Exchange Rates (NIS),USD / ILS,3.537
+2013-10,Exchange Rates (NIS),EUR / ILS,4.824
+2013-10,Exchange Rates (NIS),GBP / ILS,5.695
+2013-09,Rates & Inflation (%),BOI Policy Rate (%),1.0
+2013-09,Rates & Inflation (%),Headline CPI (YoY %),1.3
+2013-09,Rates & Inflation (%),Real Policy Rate (%),-0.3
+2013-09,Rates & Inflation (%),Food CPI (YoY %),6.0
+2013-09,Rates & Inflation (%),Housing CPI (YoY %),2.7
+2013-09,Rates & Inflation (%),Rent CPI (YoY %),2.1
+2013-09,Rates & Inflation (%),Dwelling Prices (YoY %),8.6
+2013-09,Exchange Rates (NIS),USD / ILS,3.562
+2013-09,Exchange Rates (NIS),EUR / ILS,4.76
+2013-09,Exchange Rates (NIS),GBP / ILS,5.655
+2013-08,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2013-08,Rates & Inflation (%),Headline CPI (YoY %),1.3
+2013-08,Rates & Inflation (%),Real Policy Rate (%),-0.05
+2013-08,Rates & Inflation (%),Food CPI (YoY %),6.4
+2013-08,Rates & Inflation (%),Housing CPI (YoY %),2.7
+2013-08,Rates & Inflation (%),Rent CPI (YoY %),2.2
+2013-08,Rates & Inflation (%),Dwelling Prices (YoY %),9.9
+2013-08,Exchange Rates (NIS),USD / ILS,3.579
+2013-08,Exchange Rates (NIS),EUR / ILS,4.764
+2013-08,Exchange Rates (NIS),GBP / ILS,5.547
+2013-07,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2013-07,Rates & Inflation (%),Headline CPI (YoY %),2.2
+2013-07,Rates & Inflation (%),Real Policy Rate (%),-0.95
+2013-07,Rates & Inflation (%),Food CPI (YoY %),7.1
+2013-07,Rates & Inflation (%),Housing CPI (YoY %),3.1
+2013-07,Rates & Inflation (%),Rent CPI (YoY %),2.3
+2013-07,Rates & Inflation (%),Dwelling Prices (YoY %),10.1
+2013-07,Exchange Rates (NIS),USD / ILS,3.607
+2013-07,Exchange Rates (NIS),EUR / ILS,4.719
+2013-07,Exchange Rates (NIS),GBP / ILS,5.479
+2013-06,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2013-06,Rates & Inflation (%),Headline CPI (YoY %),2.0
+2013-06,Rates & Inflation (%),Real Policy Rate (%),-0.75
+2013-06,Rates & Inflation (%),Food CPI (YoY %),6.1
+2013-06,Rates & Inflation (%),Housing CPI (YoY %),3.2
+2013-06,Rates & Inflation (%),Rent CPI (YoY %),2.4
+2013-06,Rates & Inflation (%),Dwelling Prices (YoY %),10.2
+2013-06,Exchange Rates (NIS),USD / ILS,3.63
+2013-06,Exchange Rates (NIS),EUR / ILS,4.787
+2013-06,Exchange Rates (NIS),GBP / ILS,5.618
+2013-05,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2013-05,Rates & Inflation (%),Headline CPI (YoY %),0.9
+2013-05,Rates & Inflation (%),Real Policy Rate (%),0.35
+2013-05,Rates & Inflation (%),Food CPI (YoY %),5.3
+2013-05,Rates & Inflation (%),Housing CPI (YoY %),3.0
+2013-05,Rates & Inflation (%),Rent CPI (YoY %),2.4
+2013-05,Rates & Inflation (%),Dwelling Prices (YoY %),9.6
+2013-05,Exchange Rates (NIS),USD / ILS,3.629
+2013-05,Exchange Rates (NIS),EUR / ILS,4.719
+2013-05,Exchange Rates (NIS),GBP / ILS,5.557
+2013-04,Rates & Inflation (%),BOI Policy Rate (%),1.75
+2013-04,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2013-04,Rates & Inflation (%),Real Policy Rate (%),0.95
+2013-04,Rates & Inflation (%),Food CPI (YoY %),5.1
+2013-04,Rates & Inflation (%),Housing CPI (YoY %),3.0
+2013-04,Rates & Inflation (%),Rent CPI (YoY %),2.5
+2013-04,Rates & Inflation (%),Dwelling Prices (YoY %),8.5
+2013-04,Exchange Rates (NIS),USD / ILS,3.62
+2013-04,Exchange Rates (NIS),EUR / ILS,4.713
+2013-04,Exchange Rates (NIS),GBP / ILS,5.542
+2013-03,Rates & Inflation (%),BOI Policy Rate (%),1.75
+2013-03,Rates & Inflation (%),Headline CPI (YoY %),1.3
+2013-03,Rates & Inflation (%),Real Policy Rate (%),0.45
+2013-03,Rates & Inflation (%),Food CPI (YoY %),4.1
+2013-03,Rates & Inflation (%),Housing CPI (YoY %),2.9
+2013-03,Rates & Inflation (%),Rent CPI (YoY %),2.6
+2013-03,Rates & Inflation (%),Dwelling Prices (YoY %),9.1
+2013-03,Exchange Rates (NIS),USD / ILS,3.692
+2013-03,Exchange Rates (NIS),EUR / ILS,4.79
+2013-03,Exchange Rates (NIS),GBP / ILS,5.568
+2013-02,Rates & Inflation (%),BOI Policy Rate (%),1.75
+2013-02,Rates & Inflation (%),Headline CPI (YoY %),1.5
+2013-02,Rates & Inflation (%),Real Policy Rate (%),0.25
+2013-02,Rates & Inflation (%),Food CPI (YoY %),4.6
+2013-02,Rates & Inflation (%),Housing CPI (YoY %),2.5
+2013-02,Rates & Inflation (%),Rent CPI (YoY %),2.5
+2013-02,Rates & Inflation (%),Dwelling Prices (YoY %),10.1
+2013-02,Exchange Rates (NIS),USD / ILS,3.693
+2013-02,Exchange Rates (NIS),EUR / ILS,4.937
+2013-02,Exchange Rates (NIS),GBP / ILS,5.726
+2013-01,Rates & Inflation (%),BOI Policy Rate (%),1.75
+2013-01,Rates & Inflation (%),Headline CPI (YoY %),1.5
+2013-01,Rates & Inflation (%),Real Policy Rate (%),0.25
+2013-01,Rates & Inflation (%),Food CPI (YoY %),3.7
+2013-01,Rates & Inflation (%),Housing CPI (YoY %),2.9
+2013-01,Rates & Inflation (%),Rent CPI (YoY %),2.5
+2013-01,Rates & Inflation (%),Dwelling Prices (YoY %),10.0
+2013-01,Exchange Rates (NIS),USD / ILS,3.739
+2013-01,Exchange Rates (NIS),EUR / ILS,4.97
+2013-01,Exchange Rates (NIS),GBP / ILS,5.973
+2012-12,Rates & Inflation (%),BOI Policy Rate (%),1.75
+2012-12,Rates & Inflation (%),Headline CPI (YoY %),1.6
+2012-12,Rates & Inflation (%),Real Policy Rate (%),0.15
+2012-12,Rates & Inflation (%),Food CPI (YoY %),4.0
+2012-12,Rates & Inflation (%),Housing CPI (YoY %),3.3
+2012-12,Rates & Inflation (%),Rent CPI (YoY %),2.8
+2012-12,Rates & Inflation (%),Dwelling Prices (YoY %),8.7
+2012-12,Exchange Rates (NIS),USD / ILS,3.777
+2012-12,Exchange Rates (NIS),EUR / ILS,4.956
+2012-12,Exchange Rates (NIS),GBP / ILS,6.1
+2012-11,Rates & Inflation (%),BOI Policy Rate (%),2.0
+2012-11,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2012-11,Rates & Inflation (%),Real Policy Rate (%),0.6
+2012-11,Rates & Inflation (%),Food CPI (YoY %),3.0
+2012-11,Rates & Inflation (%),Housing CPI (YoY %),2.8
+2012-11,Rates & Inflation (%),Rent CPI (YoY %),3.0
+2012-11,Rates & Inflation (%),Dwelling Prices (YoY %),6.8
+2012-11,Exchange Rates (NIS),USD / ILS,3.893
+2012-11,Exchange Rates (NIS),EUR / ILS,4.997
+2012-11,Exchange Rates (NIS),GBP / ILS,6.216
+2012-10,Rates & Inflation (%),BOI Policy Rate (%),2.25
+2012-10,Rates & Inflation (%),Headline CPI (YoY %),1.8
+2012-10,Rates & Inflation (%),Real Policy Rate (%),0.45
+2012-10,Rates & Inflation (%),Food CPI (YoY %),2.3
+2012-10,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2012-10,Rates & Inflation (%),Rent CPI (YoY %),3.1
+2012-10,Rates & Inflation (%),Dwelling Prices (YoY %),5.6
+2012-10,Exchange Rates (NIS),USD / ILS,3.851
+2012-10,Exchange Rates (NIS),EUR / ILS,4.998
+2012-10,Exchange Rates (NIS),GBP / ILS,6.194
+2012-09,Rates & Inflation (%),BOI Policy Rate (%),2.25
+2012-09,Rates & Inflation (%),Headline CPI (YoY %),2.1
+2012-09,Rates & Inflation (%),Real Policy Rate (%),0.15
+2012-09,Rates & Inflation (%),Food CPI (YoY %),1.6
+2012-09,Rates & Inflation (%),Housing CPI (YoY %),2.8
+2012-09,Rates & Inflation (%),Rent CPI (YoY %),3.0
+2012-09,Rates & Inflation (%),Dwelling Prices (YoY %),4.1
+2012-09,Exchange Rates (NIS),USD / ILS,3.959
+2012-09,Exchange Rates (NIS),EUR / ILS,5.075
+2012-09,Exchange Rates (NIS),GBP / ILS,6.364
+2012-08,Rates & Inflation (%),BOI Policy Rate (%),2.25
+2012-08,Rates & Inflation (%),Headline CPI (YoY %),1.9
+2012-08,Rates & Inflation (%),Real Policy Rate (%),0.35
+2012-08,Rates & Inflation (%),Food CPI (YoY %),-0.6
+2012-08,Rates & Inflation (%),Housing CPI (YoY %),3.8
+2012-08,Rates & Inflation (%),Rent CPI (YoY %),3.3
+2012-08,Rates & Inflation (%),Dwelling Prices (YoY %),2.4
+2012-08,Exchange Rates (NIS),USD / ILS,4.015
+2012-08,Exchange Rates (NIS),EUR / ILS,4.977
+2012-08,Exchange Rates (NIS),GBP / ILS,6.308
+2012-07,Rates & Inflation (%),BOI Policy Rate (%),2.25
+2012-07,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2012-07,Rates & Inflation (%),Real Policy Rate (%),0.85
+2012-07,Rates & Inflation (%),Food CPI (YoY %),-1.6
+2012-07,Rates & Inflation (%),Housing CPI (YoY %),4.0
+2012-07,Rates & Inflation (%),Rent CPI (YoY %),3.6
+2012-07,Rates & Inflation (%),Dwelling Prices (YoY %),1.3
+2012-07,Exchange Rates (NIS),USD / ILS,3.991
+2012-07,Exchange Rates (NIS),EUR / ILS,4.909
+2012-07,Exchange Rates (NIS),GBP / ILS,6.222
+2012-06,Rates & Inflation (%),BOI Policy Rate (%),2.25
+2012-06,Rates & Inflation (%),Headline CPI (YoY %),1.0
+2012-06,Rates & Inflation (%),Real Policy Rate (%),1.25
+2012-06,Rates & Inflation (%),Food CPI (YoY %),-1.6
+2012-06,Rates & Inflation (%),Housing CPI (YoY %),3.4
+2012-06,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2012-06,Rates & Inflation (%),Dwelling Prices (YoY %),0.8
+2012-06,Exchange Rates (NIS),USD / ILS,3.893
+2012-06,Exchange Rates (NIS),EUR / ILS,4.878
+2012-06,Exchange Rates (NIS),GBP / ILS,6.053
+2012-05,Rates & Inflation (%),BOI Policy Rate (%),2.5
+2012-05,Rates & Inflation (%),Headline CPI (YoY %),1.6
+2012-05,Rates & Inflation (%),Real Policy Rate (%),0.9
+2012-05,Rates & Inflation (%),Food CPI (YoY %),-0.9
+2012-05,Rates & Inflation (%),Housing CPI (YoY %),3.8
+2012-05,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2012-05,Rates & Inflation (%),Dwelling Prices (YoY %),1.0
+2012-05,Exchange Rates (NIS),USD / ILS,3.827
+2012-05,Exchange Rates (NIS),EUR / ILS,4.902
+2012-05,Exchange Rates (NIS),GBP / ILS,6.094
+2012-04,Rates & Inflation (%),BOI Policy Rate (%),2.5
+2012-04,Rates & Inflation (%),Headline CPI (YoY %),2.1
+2012-04,Rates & Inflation (%),Real Policy Rate (%),0.4
+2012-04,Rates & Inflation (%),Food CPI (YoY %),-0.1
+2012-04,Rates & Inflation (%),Housing CPI (YoY %),4.6
+2012-04,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2012-04,Rates & Inflation (%),Dwelling Prices (YoY %),1.6
+2012-04,Exchange Rates (NIS),USD / ILS,3.751
+2012-04,Exchange Rates (NIS),EUR / ILS,4.935
+2012-04,Exchange Rates (NIS),GBP / ILS,6.005
+2012-03,Rates & Inflation (%),BOI Policy Rate (%),2.5
+2012-03,Rates & Inflation (%),Headline CPI (YoY %),1.9
+2012-03,Rates & Inflation (%),Real Policy Rate (%),0.6
+2012-03,Rates & Inflation (%),Food CPI (YoY %),0.5
+2012-03,Rates & Inflation (%),Housing CPI (YoY %),4.4
+2012-03,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2012-03,Rates & Inflation (%),Dwelling Prices (YoY %),1.8
+2012-03,Exchange Rates (NIS),USD / ILS,3.763
+2012-03,Exchange Rates (NIS),EUR / ILS,4.967
+2012-03,Exchange Rates (NIS),GBP / ILS,5.954
+2012-02,Rates & Inflation (%),BOI Policy Rate (%),2.5
+2012-02,Rates & Inflation (%),Headline CPI (YoY %),1.7
+2012-02,Rates & Inflation (%),Real Policy Rate (%),0.8
+2012-02,Rates & Inflation (%),Food CPI (YoY %),1.0
+2012-02,Rates & Inflation (%),Housing CPI (YoY %),4.6
+2012-02,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2012-02,Rates & Inflation (%),Dwelling Prices (YoY %),2.0
+2012-02,Exchange Rates (NIS),USD / ILS,3.741
+2012-02,Exchange Rates (NIS),EUR / ILS,4.948
+2012-02,Exchange Rates (NIS),GBP / ILS,5.91
+2012-01,Rates & Inflation (%),BOI Policy Rate (%),2.5
+2012-01,Rates & Inflation (%),Headline CPI (YoY %),2.0
+2012-01,Rates & Inflation (%),Real Policy Rate (%),0.5
+2012-01,Rates & Inflation (%),Food CPI (YoY %),2.0
+2012-01,Rates & Inflation (%),Housing CPI (YoY %),5.0
+2012-01,Rates & Inflation (%),Rent CPI (YoY %),4.3
+2012-01,Rates & Inflation (%),Dwelling Prices (YoY %),2.9
+2012-01,Exchange Rates (NIS),USD / ILS,3.809
+2012-01,Exchange Rates (NIS),EUR / ILS,4.918
+2012-01,Exchange Rates (NIS),GBP / ILS,5.91
+2011-12,Rates & Inflation (%),BOI Policy Rate (%),2.75
+2011-12,Rates & Inflation (%),Headline CPI (YoY %),2.2
+2011-12,Rates & Inflation (%),Real Policy Rate (%),0.55
+2011-12,Rates & Inflation (%),Food CPI (YoY %),2.3
+2011-12,Rates & Inflation (%),Housing CPI (YoY %),5.1
+2011-12,Rates & Inflation (%),Rent CPI (YoY %),4.3
+2011-12,Rates & Inflation (%),Dwelling Prices (YoY %),4.0
+2011-12,Exchange Rates (NIS),USD / ILS,3.774
+2011-12,Exchange Rates (NIS),EUR / ILS,4.97
+2011-12,Exchange Rates (NIS),GBP / ILS,5.888
+2011-11,Rates & Inflation (%),BOI Policy Rate (%),3.0
+2011-11,Rates & Inflation (%),Headline CPI (YoY %),2.6
+2011-11,Rates & Inflation (%),Real Policy Rate (%),0.4
+2011-11,Rates & Inflation (%),Food CPI (YoY %),2.7
+2011-11,Rates & Inflation (%),Housing CPI (YoY %),5.5
+2011-11,Rates & Inflation (%),Rent CPI (YoY %),4.3
+2011-11,Rates & Inflation (%),Dwelling Prices (YoY %),5.4
+2011-11,Exchange Rates (NIS),USD / ILS,3.725
+2011-11,Exchange Rates (NIS),EUR / ILS,5.05
+2011-11,Exchange Rates (NIS),GBP / ILS,5.887
+2011-10,Rates & Inflation (%),BOI Policy Rate (%),3.0
+2011-10,Rates & Inflation (%),Headline CPI (YoY %),2.7
+2011-10,Rates & Inflation (%),Real Policy Rate (%),0.3
+2011-10,Rates & Inflation (%),Food CPI (YoY %),2.5
+2011-10,Rates & Inflation (%),Housing CPI (YoY %),6.3
+2011-10,Rates & Inflation (%),Rent CPI (YoY %),4.3
+2011-10,Rates & Inflation (%),Dwelling Prices (YoY %),6.8
+2011-10,Exchange Rates (NIS),USD / ILS,3.666
+2011-10,Exchange Rates (NIS),EUR / ILS,5.03
+2011-10,Exchange Rates (NIS),GBP / ILS,5.776
+2011-09,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2011-09,Rates & Inflation (%),Headline CPI (YoY %),2.9
+2011-09,Rates & Inflation (%),Real Policy Rate (%),0.35
+2011-09,Rates & Inflation (%),Food CPI (YoY %),2.9
+2011-09,Rates & Inflation (%),Housing CPI (YoY %),5.5
+2011-09,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2011-09,Rates & Inflation (%),Dwelling Prices (YoY %),8.4
+2011-09,Exchange Rates (NIS),USD / ILS,3.681
+2011-09,Exchange Rates (NIS),EUR / ILS,5.085
+2011-09,Exchange Rates (NIS),GBP / ILS,5.826
+2011-08,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2011-08,Rates & Inflation (%),Headline CPI (YoY %),3.4
+2011-08,Rates & Inflation (%),Real Policy Rate (%),-0.15
+2011-08,Rates & Inflation (%),Food CPI (YoY %),4.9
+2011-08,Rates & Inflation (%),Housing CPI (YoY %),5.2
+2011-08,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2011-08,Rates & Inflation (%),Dwelling Prices (YoY %),9.8
+2011-08,Exchange Rates (NIS),USD / ILS,3.543
+2011-08,Exchange Rates (NIS),EUR / ILS,5.085
+2011-08,Exchange Rates (NIS),GBP / ILS,5.799
+2011-07,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2011-07,Rates & Inflation (%),Headline CPI (YoY %),3.4
+2011-07,Rates & Inflation (%),Real Policy Rate (%),-0.15
+2011-07,Rates & Inflation (%),Food CPI (YoY %),5.8
+2011-07,Rates & Inflation (%),Housing CPI (YoY %),5.6
+2011-07,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2011-07,Rates & Inflation (%),Dwelling Prices (YoY %),11.6
+2011-07,Exchange Rates (NIS),USD / ILS,3.42
+2011-07,Exchange Rates (NIS),EUR / ILS,4.882
+2011-07,Exchange Rates (NIS),GBP / ILS,5.515
+2011-06,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2011-06,Rates & Inflation (%),Headline CPI (YoY %),4.2
+2011-06,Rates & Inflation (%),Real Policy Rate (%),-0.95
+2011-06,Rates & Inflation (%),Food CPI (YoY %),6.0
+2011-06,Rates & Inflation (%),Housing CPI (YoY %),6.2
+2011-06,Rates & Inflation (%),Rent CPI (YoY %),3.9
+2011-06,Rates & Inflation (%),Dwelling Prices (YoY %),12.9
+2011-06,Exchange Rates (NIS),USD / ILS,3.422
+2011-06,Exchange Rates (NIS),EUR / ILS,4.92
+2011-06,Exchange Rates (NIS),GBP / ILS,5.546
+2011-05,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2011-05,Rates & Inflation (%),Headline CPI (YoY %),4.1
+2011-05,Rates & Inflation (%),Real Policy Rate (%),-0.85
+2011-05,Rates & Inflation (%),Food CPI (YoY %),5.1
+2011-05,Rates & Inflation (%),Housing CPI (YoY %),6.4
+2011-05,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2011-05,Rates & Inflation (%),Dwelling Prices (YoY %),12.4
+2011-05,Exchange Rates (NIS),USD / ILS,3.468
+2011-05,Exchange Rates (NIS),EUR / ILS,4.98
+2011-05,Exchange Rates (NIS),GBP / ILS,5.666
+2011-04,Rates & Inflation (%),BOI Policy Rate (%),3.0
+2011-04,Rates & Inflation (%),Headline CPI (YoY %),4.0
+2011-04,Rates & Inflation (%),Real Policy Rate (%),-1.0
+2011-04,Rates & Inflation (%),Food CPI (YoY %),4.4
+2011-04,Rates & Inflation (%),Housing CPI (YoY %),6.0
+2011-04,Rates & Inflation (%),Rent CPI (YoY %),4.2
+2011-04,Rates & Inflation (%),Dwelling Prices (YoY %),13.9
+2011-04,Exchange Rates (NIS),USD / ILS,3.434
+2011-04,Exchange Rates (NIS),EUR / ILS,4.965
+2011-04,Exchange Rates (NIS),GBP / ILS,5.62
+2011-03,Rates & Inflation (%),BOI Policy Rate (%),3.0
+2011-03,Rates & Inflation (%),Headline CPI (YoY %),4.3
+2011-03,Rates & Inflation (%),Real Policy Rate (%),-1.3
+2011-03,Rates & Inflation (%),Food CPI (YoY %),4.2
+2011-03,Rates & Inflation (%),Housing CPI (YoY %),6.4
+2011-03,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2011-03,Rates & Inflation (%),Dwelling Prices (YoY %),14.8
+2011-03,Exchange Rates (NIS),USD / ILS,3.563
+2011-03,Exchange Rates (NIS),EUR / ILS,4.986
+2011-03,Exchange Rates (NIS),GBP / ILS,5.755
+2011-02,Rates & Inflation (%),BOI Policy Rate (%),2.5
+2011-02,Rates & Inflation (%),Headline CPI (YoY %),4.2
+2011-02,Rates & Inflation (%),Real Policy Rate (%),-1.7
+2011-02,Rates & Inflation (%),Food CPI (YoY %),3.8
+2011-02,Rates & Inflation (%),Housing CPI (YoY %),6.5
+2011-02,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2011-02,Rates & Inflation (%),Dwelling Prices (YoY %),13.7
+2011-02,Exchange Rates (NIS),USD / ILS,3.657
+2011-02,Exchange Rates (NIS),EUR / ILS,4.993
+2011-02,Exchange Rates (NIS),GBP / ILS,5.9
+2011-01,Rates & Inflation (%),BOI Policy Rate (%),2.25
+2011-01,Rates & Inflation (%),Headline CPI (YoY %),3.6
+2011-01,Rates & Inflation (%),Real Policy Rate (%),-1.35
+2011-01,Rates & Inflation (%),Food CPI (YoY %),2.9
+2011-01,Rates & Inflation (%),Housing CPI (YoY %),5.9
+2011-01,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2011-01,Rates & Inflation (%),Dwelling Prices (YoY %),14.1
+2011-01,Exchange Rates (NIS),USD / ILS,3.584
+2011-01,Exchange Rates (NIS),EUR / ILS,4.792
+2011-01,Exchange Rates (NIS),GBP / ILS,5.651
+2010-12,Rates & Inflation (%),BOI Policy Rate (%),2.0
+2010-12,Rates & Inflation (%),Headline CPI (YoY %),2.7
+2010-12,Rates & Inflation (%),Real Policy Rate (%),-0.7
+2010-12,Rates & Inflation (%),Food CPI (YoY %),2.0
+2010-12,Rates & Inflation (%),Housing CPI (YoY %),4.9
+2010-12,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2010-12,Rates & Inflation (%),Dwelling Prices (YoY %),14.1
+2010-12,Exchange Rates (NIS),USD / ILS,3.604
+2010-12,Exchange Rates (NIS),EUR / ILS,4.768
+2010-12,Exchange Rates (NIS),GBP / ILS,5.622
+2010-11,Rates & Inflation (%),BOI Policy Rate (%),2.0
+2010-11,Rates & Inflation (%),Headline CPI (YoY %),2.3
+2010-11,Rates & Inflation (%),Real Policy Rate (%),-0.3
+2010-11,Rates & Inflation (%),Food CPI (YoY %),1.5
+2010-11,Rates & Inflation (%),Housing CPI (YoY %),3.9
+2010-11,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2010-11,Rates & Inflation (%),Dwelling Prices (YoY %),14.9
+2010-11,Exchange Rates (NIS),USD / ILS,3.644
+2010-11,Exchange Rates (NIS),EUR / ILS,4.981
+2010-11,Exchange Rates (NIS),GBP / ILS,5.824
+2010-10,Rates & Inflation (%),BOI Policy Rate (%),2.0
+2010-10,Rates & Inflation (%),Headline CPI (YoY %),2.5
+2010-10,Rates & Inflation (%),Real Policy Rate (%),-0.5
+2010-10,Rates & Inflation (%),Food CPI (YoY %),1.2
+2010-10,Rates & Inflation (%),Housing CPI (YoY %),4.5
+2010-10,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2010-10,Rates & Inflation (%),Dwelling Prices (YoY %),14.4
+2010-10,Exchange Rates (NIS),USD / ILS,3.611
+2010-10,Exchange Rates (NIS),EUR / ILS,5.018
+2010-10,Exchange Rates (NIS),GBP / ILS,5.726
+2010-09,Rates & Inflation (%),BOI Policy Rate (%),1.75
+2010-09,Rates & Inflation (%),Headline CPI (YoY %),2.4
+2010-09,Rates & Inflation (%),Real Policy Rate (%),-0.65
+2010-09,Rates & Inflation (%),Food CPI (YoY %),0.7
+2010-09,Rates & Inflation (%),Housing CPI (YoY %),6.0
+2010-09,Rates & Inflation (%),Rent CPI (YoY %),4.3
+2010-09,Rates & Inflation (%),Dwelling Prices (YoY %),15.6
+2010-09,Exchange Rates (NIS),USD / ILS,3.738
+2010-09,Exchange Rates (NIS),EUR / ILS,4.888
+2010-09,Exchange Rates (NIS),GBP / ILS,5.812
+2010-08,Rates & Inflation (%),BOI Policy Rate (%),1.75
+2010-08,Rates & Inflation (%),Headline CPI (YoY %),1.8
+2010-08,Rates & Inflation (%),Real Policy Rate (%),-0.05
+2010-08,Rates & Inflation (%),Food CPI (YoY %),0.5
+2010-08,Rates & Inflation (%),Housing CPI (YoY %),6.1
+2010-08,Rates & Inflation (%),Rent CPI (YoY %),4.1
+2010-08,Rates & Inflation (%),Dwelling Prices (YoY %),17.1
+2010-08,Exchange Rates (NIS),USD / ILS,3.791
+2010-08,Exchange Rates (NIS),EUR / ILS,4.893
+2010-08,Exchange Rates (NIS),GBP / ILS,5.938
+2010-07,Rates & Inflation (%),BOI Policy Rate (%),1.75
+2010-07,Rates & Inflation (%),Headline CPI (YoY %),1.8
+2010-07,Rates & Inflation (%),Real Policy Rate (%),-0.05
+2010-07,Rates & Inflation (%),Food CPI (YoY %),0.0
+2010-07,Rates & Inflation (%),Housing CPI (YoY %),5.6
+2010-07,Rates & Inflation (%),Rent CPI (YoY %),4.0
+2010-07,Rates & Inflation (%),Dwelling Prices (YoY %),17.0
+2010-07,Exchange Rates (NIS),USD / ILS,3.854
+2010-07,Exchange Rates (NIS),EUR / ILS,4.921
+2010-07,Exchange Rates (NIS),GBP / ILS,5.894
+2010-06,Rates & Inflation (%),BOI Policy Rate (%),1.5
+2010-06,Rates & Inflation (%),Headline CPI (YoY %),2.4
+2010-06,Rates & Inflation (%),Real Policy Rate (%),-0.9
+2010-06,Rates & Inflation (%),Food CPI (YoY %),1.3
+2010-06,Rates & Inflation (%),Housing CPI (YoY %),4.9
+2010-06,Rates & Inflation (%),Rent CPI (YoY %),3.9
+2010-06,Rates & Inflation (%),Dwelling Prices (YoY %),18.0
+2010-06,Exchange Rates (NIS),USD / ILS,3.852
+2010-06,Exchange Rates (NIS),EUR / ILS,4.706
+2010-06,Exchange Rates (NIS),GBP / ILS,5.686
+2010-05,Rates & Inflation (%),BOI Policy Rate (%),1.5
+2010-05,Rates & Inflation (%),Headline CPI (YoY %),3.0
+2010-05,Rates & Inflation (%),Real Policy Rate (%),-1.5
+2010-05,Rates & Inflation (%),Food CPI (YoY %),1.4
+2010-05,Rates & Inflation (%),Housing CPI (YoY %),4.8
+2010-05,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2010-05,Rates & Inflation (%),Dwelling Prices (YoY %),20.4
+2010-05,Exchange Rates (NIS),USD / ILS,3.785
+2010-05,Exchange Rates (NIS),EUR / ILS,4.768
+2010-05,Exchange Rates (NIS),GBP / ILS,5.562
+2010-04,Rates & Inflation (%),BOI Policy Rate (%),1.5
+2010-04,Rates & Inflation (%),Headline CPI (YoY %),3.0
+2010-04,Rates & Inflation (%),Real Policy Rate (%),-1.5
+2010-04,Rates & Inflation (%),Food CPI (YoY %),1.3
+2010-04,Rates & Inflation (%),Housing CPI (YoY %),4.7
+2010-04,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2010-04,Rates & Inflation (%),Dwelling Prices (YoY %),19.8
+2010-04,Exchange Rates (NIS),USD / ILS,3.713
+2010-04,Exchange Rates (NIS),EUR / ILS,4.978
+2010-04,Exchange Rates (NIS),GBP / ILS,5.692
+2010-03,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2010-03,Rates & Inflation (%),Headline CPI (YoY %),3.2
+2010-03,Rates & Inflation (%),Real Policy Rate (%),-1.95
+2010-03,Rates & Inflation (%),Food CPI (YoY %),1.4
+2010-03,Rates & Inflation (%),Housing CPI (YoY %),4.1
+2010-03,Rates & Inflation (%),Rent CPI (YoY %),3.9
+2010-03,Rates & Inflation (%),Dwelling Prices (YoY %),19.6
+2010-03,Exchange Rates (NIS),USD / ILS,3.744
+2010-03,Exchange Rates (NIS),EUR / ILS,5.086
+2010-03,Exchange Rates (NIS),GBP / ILS,5.638
+2010-02,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2010-02,Rates & Inflation (%),Headline CPI (YoY %),3.6
+2010-02,Rates & Inflation (%),Real Policy Rate (%),-2.35
+2010-02,Rates & Inflation (%),Food CPI (YoY %),1.6
+2010-02,Rates & Inflation (%),Housing CPI (YoY %),5.1
+2010-02,Rates & Inflation (%),Rent CPI (YoY %),4.4
+2010-02,Rates & Inflation (%),Dwelling Prices (YoY %),21.0
+2010-02,Exchange Rates (NIS),USD / ILS,3.747
+2010-02,Exchange Rates (NIS),EUR / ILS,5.125
+2010-02,Exchange Rates (NIS),GBP / ILS,5.851
+2010-01,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2010-01,Rates & Inflation (%),Headline CPI (YoY %),3.8
+2010-01,Rates & Inflation (%),Real Policy Rate (%),-2.55
+2010-01,Rates & Inflation (%),Food CPI (YoY %),1.8
+2010-01,Rates & Inflation (%),Housing CPI (YoY %),5.7
+2010-01,Rates & Inflation (%),Rent CPI (YoY %),5.5
+2010-01,Rates & Inflation (%),Dwelling Prices (YoY %),20.9
+2010-01,Exchange Rates (NIS),USD / ILS,3.712
+2010-01,Exchange Rates (NIS),EUR / ILS,5.303
+2010-01,Exchange Rates (NIS),GBP / ILS,6.008
+2009-12,Rates & Inflation (%),BOI Policy Rate (%),1.25
+2009-12,Rates & Inflation (%),Headline CPI (YoY %),3.9
+2009-12,Rates & Inflation (%),Real Policy Rate (%),-2.65
+2009-12,Rates & Inflation (%),Food CPI (YoY %),1.1
+2009-12,Rates & Inflation (%),Housing CPI (YoY %),5.6
+2009-12,Rates & Inflation (%),Rent CPI (YoY %),5.9
+2009-12,Rates & Inflation (%),Dwelling Prices (YoY %),19.9
+2009-12,Exchange Rates (NIS),USD / ILS,3.79
+2009-12,Exchange Rates (NIS),EUR / ILS,5.538
+2009-12,Exchange Rates (NIS),GBP / ILS,6.154
+2009-11,Rates & Inflation (%),BOI Policy Rate (%),1.0
+2009-11,Rates & Inflation (%),Headline CPI (YoY %),3.8
+2009-11,Rates & Inflation (%),Real Policy Rate (%),-2.8
+2009-11,Rates & Inflation (%),Food CPI (YoY %),1.4
+2009-11,Rates & Inflation (%),Housing CPI (YoY %),8.0
+2009-11,Rates & Inflation (%),Rent CPI (YoY %),7.0
+2009-11,Rates & Inflation (%),Dwelling Prices (YoY %),18.2
+2009-11,Exchange Rates (NIS),USD / ILS,3.779
+2009-11,Exchange Rates (NIS),EUR / ILS,5.638
+2009-11,Exchange Rates (NIS),GBP / ILS,6.271
+2009-10,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2009-10,Rates & Inflation (%),Headline CPI (YoY %),2.9
+2009-10,Rates & Inflation (%),Real Policy Rate (%),-2.15
+2009-10,Rates & Inflation (%),Food CPI (YoY %),1.2
+2009-10,Rates & Inflation (%),Housing CPI (YoY %),10.0
+2009-10,Rates & Inflation (%),Rent CPI (YoY %),9.1
+2009-10,Rates & Inflation (%),Dwelling Prices (YoY %),16.6
+2009-10,Exchange Rates (NIS),USD / ILS,3.726
+2009-10,Exchange Rates (NIS),EUR / ILS,5.523
+2009-10,Exchange Rates (NIS),GBP / ILS,6.036
+2009-09,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2009-09,Rates & Inflation (%),Headline CPI (YoY %),2.8
+2009-09,Rates & Inflation (%),Real Policy Rate (%),-2.05
+2009-09,Rates & Inflation (%),Food CPI (YoY %),1.6
+2009-09,Rates & Inflation (%),Housing CPI (YoY %),10.4
+2009-09,Rates & Inflation (%),Rent CPI (YoY %),9.7
+2009-09,Rates & Inflation (%),Dwelling Prices (YoY %),13.9
+2009-09,Exchange Rates (NIS),USD / ILS,3.766
+2009-09,Exchange Rates (NIS),EUR / ILS,5.48
+2009-09,Exchange Rates (NIS),GBP / ILS,6.161
+2009-08,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2009-08,Rates & Inflation (%),Headline CPI (YoY %),3.1
+2009-08,Rates & Inflation (%),Real Policy Rate (%),-2.35
+2009-08,Rates & Inflation (%),Food CPI (YoY %),1.5
+2009-08,Rates & Inflation (%),Housing CPI (YoY %),11.8
+2009-08,Rates & Inflation (%),Rent CPI (YoY %),11.8
+2009-08,Rates & Inflation (%),Dwelling Prices (YoY %),13.1
+2009-08,Exchange Rates (NIS),USD / ILS,3.832
+2009-08,Exchange Rates (NIS),EUR / ILS,5.466
+2009-08,Exchange Rates (NIS),GBP / ILS,6.333
+2009-07,Rates & Inflation (%),BOI Policy Rate (%),0.5
+2009-07,Rates & Inflation (%),Headline CPI (YoY %),3.5
+2009-07,Rates & Inflation (%),Real Policy Rate (%),-3.0
+2009-07,Rates & Inflation (%),Food CPI (YoY %),1.2
+2009-07,Rates & Inflation (%),Housing CPI (YoY %),14.5
+2009-07,Rates & Inflation (%),Rent CPI (YoY %),15.2
+2009-07,Rates & Inflation (%),Dwelling Prices (YoY %),13.0
+2009-07,Exchange Rates (NIS),USD / ILS,3.892
+2009-07,Exchange Rates (NIS),EUR / ILS,5.484
+2009-07,Exchange Rates (NIS),GBP / ILS,6.368
+2009-06,Rates & Inflation (%),BOI Policy Rate (%),0.5
+2009-06,Rates & Inflation (%),Headline CPI (YoY %),3.6
+2009-06,Rates & Inflation (%),Real Policy Rate (%),-3.1
+2009-06,Rates & Inflation (%),Food CPI (YoY %),1.1
+2009-06,Rates & Inflation (%),Housing CPI (YoY %),16.8
+2009-06,Rates & Inflation (%),Rent CPI (YoY %),16.5
+2009-06,Rates & Inflation (%),Dwelling Prices (YoY %),12.8
+2009-06,Exchange Rates (NIS),USD / ILS,3.944
+2009-06,Exchange Rates (NIS),EUR / ILS,5.527
+2009-06,Exchange Rates (NIS),GBP / ILS,6.451
+2009-05,Rates & Inflation (%),BOI Policy Rate (%),0.5
+2009-05,Rates & Inflation (%),Headline CPI (YoY %),2.8
+2009-05,Rates & Inflation (%),Real Policy Rate (%),-2.3
+2009-05,Rates & Inflation (%),Food CPI (YoY %),1.6
+2009-05,Rates & Inflation (%),Housing CPI (YoY %),16.0
+2009-05,Rates & Inflation (%),Rent CPI (YoY %),16.1
+2009-05,Rates & Inflation (%),Dwelling Prices (YoY %),12.6
+2009-05,Exchange Rates (NIS),USD / ILS,4.092
+2009-05,Exchange Rates (NIS),EUR / ILS,5.557
+2009-05,Exchange Rates (NIS),GBP / ILS,6.268
+2009-04,Rates & Inflation (%),BOI Policy Rate (%),0.5
+2009-04,Rates & Inflation (%),Headline CPI (YoY %),3.1
+2009-04,Rates & Inflation (%),Real Policy Rate (%),-2.6
+2009-04,Rates & Inflation (%),Food CPI (YoY %),3.9
+2009-04,Rates & Inflation (%),Housing CPI (YoY %),15.5
+2009-04,Rates & Inflation (%),Rent CPI (YoY %),15.0
+2009-04,Rates & Inflation (%),Dwelling Prices (YoY %),11.8
+2009-04,Exchange Rates (NIS),USD / ILS,4.196
+2009-04,Exchange Rates (NIS),EUR / ILS,5.535
+2009-04,Exchange Rates (NIS),GBP / ILS,6.16
+2009-03,Rates & Inflation (%),BOI Policy Rate (%),0.5
+2009-03,Rates & Inflation (%),Headline CPI (YoY %),3.6
+2009-03,Rates & Inflation (%),Real Policy Rate (%),-3.1
+2009-03,Rates & Inflation (%),Food CPI (YoY %),4.9
+2009-03,Rates & Inflation (%),Housing CPI (YoY %),16.2
+2009-03,Rates & Inflation (%),Rent CPI (YoY %),14.2
+2009-03,Rates & Inflation (%),Dwelling Prices (YoY %),10.7
+2009-03,Exchange Rates (NIS),USD / ILS,4.159
+2009-03,Exchange Rates (NIS),EUR / ILS,5.444
+2009-03,Exchange Rates (NIS),GBP / ILS,5.916
+2009-02,Rates & Inflation (%),BOI Policy Rate (%),0.75
+2009-02,Rates & Inflation (%),Headline CPI (YoY %),3.4
+2009-02,Rates & Inflation (%),Real Policy Rate (%),-2.65
+2009-02,Rates & Inflation (%),Food CPI (YoY %),6.2
+2009-02,Rates & Inflation (%),Housing CPI (YoY %),14.9
+2009-02,Rates & Inflation (%),Rent CPI (YoY %),13.1
+2009-02,Rates & Inflation (%),Dwelling Prices (YoY %),10.4
+2009-02,Exchange Rates (NIS),USD / ILS,4.103
+2009-02,Exchange Rates (NIS),EUR / ILS,5.244
+2009-02,Exchange Rates (NIS),GBP / ILS,5.907
+2009-01,Rates & Inflation (%),BOI Policy Rate (%),1.0
+2009-01,Rates & Inflation (%),Headline CPI (YoY %),3.3
+2009-01,Rates & Inflation (%),Real Policy Rate (%),-2.3
+2009-01,Rates & Inflation (%),Food CPI (YoY %),7.1
+2009-01,Rates & Inflation (%),Housing CPI (YoY %),12.5
+2009-01,Rates & Inflation (%),Rent CPI (YoY %),9.3
+2009-01,Rates & Inflation (%),Dwelling Prices (YoY %),10.3
+2009-01,Exchange Rates (NIS),USD / ILS,3.913
+2009-01,Exchange Rates (NIS),EUR / ILS,5.187
+2009-01,Exchange Rates (NIS),GBP / ILS,5.645
+2008-12,Rates & Inflation (%),BOI Policy Rate (%),2.5
+2008-12,Rates & Inflation (%),Headline CPI (YoY %),3.8
+2008-12,Rates & Inflation (%),Real Policy Rate (%),-1.3
+2008-12,Rates & Inflation (%),Food CPI (YoY %),9.1
+2008-12,Rates & Inflation (%),Housing CPI (YoY %),12.1
+2008-12,Rates & Inflation (%),Rent CPI (YoY %),7.9
+2008-12,Rates & Inflation (%),Dwelling Prices (YoY %),10.6
+2008-12,Exchange Rates (NIS),USD / ILS,3.87
+2008-12,Exchange Rates (NIS),EUR / ILS,5.207
+2008-12,Exchange Rates (NIS),GBP / ILS,5.758
+2008-11,Rates & Inflation (%),BOI Policy Rate (%),2.5
+2008-11,Rates & Inflation (%),Headline CPI (YoY %),4.5
+2008-11,Rates & Inflation (%),Real Policy Rate (%),-2.0
+2008-11,Rates & Inflation (%),Food CPI (YoY %),10.4
+2008-11,Rates & Inflation (%),Housing CPI (YoY %),10.3
+2008-11,Rates & Inflation (%),Rent CPI (YoY %),5.6
+2008-11,Rates & Inflation (%),Dwelling Prices (YoY %),10.6
+2008-11,Exchange Rates (NIS),USD / ILS,3.89
+2008-11,Exchange Rates (NIS),EUR / ILS,4.957
+2008-11,Exchange Rates (NIS),GBP / ILS,5.968
+2008-10,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2008-10,Rates & Inflation (%),Headline CPI (YoY %),5.5
+2008-10,Rates & Inflation (%),Real Policy Rate (%),-2.0
+2008-10,Rates & Inflation (%),Food CPI (YoY %),12.5
+2008-10,Rates & Inflation (%),Housing CPI (YoY %),6.8
+2008-10,Rates & Inflation (%),Rent CPI (YoY %),2.4
+2008-10,Rates & Inflation (%),Dwelling Prices (YoY %),11.1
+2008-10,Exchange Rates (NIS),USD / ILS,3.687
+2008-10,Exchange Rates (NIS),EUR / ILS,4.873
+2008-10,Exchange Rates (NIS),GBP / ILS,6.175
+2008-09,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2008-09,Rates & Inflation (%),Headline CPI (YoY %),5.5
+2008-09,Rates & Inflation (%),Real Policy Rate (%),-1.25
+2008-09,Rates & Inflation (%),Food CPI (YoY %),12.6
+2008-09,Rates & Inflation (%),Housing CPI (YoY %),4.4
+2008-09,Rates & Inflation (%),Rent CPI (YoY %),0.2
+2008-09,Rates & Inflation (%),Dwelling Prices (YoY %),10.6
+2008-09,Exchange Rates (NIS),USD / ILS,3.546
+2008-09,Exchange Rates (NIS),EUR / ILS,5.097
+2008-09,Exchange Rates (NIS),GBP / ILS,6.371
+2008-08,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2008-08,Rates & Inflation (%),Headline CPI (YoY %),5.0
+2008-08,Rates & Inflation (%),Real Policy Rate (%),-0.75
+2008-08,Rates & Inflation (%),Food CPI (YoY %),12.8
+2008-08,Rates & Inflation (%),Housing CPI (YoY %),1.6
+2008-08,Rates & Inflation (%),Rent CPI (YoY %),-3.4
+2008-08,Rates & Inflation (%),Dwelling Prices (YoY %),8.3
+2008-08,Exchange Rates (NIS),USD / ILS,3.559
+2008-08,Exchange Rates (NIS),EUR / ILS,5.329
+2008-08,Exchange Rates (NIS),GBP / ILS,6.72
+2008-07,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2008-07,Rates & Inflation (%),Headline CPI (YoY %),4.8
+2008-07,Rates & Inflation (%),Real Policy Rate (%),-0.8
+2008-07,Rates & Inflation (%),Food CPI (YoY %),14.1
+2008-07,Rates & Inflation (%),Housing CPI (YoY %),-0.5
+2008-07,Rates & Inflation (%),Rent CPI (YoY %),-5.5
+2008-07,Rates & Inflation (%),Dwelling Prices (YoY %),6.4
+2008-07,Exchange Rates (NIS),USD / ILS,3.371
+2008-07,Exchange Rates (NIS),EUR / ILS,5.318
+2008-07,Exchange Rates (NIS),GBP / ILS,6.703
+2008-06,Rates & Inflation (%),BOI Policy Rate (%),3.75
+2008-06,Rates & Inflation (%),Headline CPI (YoY %),4.8
+2008-06,Rates & Inflation (%),Real Policy Rate (%),-1.05
+2008-06,Rates & Inflation (%),Food CPI (YoY %),13.4
+2008-06,Rates & Inflation (%),Housing CPI (YoY %),0.9
+2008-06,Rates & Inflation (%),Rent CPI (YoY %),-4.9
+2008-06,Rates & Inflation (%),Dwelling Prices (YoY %),6.0
+2008-06,Exchange Rates (NIS),USD / ILS,3.362
+2008-06,Exchange Rates (NIS),EUR / ILS,5.224
+2008-06,Exchange Rates (NIS),GBP / ILS,6.599
+2008-05,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2008-05,Rates & Inflation (%),Headline CPI (YoY %),5.4
+2008-05,Rates & Inflation (%),Real Policy Rate (%),-1.9
+2008-05,Rates & Inflation (%),Food CPI (YoY %),12.5
+2008-05,Rates & Inflation (%),Housing CPI (YoY %),2.4
+2008-05,Rates & Inflation (%),Rent CPI (YoY %),-3.3
+2008-05,Rates & Inflation (%),Dwelling Prices (YoY %),6.3
+2008-05,Exchange Rates (NIS),USD / ILS,3.379
+2008-05,Exchange Rates (NIS),EUR / ILS,5.258
+2008-05,Exchange Rates (NIS),GBP / ILS,6.641
+2008-04,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2008-04,Rates & Inflation (%),Headline CPI (YoY %),4.7
+2008-04,Rates & Inflation (%),Real Policy Rate (%),-1.45
+2008-04,Rates & Inflation (%),Food CPI (YoY %),10.8
+2008-04,Rates & Inflation (%),Housing CPI (YoY %),1.1
+2008-04,Rates & Inflation (%),Rent CPI (YoY %),-4.1
+2008-04,Rates & Inflation (%),Dwelling Prices (YoY %),7.2
+2008-04,Exchange Rates (NIS),USD / ILS,3.52
+2008-04,Exchange Rates (NIS),EUR / ILS,5.548
+2008-04,Exchange Rates (NIS),GBP / ILS,6.971
+2008-03,Rates & Inflation (%),BOI Policy Rate (%),3.25
+2008-03,Rates & Inflation (%),Headline CPI (YoY %),3.7
+2008-03,Rates & Inflation (%),Real Policy Rate (%),-0.45
+2008-03,Rates & Inflation (%),Food CPI (YoY %),9.1
+2008-03,Rates & Inflation (%),Housing CPI (YoY %),-0.2
+2008-03,Rates & Inflation (%),Rent CPI (YoY %),-5.1
+2008-03,Rates & Inflation (%),Dwelling Prices (YoY %),6.2
+2008-03,Exchange Rates (NIS),USD / ILS,3.511
+2008-03,Exchange Rates (NIS),EUR / ILS,5.45
+2008-03,Exchange Rates (NIS),GBP / ILS,7.032
+2008-02,Rates & Inflation (%),BOI Policy Rate (%),3.75
+2008-02,Rates & Inflation (%),Headline CPI (YoY %),3.6
+2008-02,Rates & Inflation (%),Real Policy Rate (%),0.15
+2008-02,Rates & Inflation (%),Food CPI (YoY %),8.1
+2008-02,Rates & Inflation (%),Housing CPI (YoY %),-0.6
+2008-02,Rates & Inflation (%),Rent CPI (YoY %),-5.2
+2008-02,Rates & Inflation (%),Dwelling Prices (YoY %),4.4
+2008-02,Exchange Rates (NIS),USD / ILS,3.608
+2008-02,Exchange Rates (NIS),EUR / ILS,5.321
+2008-02,Exchange Rates (NIS),GBP / ILS,7.088
+2008-01,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2008-01,Rates & Inflation (%),Headline CPI (YoY %),3.5
+2008-01,Rates & Inflation (%),Real Policy Rate (%),0.75
+2008-01,Rates & Inflation (%),Food CPI (YoY %),7.3
+2008-01,Rates & Inflation (%),Housing CPI (YoY %),1.2
+2008-01,Rates & Inflation (%),Rent CPI (YoY %),-3.4
+2008-01,Rates & Inflation (%),Dwelling Prices (YoY %),3.1
+2008-01,Exchange Rates (NIS),USD / ILS,3.751
+2008-01,Exchange Rates (NIS),EUR / ILS,5.519
+2008-01,Exchange Rates (NIS),GBP / ILS,7.389
+2007-12,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2007-12,Rates & Inflation (%),Headline CPI (YoY %),3.4
+2007-12,Rates & Inflation (%),Real Policy Rate (%),0.85
+2007-12,Rates & Inflation (%),Food CPI (YoY %),6.3
+2007-12,Rates & Inflation (%),Housing CPI (YoY %),1.9
+2007-12,Rates & Inflation (%),Rent CPI (YoY %),-2.9
+2007-12,Rates & Inflation (%),Dwelling Prices (YoY %),3.2
+2007-12,Exchange Rates (NIS),USD / ILS,3.904
+2007-12,Exchange Rates (NIS),EUR / ILS,5.684
+2007-12,Exchange Rates (NIS),GBP / ILS,7.885
+2007-11,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2007-11,Rates & Inflation (%),Headline CPI (YoY %),2.8
+2007-11,Rates & Inflation (%),Real Policy Rate (%),1.2
+2007-11,Rates & Inflation (%),Food CPI (YoY %),5.4
+2007-11,Rates & Inflation (%),Housing CPI (YoY %),1.8
+2007-11,Rates & Inflation (%),Rent CPI (YoY %),-2.9
+2007-11,Rates & Inflation (%),Dwelling Prices (YoY %),1.7
+2007-11,Exchange Rates (NIS),USD / ILS,3.913
+2007-11,Exchange Rates (NIS),EUR / ILS,5.742
+2007-11,Exchange Rates (NIS),GBP / ILS,8.108
+2007-10,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2007-10,Rates & Inflation (%),Headline CPI (YoY %),2.2
+2007-10,Rates & Inflation (%),Real Policy Rate (%),1.8
+2007-10,Rates & Inflation (%),Food CPI (YoY %),3.5
+2007-10,Rates & Inflation (%),Housing CPI (YoY %),1.6
+2007-10,Rates & Inflation (%),Rent CPI (YoY %),-2.4
+2007-10,Rates & Inflation (%),Dwelling Prices (YoY %),0.4
+2007-10,Exchange Rates (NIS),USD / ILS,4.014
+2007-10,Exchange Rates (NIS),EUR / ILS,5.712
+2007-10,Exchange Rates (NIS),GBP / ILS,8.204
+2007-09,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2007-09,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2007-09,Rates & Inflation (%),Real Policy Rate (%),2.6
+2007-09,Rates & Inflation (%),Food CPI (YoY %),3.1
+2007-09,Rates & Inflation (%),Housing CPI (YoY %),1.2
+2007-09,Rates & Inflation (%),Rent CPI (YoY %),-2.3
+2007-09,Rates & Inflation (%),Dwelling Prices (YoY %),0.4
+2007-09,Exchange Rates (NIS),USD / ILS,4.087
+2007-09,Exchange Rates (NIS),EUR / ILS,5.668
+2007-09,Exchange Rates (NIS),GBP / ILS,8.235
+2007-08,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2007-08,Rates & Inflation (%),Headline CPI (YoY %),1.0
+2007-08,Rates & Inflation (%),Real Policy Rate (%),3.0
+2007-08,Rates & Inflation (%),Food CPI (YoY %),2.7
+2007-08,Rates & Inflation (%),Housing CPI (YoY %),1.3
+2007-08,Rates & Inflation (%),Rent CPI (YoY %),-1.4
+2007-08,Rates & Inflation (%),Dwelling Prices (YoY %),-0.1
+2007-08,Exchange Rates (NIS),USD / ILS,4.224
+2007-08,Exchange Rates (NIS),EUR / ILS,5.752
+2007-08,Exchange Rates (NIS),GBP / ILS,8.487
+2007-07,Rates & Inflation (%),BOI Policy Rate (%),3.75
+2007-07,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2007-07,Rates & Inflation (%),Real Policy Rate (%),3.45
+2007-07,Rates & Inflation (%),Food CPI (YoY %),1.7
+2007-07,Rates & Inflation (%),Housing CPI (YoY %),-0.5
+2007-07,Rates & Inflation (%),Rent CPI (YoY %),-3.3
+2007-07,Rates & Inflation (%),Dwelling Prices (YoY %),0.6
+2007-07,Exchange Rates (NIS),USD / ILS,4.254
+2007-07,Exchange Rates (NIS),EUR / ILS,5.834
+2007-07,Exchange Rates (NIS),GBP / ILS,8.647
+2007-06,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2007-06,Rates & Inflation (%),Headline CPI (YoY %),-0.7
+2007-06,Rates & Inflation (%),Real Policy Rate (%),4.2
+2007-06,Rates & Inflation (%),Food CPI (YoY %),1.5
+2007-06,Rates & Inflation (%),Housing CPI (YoY %),-3.6
+2007-06,Rates & Inflation (%),Rent CPI (YoY %),-6.1
+2007-06,Rates & Inflation (%),Dwelling Prices (YoY %),-0.5
+2007-06,Exchange Rates (NIS),USD / ILS,4.183
+2007-06,Exchange Rates (NIS),EUR / ILS,5.612
+2007-06,Exchange Rates (NIS),GBP / ILS,8.307
+2007-05,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2007-05,Rates & Inflation (%),Headline CPI (YoY %),-1.3
+2007-05,Rates & Inflation (%),Real Policy Rate (%),4.8
+2007-05,Rates & Inflation (%),Food CPI (YoY %),2.3
+2007-05,Rates & Inflation (%),Housing CPI (YoY %),-5.3
+2007-05,Rates & Inflation (%),Rent CPI (YoY %),-7.1
+2007-05,Rates & Inflation (%),Dwelling Prices (YoY %),-2.9
+2007-05,Exchange Rates (NIS),USD / ILS,4.001
+2007-05,Exchange Rates (NIS),EUR / ILS,5.409
+2007-05,Exchange Rates (NIS),GBP / ILS,7.938
+2007-04,Rates & Inflation (%),BOI Policy Rate (%),3.75
+2007-04,Rates & Inflation (%),Headline CPI (YoY %),-1.3
+2007-04,Rates & Inflation (%),Real Policy Rate (%),5.05
+2007-04,Rates & Inflation (%),Food CPI (YoY %),1.8
+2007-04,Rates & Inflation (%),Housing CPI (YoY %),-6.2
+2007-04,Rates & Inflation (%),Rent CPI (YoY %),-7.6
+2007-04,Rates & Inflation (%),Dwelling Prices (YoY %),-5.3
+2007-04,Exchange Rates (NIS),USD / ILS,4.069
+2007-04,Exchange Rates (NIS),EUR / ILS,5.505
+2007-04,Exchange Rates (NIS),GBP / ILS,8.1
+2007-03,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2007-03,Rates & Inflation (%),Headline CPI (YoY %),-0.9
+2007-03,Rates & Inflation (%),Real Policy Rate (%),4.9
+2007-03,Rates & Inflation (%),Food CPI (YoY %),2.6
+2007-03,Rates & Inflation (%),Housing CPI (YoY %),-6.6
+2007-03,Rates & Inflation (%),Rent CPI (YoY %),-7.1
+2007-03,Rates & Inflation (%),Dwelling Prices (YoY %),-6.1
+2007-03,Exchange Rates (NIS),USD / ILS,4.2
+2007-03,Exchange Rates (NIS),EUR / ILS,5.564
+2007-03,Exchange Rates (NIS),GBP / ILS,8.182
+2007-02,Rates & Inflation (%),BOI Policy Rate (%),4.25
+2007-02,Rates & Inflation (%),Headline CPI (YoY %),-0.8
+2007-02,Rates & Inflation (%),Real Policy Rate (%),5.05
+2007-02,Rates & Inflation (%),Food CPI (YoY %),2.8
+2007-02,Rates & Inflation (%),Housing CPI (YoY %),-5.5
+2007-02,Rates & Inflation (%),Rent CPI (YoY %),-6.5
+2007-02,Rates & Inflation (%),Dwelling Prices (YoY %),-5.0
+2007-02,Exchange Rates (NIS),USD / ILS,4.218
+2007-02,Exchange Rates (NIS),EUR / ILS,5.512
+2007-02,Exchange Rates (NIS),GBP / ILS,8.253
+2007-01,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2007-01,Rates & Inflation (%),Headline CPI (YoY %),0.1
+2007-01,Rates & Inflation (%),Real Policy Rate (%),4.4
+2007-01,Rates & Inflation (%),Food CPI (YoY %),3.0
+2007-01,Rates & Inflation (%),Housing CPI (YoY %),-5.5
+2007-01,Rates & Inflation (%),Rent CPI (YoY %),-5.6
+2007-01,Rates & Inflation (%),Dwelling Prices (YoY %),-4.5
+2007-01,Exchange Rates (NIS),USD / ILS,4.228
+2007-01,Exchange Rates (NIS),EUR / ILS,5.498
+2007-01,Exchange Rates (NIS),GBP / ILS,8.283
+2006-12,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2006-12,Rates & Inflation (%),Headline CPI (YoY %),-0.1
+2006-12,Rates & Inflation (%),Real Policy Rate (%),4.6
+2006-12,Rates & Inflation (%),Food CPI (YoY %),3.6
+2006-12,Rates & Inflation (%),Housing CPI (YoY %),-6.1
+2006-12,Rates & Inflation (%),Rent CPI (YoY %),-5.7
+2006-12,Rates & Inflation (%),Dwelling Prices (YoY %),-4.3
+2006-12,Exchange Rates (NIS),USD / ILS,4.202
+2006-12,Exchange Rates (NIS),EUR / ILS,5.552
+2006-12,Exchange Rates (NIS),GBP / ILS,8.253
+2006-11,Rates & Inflation (%),BOI Policy Rate (%),5.0
+2006-11,Rates & Inflation (%),Headline CPI (YoY %),-0.3
+2006-11,Rates & Inflation (%),Real Policy Rate (%),5.3
+2006-11,Rates & Inflation (%),Food CPI (YoY %),3.5
+2006-11,Rates & Inflation (%),Housing CPI (YoY %),-5.8
+2006-11,Rates & Inflation (%),Rent CPI (YoY %),-5.0
+2006-11,Rates & Inflation (%),Dwelling Prices (YoY %),-3.8
+2006-11,Exchange Rates (NIS),USD / ILS,4.301
+2006-11,Exchange Rates (NIS),EUR / ILS,5.534
+2006-11,Exchange Rates (NIS),GBP / ILS,8.211
+2006-10,Rates & Inflation (%),BOI Policy Rate (%),5.25
+2006-10,Rates & Inflation (%),Headline CPI (YoY %),-0.2
+2006-10,Rates & Inflation (%),Real Policy Rate (%),5.45
+2006-10,Rates & Inflation (%),Food CPI (YoY %),4.8
+2006-10,Rates & Inflation (%),Housing CPI (YoY %),-3.6
+2006-10,Rates & Inflation (%),Rent CPI (YoY %),-3.8
+2006-10,Rates & Inflation (%),Dwelling Prices (YoY %),-3.5
+2006-10,Exchange Rates (NIS),USD / ILS,4.273
+2006-10,Exchange Rates (NIS),EUR / ILS,5.389
+2006-10,Exchange Rates (NIS),GBP / ILS,8.012
+2006-09,Rates & Inflation (%),BOI Policy Rate (%),5.5
+2006-09,Rates & Inflation (%),Headline CPI (YoY %),1.3
+2006-09,Rates & Inflation (%),Real Policy Rate (%),4.2
+2006-09,Rates & Inflation (%),Food CPI (YoY %),4.6
+2006-09,Rates & Inflation (%),Housing CPI (YoY %),-1.2
+2006-09,Rates & Inflation (%),Rent CPI (YoY %),-1.5
+2006-09,Rates & Inflation (%),Dwelling Prices (YoY %),-2.0
+2006-09,Exchange Rates (NIS),USD / ILS,4.353
+2006-09,Exchange Rates (NIS),EUR / ILS,5.54
+2006-09,Exchange Rates (NIS),GBP / ILS,8.205
+2006-08,Rates & Inflation (%),BOI Policy Rate (%),5.5
+2006-08,Rates & Inflation (%),Headline CPI (YoY %),2.2
+2006-08,Rates & Inflation (%),Real Policy Rate (%),3.3
+2006-08,Rates & Inflation (%),Food CPI (YoY %),5.1
+2006-08,Rates & Inflation (%),Housing CPI (YoY %),-0.7
+2006-08,Rates & Inflation (%),Rent CPI (YoY %),-1.0
+2006-08,Rates & Inflation (%),Dwelling Prices (YoY %),0.6
+2006-08,Exchange Rates (NIS),USD / ILS,4.379
+2006-08,Exchange Rates (NIS),EUR / ILS,5.613
+2006-08,Exchange Rates (NIS),GBP / ILS,8.293
+2006-07,Rates & Inflation (%),BOI Policy Rate (%),5.5
+2006-07,Rates & Inflation (%),Headline CPI (YoY %),2.4
+2006-07,Rates & Inflation (%),Real Policy Rate (%),3.1
+2006-07,Rates & Inflation (%),Food CPI (YoY %),5.2
+2006-07,Rates & Inflation (%),Housing CPI (YoY %),0.2
+2006-07,Rates & Inflation (%),Rent CPI (YoY %),-0.4
+2006-07,Rates & Inflation (%),Dwelling Prices (YoY %),0.3
+2006-07,Exchange Rates (NIS),USD / ILS,4.433
+2006-07,Exchange Rates (NIS),EUR / ILS,5.624
+2006-07,Exchange Rates (NIS),GBP / ILS,8.174
+2006-06,Rates & Inflation (%),BOI Policy Rate (%),5.25
+2006-06,Rates & Inflation (%),Headline CPI (YoY %),3.5
+2006-06,Rates & Inflation (%),Real Policy Rate (%),1.75
+2006-06,Rates & Inflation (%),Food CPI (YoY %),5.4
+2006-06,Rates & Inflation (%),Housing CPI (YoY %),2.4
+2006-06,Rates & Inflation (%),Rent CPI (YoY %),2.2
+2006-06,Rates & Inflation (%),Dwelling Prices (YoY %),-0.1
+2006-06,Exchange Rates (NIS),USD / ILS,4.472
+2006-06,Exchange Rates (NIS),EUR / ILS,5.659
+2006-06,Exchange Rates (NIS),GBP / ILS,8.24
+2006-05,Rates & Inflation (%),BOI Policy Rate (%),5.25
+2006-05,Rates & Inflation (%),Headline CPI (YoY %),3.5
+2006-05,Rates & Inflation (%),Real Policy Rate (%),1.75
+2006-05,Rates & Inflation (%),Food CPI (YoY %),4.5
+2006-05,Rates & Inflation (%),Housing CPI (YoY %),4.3
+2006-05,Rates & Inflation (%),Rent CPI (YoY %),3.2
+2006-05,Rates & Inflation (%),Dwelling Prices (YoY %),1.3
+2006-05,Exchange Rates (NIS),USD / ILS,4.474
+2006-05,Exchange Rates (NIS),EUR / ILS,5.714
+2006-05,Exchange Rates (NIS),GBP / ILS,8.36
+2006-04,Rates & Inflation (%),BOI Policy Rate (%),5.25
+2006-04,Rates & Inflation (%),Headline CPI (YoY %),3.8
+2006-04,Rates & Inflation (%),Real Policy Rate (%),1.45
+2006-04,Rates & Inflation (%),Food CPI (YoY %),4.8
+2006-04,Rates & Inflation (%),Housing CPI (YoY %),6.9
+2006-04,Rates & Inflation (%),Rent CPI (YoY %),5.2
+2006-04,Rates & Inflation (%),Dwelling Prices (YoY %),2.6
+2006-04,Exchange Rates (NIS),USD / ILS,4.58
+2006-04,Exchange Rates (NIS),EUR / ILS,5.625
+2006-04,Exchange Rates (NIS),GBP / ILS,8.091
+2006-03,Rates & Inflation (%),BOI Policy Rate (%),5.0
+2006-03,Rates & Inflation (%),Headline CPI (YoY %),3.6
+2006-03,Rates & Inflation (%),Real Policy Rate (%),1.4
+2006-03,Rates & Inflation (%),Food CPI (YoY %),4.4
+2006-03,Rates & Inflation (%),Housing CPI (YoY %),7.5
+2006-03,Rates & Inflation (%),Rent CPI (YoY %),6.1
+2006-03,Rates & Inflation (%),Dwelling Prices (YoY %),4.3
+2006-03,Exchange Rates (NIS),USD / ILS,4.689
+2006-03,Exchange Rates (NIS),EUR / ILS,5.637
+2006-03,Exchange Rates (NIS),GBP / ILS,8.177
+2006-02,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2006-02,Rates & Inflation (%),Headline CPI (YoY %),3.1
+2006-02,Rates & Inflation (%),Real Policy Rate (%),1.65
+2006-02,Rates & Inflation (%),Food CPI (YoY %),3.8
+2006-02,Rates & Inflation (%),Housing CPI (YoY %),5.8
+2006-02,Rates & Inflation (%),Rent CPI (YoY %),5.5
+2006-02,Rates & Inflation (%),Dwelling Prices (YoY %),5.4
+2006-02,Exchange Rates (NIS),USD / ILS,4.703
+2006-02,Exchange Rates (NIS),EUR / ILS,5.618
+2006-02,Exchange Rates (NIS),GBP / ILS,8.221
+2006-01,Rates & Inflation (%),BOI Policy Rate (%),4.75
+2006-01,Rates & Inflation (%),Headline CPI (YoY %),2.7
+2006-01,Rates & Inflation (%),Real Policy Rate (%),2.05
+2006-01,Rates & Inflation (%),Food CPI (YoY %),3.4
+2006-01,Rates & Inflation (%),Housing CPI (YoY %),6.1
+2006-01,Rates & Inflation (%),Rent CPI (YoY %),4.8
+2006-01,Rates & Inflation (%),Dwelling Prices (YoY %),5.4
+2006-01,Exchange Rates (NIS),USD / ILS,4.619
+2006-01,Exchange Rates (NIS),EUR / ILS,5.6
+2006-01,Exchange Rates (NIS),GBP / ILS,8.16
+2005-12,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2005-12,Rates & Inflation (%),Headline CPI (YoY %),2.4
+2005-12,Rates & Inflation (%),Real Policy Rate (%),2.1
+2005-12,Rates & Inflation (%),Food CPI (YoY %),2.0
+2005-12,Rates & Inflation (%),Housing CPI (YoY %),5.9
+2005-12,Rates & Inflation (%),Rent CPI (YoY %),3.9
+2005-12,Rates & Inflation (%),Dwelling Prices (YoY %),4.4
+2005-12,Exchange Rates (NIS),USD / ILS,4.612
+2005-12,Exchange Rates (NIS),EUR / ILS,5.469
+2005-12,Exchange Rates (NIS),GBP / ILS,8.053
+2005-11,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2005-11,Rates & Inflation (%),Headline CPI (YoY %),2.7
+2005-11,Rates & Inflation (%),Real Policy Rate (%),1.3
+2005-11,Rates & Inflation (%),Food CPI (YoY %),2.3
+2005-11,Rates & Inflation (%),Housing CPI (YoY %),3.8
+2005-11,Rates & Inflation (%),Rent CPI (YoY %),2.5
+2005-11,Rates & Inflation (%),Dwelling Prices (YoY %),3.8
+2005-11,Exchange Rates (NIS),USD / ILS,4.7
+2005-11,Exchange Rates (NIS),EUR / ILS,5.54
+2005-11,Exchange Rates (NIS),GBP / ILS,8.155
+2005-10,Rates & Inflation (%),BOI Policy Rate (%),4.0
+2005-10,Rates & Inflation (%),Headline CPI (YoY %),2.7
+2005-10,Rates & Inflation (%),Real Policy Rate (%),1.3
+2005-10,Rates & Inflation (%),Food CPI (YoY %),1.5
+2005-10,Rates & Inflation (%),Housing CPI (YoY %),1.3
+2005-10,Rates & Inflation (%),Rent CPI (YoY %),0.4
+2005-10,Rates & Inflation (%),Dwelling Prices (YoY %),3.8
+2005-10,Exchange Rates (NIS),USD / ILS,4.625
+2005-10,Exchange Rates (NIS),EUR / ILS,5.572
+2005-10,Exchange Rates (NIS),GBP / ILS,8.178
+2005-09,Rates & Inflation (%),BOI Policy Rate (%),3.75
+2005-09,Rates & Inflation (%),Headline CPI (YoY %),1.9
+2005-09,Rates & Inflation (%),Real Policy Rate (%),1.85
+2005-09,Rates & Inflation (%),Food CPI (YoY %),1.7
+2005-09,Rates & Inflation (%),Housing CPI (YoY %),-0.4
+2005-09,Rates & Inflation (%),Rent CPI (YoY %),-1.6
+2005-09,Rates & Inflation (%),Dwelling Prices (YoY %),2.6
+2005-09,Exchange Rates (NIS),USD / ILS,4.538
+2005-09,Exchange Rates (NIS),EUR / ILS,5.564
+2005-09,Exchange Rates (NIS),GBP / ILS,8.209
+2005-08,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2005-08,Rates & Inflation (%),Headline CPI (YoY %),1.6
+2005-08,Rates & Inflation (%),Real Policy Rate (%),1.9
+2005-08,Rates & Inflation (%),Food CPI (YoY %),1.2
+2005-08,Rates & Inflation (%),Housing CPI (YoY %),-0.3
+2005-08,Rates & Inflation (%),Rent CPI (YoY %),-1.8
+2005-08,Rates & Inflation (%),Dwelling Prices (YoY %),-0.2
+2005-08,Exchange Rates (NIS),USD / ILS,4.509
+2005-08,Exchange Rates (NIS),EUR / ILS,5.544
+2005-08,Exchange Rates (NIS),GBP / ILS,8.088
+2005-07,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2005-07,Rates & Inflation (%),Headline CPI (YoY %),1.6
+2005-07,Rates & Inflation (%),Real Policy Rate (%),1.9
+2005-07,Rates & Inflation (%),Food CPI (YoY %),1.1
+2005-07,Rates & Inflation (%),Housing CPI (YoY %),-0.4
+2005-07,Rates & Inflation (%),Rent CPI (YoY %),-1.2
+2005-07,Rates & Inflation (%),Dwelling Prices (YoY %),-0.8
+2005-07,Exchange Rates (NIS),USD / ILS,4.561
+2005-07,Exchange Rates (NIS),EUR / ILS,5.491
+2005-07,Exchange Rates (NIS),GBP / ILS,7.988
+2005-06,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2005-06,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2005-06,Rates & Inflation (%),Real Policy Rate (%),3.2
+2005-06,Rates & Inflation (%),Food CPI (YoY %),1.1
+2005-06,Rates & Inflation (%),Housing CPI (YoY %),-3.5
+2005-06,Rates & Inflation (%),Rent CPI (YoY %),-3.4
+2005-06,Rates & Inflation (%),Dwelling Prices (YoY %),-0.5
+2005-06,Exchange Rates (NIS),USD / ILS,4.485
+2005-06,Exchange Rates (NIS),EUR / ILS,5.457
+2005-06,Exchange Rates (NIS),GBP / ILS,8.158
+2005-05,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2005-05,Rates & Inflation (%),Headline CPI (YoY %),0.2
+2005-05,Rates & Inflation (%),Real Policy Rate (%),3.3
+2005-05,Rates & Inflation (%),Food CPI (YoY %),1.4
+2005-05,Rates & Inflation (%),Housing CPI (YoY %),-4.9
+2005-05,Rates & Inflation (%),Rent CPI (YoY %),-4.7
+2005-05,Rates & Inflation (%),Dwelling Prices (YoY %),-2.4
+2005-05,Exchange Rates (NIS),USD / ILS,4.374
+2005-05,Exchange Rates (NIS),EUR / ILS,5.556
+2005-05,Exchange Rates (NIS),GBP / ILS,8.125
+2005-04,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2005-04,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2005-04,Rates & Inflation (%),Real Policy Rate (%),3.2
+2005-04,Rates & Inflation (%),Food CPI (YoY %),1.2
+2005-04,Rates & Inflation (%),Housing CPI (YoY %),-4.4
+2005-04,Rates & Inflation (%),Rent CPI (YoY %),-3.9
+2005-04,Rates & Inflation (%),Dwelling Prices (YoY %),-2.2
+2005-04,Exchange Rates (NIS),USD / ILS,4.372
+2005-04,Exchange Rates (NIS),EUR / ILS,5.655
+2005-04,Exchange Rates (NIS),GBP / ILS,8.277
+2005-03,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2005-03,Rates & Inflation (%),Headline CPI (YoY %),0.7
+2005-03,Rates & Inflation (%),Real Policy Rate (%),2.8
+2005-03,Rates & Inflation (%),Food CPI (YoY %),1.3
+2005-03,Rates & Inflation (%),Housing CPI (YoY %),-3.7
+2005-03,Rates & Inflation (%),Rent CPI (YoY %),-3.4
+2005-03,Rates & Inflation (%),Dwelling Prices (YoY %),-1.5
+2005-03,Exchange Rates (NIS),USD / ILS,4.329
+2005-03,Exchange Rates (NIS),EUR / ILS,5.711
+2005-03,Exchange Rates (NIS),GBP / ILS,8.247
+2005-02,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2005-02,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2005-02,Rates & Inflation (%),Real Policy Rate (%),2.7
+2005-02,Rates & Inflation (%),Food CPI (YoY %),1.2
+2005-02,Rates & Inflation (%),Housing CPI (YoY %),-2.7
+2005-02,Rates & Inflation (%),Rent CPI (YoY %),-2.5
+2005-02,Rates & Inflation (%),Dwelling Prices (YoY %),-2.3
+2005-02,Exchange Rates (NIS),USD / ILS,4.37
+2005-02,Exchange Rates (NIS),EUR / ILS,5.689
+2005-02,Exchange Rates (NIS),GBP / ILS,8.248
+2005-01,Rates & Inflation (%),BOI Policy Rate (%),3.5
+2005-01,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2005-01,Rates & Inflation (%),Real Policy Rate (%),2.7
+2005-01,Rates & Inflation (%),Food CPI (YoY %),1.1
+2005-01,Rates & Inflation (%),Housing CPI (YoY %),-2.8
+2005-01,Rates & Inflation (%),Rent CPI (YoY %),-1.9
+2005-01,Rates & Inflation (%),Dwelling Prices (YoY %),-1.9
+2005-01,Exchange Rates (NIS),USD / ILS,4.379
+2005-01,Exchange Rates (NIS),EUR / ILS,5.747
+2005-01,Exchange Rates (NIS),GBP / ILS,8.225
+2004-12,Rates & Inflation (%),BOI Policy Rate (%),3.7
+2004-12,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2004-12,Rates & Inflation (%),Real Policy Rate (%),2.5
+2004-12,Rates & Inflation (%),Food CPI (YoY %),1.8
+2004-12,Rates & Inflation (%),Housing CPI (YoY %),-2.5
+2004-12,Rates & Inflation (%),Rent CPI (YoY %),-1.8
+2004-12,Rates & Inflation (%),Dwelling Prices (YoY %),-1.3
+2004-12,Exchange Rates (NIS),USD / ILS,4.342
+2004-12,Exchange Rates (NIS),EUR / ILS,5.823
+2004-12,Exchange Rates (NIS),GBP / ILS,8.377
+2004-11,Rates & Inflation (%),BOI Policy Rate (%),3.9
+2004-11,Rates & Inflation (%),Headline CPI (YoY %),0.9
+2004-11,Rates & Inflation (%),Real Policy Rate (%),3.0
+2004-11,Rates & Inflation (%),Food CPI (YoY %),1.7
+2004-11,Rates & Inflation (%),Housing CPI (YoY %),-1.7
+2004-11,Rates & Inflation (%),Rent CPI (YoY %),-1.1
+2004-11,Rates & Inflation (%),Dwelling Prices (YoY %),-1.2
+2004-11,Exchange Rates (NIS),USD / ILS,4.405
+2004-11,Exchange Rates (NIS),EUR / ILS,5.722
+2004-11,Exchange Rates (NIS),GBP / ILS,8.19
+2004-10,Rates & Inflation (%),BOI Policy Rate (%),4.1
+2004-10,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2004-10,Rates & Inflation (%),Real Policy Rate (%),3.3
+2004-10,Rates & Inflation (%),Food CPI (YoY %),1.5
+2004-10,Rates & Inflation (%),Housing CPI (YoY %),-0.9
+2004-10,Rates & Inflation (%),Rent CPI (YoY %),0.0
+2004-10,Rates & Inflation (%),Dwelling Prices (YoY %),-0.4
+2004-10,Exchange Rates (NIS),USD / ILS,4.46
+2004-10,Exchange Rates (NIS),EUR / ILS,5.576
+2004-10,Exchange Rates (NIS),GBP / ILS,8.062
+2004-09,Rates & Inflation (%),BOI Policy Rate (%),4.1
+2004-09,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2004-09,Rates & Inflation (%),Real Policy Rate (%),3.3
+2004-09,Rates & Inflation (%),Food CPI (YoY %),1.1
+2004-09,Rates & Inflation (%),Housing CPI (YoY %),0.0
+2004-09,Rates & Inflation (%),Rent CPI (YoY %),0.6
+2004-09,Rates & Inflation (%),Dwelling Prices (YoY %),-0.7
+2004-09,Exchange Rates (NIS),USD / ILS,4.497
+2004-09,Exchange Rates (NIS),EUR / ILS,5.486
+2004-09,Exchange Rates (NIS),GBP / ILS,8.063
+2004-08,Rates & Inflation (%),BOI Policy Rate (%),4.1
+2004-08,Rates & Inflation (%),Headline CPI (YoY %),0.5
+2004-08,Rates & Inflation (%),Real Policy Rate (%),3.6
+2004-08,Rates & Inflation (%),Food CPI (YoY %),1.1
+2004-08,Rates & Inflation (%),Housing CPI (YoY %),0.8
+2004-08,Rates & Inflation (%),Rent CPI (YoY %),1.5
+2004-08,Rates & Inflation (%),Dwelling Prices (YoY %),-0.1
+2004-08,Exchange Rates (NIS),USD / ILS,4.534
+2004-08,Exchange Rates (NIS),EUR / ILS,5.523
+2004-08,Exchange Rates (NIS),GBP / ILS,8.248
+2004-07,Rates & Inflation (%),BOI Policy Rate (%),4.1
+2004-07,Rates & Inflation (%),Headline CPI (YoY %),0.5
+2004-07,Rates & Inflation (%),Real Policy Rate (%),3.6
+2004-07,Rates & Inflation (%),Food CPI (YoY %),0.9
+2004-07,Rates & Inflation (%),Housing CPI (YoY %),1.5
+2004-07,Rates & Inflation (%),Rent CPI (YoY %),2.3
+2004-07,Rates & Inflation (%),Dwelling Prices (YoY %),2.1
+2004-07,Exchange Rates (NIS),USD / ILS,4.491
+2004-07,Exchange Rates (NIS),EUR / ILS,5.512
+2004-07,Exchange Rates (NIS),GBP / ILS,8.273
+2004-06,Rates & Inflation (%),BOI Policy Rate (%),4.1
+2004-06,Rates & Inflation (%),Headline CPI (YoY %),0.0
+2004-06,Rates & Inflation (%),Real Policy Rate (%),4.1
+2004-06,Rates & Inflation (%),Food CPI (YoY %),0.8
+2004-06,Rates & Inflation (%),Housing CPI (YoY %),1.2
+2004-06,Rates & Inflation (%),Rent CPI (YoY %),1.8
+2004-06,Rates & Inflation (%),Dwelling Prices (YoY %),2.6
+2004-06,Exchange Rates (NIS),USD / ILS,4.517
+2004-06,Exchange Rates (NIS),EUR / ILS,5.48
+2004-06,Exchange Rates (NIS),GBP / ILS,8.251
+2004-05,Rates & Inflation (%),BOI Policy Rate (%),4.1
+2004-05,Rates & Inflation (%),Headline CPI (YoY %),-0.6
+2004-05,Rates & Inflation (%),Real Policy Rate (%),4.7
+2004-05,Rates & Inflation (%),Food CPI (YoY %),1.2
+2004-05,Rates & Inflation (%),Housing CPI (YoY %),-1.4
+2004-05,Rates & Inflation (%),Rent CPI (YoY %),-0.4
+2004-05,Rates & Inflation (%),Dwelling Prices (YoY %),2.1
+2004-05,Exchange Rates (NIS),USD / ILS,4.596
+2004-05,Exchange Rates (NIS),EUR / ILS,5.507
+2004-05,Exchange Rates (NIS),GBP / ILS,8.185
+2004-04,Rates & Inflation (%),BOI Policy Rate (%),4.1
+2004-04,Rates & Inflation (%),Headline CPI (YoY %),-1.5
+2004-04,Rates & Inflation (%),Real Policy Rate (%),5.6
+2004-04,Rates & Inflation (%),Food CPI (YoY %),1.0
+2004-04,Rates & Inflation (%),Housing CPI (YoY %),-4.5
+2004-04,Rates & Inflation (%),Rent CPI (YoY %),-3.7
+2004-04,Rates & Inflation (%),Dwelling Prices (YoY %),1.0
+2004-04,Exchange Rates (NIS),USD / ILS,4.552
+2004-04,Exchange Rates (NIS),EUR / ILS,5.455
+2004-04,Exchange Rates (NIS),GBP / ILS,8.19
+2004-03,Rates & Inflation (%),BOI Policy Rate (%),4.3
+2004-03,Rates & Inflation (%),Headline CPI (YoY %),-2.7
+2004-03,Rates & Inflation (%),Real Policy Rate (%),7.0
+2004-03,Rates & Inflation (%),Food CPI (YoY %),1.3
+2004-03,Rates & Inflation (%),Housing CPI (YoY %),-7.5
+2004-03,Rates & Inflation (%),Rent CPI (YoY %),-6.8
+2004-03,Rates & Inflation (%),Dwelling Prices (YoY %),-1.8
+2004-03,Exchange Rates (NIS),USD / ILS,4.503
+2004-03,Exchange Rates (NIS),EUR / ILS,5.521
+2004-03,Exchange Rates (NIS),GBP / ILS,8.221
+2004-02,Rates & Inflation (%),BOI Policy Rate (%),4.3
+2004-02,Rates & Inflation (%),Headline CPI (YoY %),-2.5
+2004-02,Rates & Inflation (%),Real Policy Rate (%),6.8
+2004-02,Rates & Inflation (%),Food CPI (YoY %),1.5
+2004-02,Rates & Inflation (%),Housing CPI (YoY %),-8.5
+2004-02,Rates & Inflation (%),Rent CPI (YoY %),-7.9
+2004-02,Rates & Inflation (%),Dwelling Prices (YoY %),-4.7
+2004-02,Exchange Rates (NIS),USD / ILS,4.464
+2004-02,Exchange Rates (NIS),EUR / ILS,5.646
+2004-02,Exchange Rates (NIS),GBP / ILS,8.341
+2004-01,Rates & Inflation (%),BOI Policy Rate (%),4.5
+2004-01,Rates & Inflation (%),Headline CPI (YoY %),-2.3
+2004-01,Rates & Inflation (%),Real Policy Rate (%),6.8
+2004-01,Rates & Inflation (%),Food CPI (YoY %),0.9
+2004-01,Rates & Inflation (%),Housing CPI (YoY %),-8.1
+2004-01,Rates & Inflation (%),Rent CPI (YoY %),-7.4
+2004-01,Rates & Inflation (%),Dwelling Prices (YoY %),-6.0
+2004-01,Exchange Rates (NIS),USD / ILS,4.423
+2004-01,Exchange Rates (NIS),EUR / ILS,5.583
+2004-01,Exchange Rates (NIS),GBP / ILS,8.063
+2003-12,Rates & Inflation (%),BOI Policy Rate (%),5.2
+2003-12,Rates & Inflation (%),Headline CPI (YoY %),-1.9
+2003-12,Rates & Inflation (%),Real Policy Rate (%),7.1
+2003-12,Rates & Inflation (%),Food CPI (YoY %),0.3
+2003-12,Rates & Inflation (%),Housing CPI (YoY %),-6.7
+2003-12,Rates & Inflation (%),Rent CPI (YoY %),-5.7
+2003-12,Rates & Inflation (%),Dwelling Prices (YoY %),-6.1
+2003-12,Exchange Rates (NIS),USD / ILS,4.393
+2003-12,Exchange Rates (NIS),EUR / ILS,5.394
+2003-12,Exchange Rates (NIS),GBP / ILS,7.687
+2003-11,Rates & Inflation (%),BOI Policy Rate (%),5.2
+2003-11,Rates & Inflation (%),Headline CPI (YoY %),-2.0
+2003-11,Rates & Inflation (%),Real Policy Rate (%),7.2
+2003-11,Rates & Inflation (%),Food CPI (YoY %),0.1
+2003-11,Rates & Inflation (%),Housing CPI (YoY %),-6.8
+2003-11,Rates & Inflation (%),Rent CPI (YoY %),-6.0
+2003-11,Rates & Inflation (%),Dwelling Prices (YoY %),-5.2
+2003-11,Exchange Rates (NIS),USD / ILS,4.494
+2003-11,Exchange Rates (NIS),EUR / ILS,5.257
+2003-11,Exchange Rates (NIS),GBP / ILS,7.587
+2003-10,Rates & Inflation (%),BOI Policy Rate (%),5.6
+2003-10,Rates & Inflation (%),Headline CPI (YoY %),-2.6
+2003-10,Rates & Inflation (%),Real Policy Rate (%),8.2
+2003-10,Rates & Inflation (%),Food CPI (YoY %),0.0
+2003-10,Rates & Inflation (%),Housing CPI (YoY %),-8.3
+2003-10,Rates & Inflation (%),Rent CPI (YoY %),-7.1
+2003-10,Rates & Inflation (%),Dwelling Prices (YoY %),-6.1
+2003-10,Exchange Rates (NIS),USD / ILS,4.448
+2003-10,Exchange Rates (NIS),EUR / ILS,5.204
+2003-10,Exchange Rates (NIS),GBP / ILS,7.459
+2003-09,Rates & Inflation (%),BOI Policy Rate (%),6.1
+2003-09,Rates & Inflation (%),Headline CPI (YoY %),-1.9
+2003-09,Rates & Inflation (%),Real Policy Rate (%),8.0
+2003-09,Rates & Inflation (%),Food CPI (YoY %),1.2
+2003-09,Rates & Inflation (%),Housing CPI (YoY %),-6.6
+2003-09,Rates & Inflation (%),Rent CPI (YoY %),-5.4
+2003-09,Rates & Inflation (%),Dwelling Prices (YoY %),-6.4
+2003-09,Exchange Rates (NIS),USD / ILS,4.465
+2003-09,Exchange Rates (NIS),EUR / ILS,5.005
+2003-09,Exchange Rates (NIS),GBP / ILS,7.18
+2003-08,Rates & Inflation (%),BOI Policy Rate (%),6.5
+2003-08,Rates & Inflation (%),Headline CPI (YoY %),-1.1
+2003-08,Rates & Inflation (%),Real Policy Rate (%),7.6
+2003-08,Rates & Inflation (%),Food CPI (YoY %),1.6
+2003-08,Rates & Inflation (%),Housing CPI (YoY %),-6.7
+2003-08,Rates & Inflation (%),Rent CPI (YoY %),-5.6
+2003-08,Rates & Inflation (%),Dwelling Prices (YoY %),-5.4
+2003-08,Exchange Rates (NIS),USD / ILS,4.452
+2003-08,Exchange Rates (NIS),EUR / ILS,4.955
+2003-08,Exchange Rates (NIS),GBP / ILS,7.091
+2003-07,Rates & Inflation (%),BOI Policy Rate (%),7.0
+2003-07,Rates & Inflation (%),Headline CPI (YoY %),-1.6
+2003-07,Rates & Inflation (%),Real Policy Rate (%),8.6
+2003-07,Rates & Inflation (%),Food CPI (YoY %),2.7
+2003-07,Rates & Inflation (%),Housing CPI (YoY %),-10.6
+2003-07,Rates & Inflation (%),Rent CPI (YoY %),-9.2
+2003-07,Rates & Inflation (%),Dwelling Prices (YoY %),-6.6
+2003-07,Exchange Rates (NIS),USD / ILS,4.371
+2003-07,Exchange Rates (NIS),EUR / ILS,4.971
+2003-07,Exchange Rates (NIS),GBP / ILS,7.096
+2003-06,Rates & Inflation (%),BOI Policy Rate (%),7.5
+2003-06,Rates & Inflation (%),Headline CPI (YoY %),-0.3
+2003-06,Rates & Inflation (%),Real Policy Rate (%),7.8
+2003-06,Rates & Inflation (%),Food CPI (YoY %),3.6
+2003-06,Rates & Inflation (%),Housing CPI (YoY %),-10.9
+2003-06,Rates & Inflation (%),Rent CPI (YoY %),-9.1
+2003-06,Rates & Inflation (%),Dwelling Prices (YoY %),-8.6
+2003-06,Exchange Rates (NIS),USD / ILS,4.378
+2003-06,Exchange Rates (NIS),EUR / ILS,5.105
+2003-06,Exchange Rates (NIS),GBP / ILS,7.271
+2003-05,Rates & Inflation (%),BOI Policy Rate (%),8.0
+2003-05,Rates & Inflation (%),Headline CPI (YoY %),1.6
+2003-05,Rates & Inflation (%),Real Policy Rate (%),6.4
+2003-05,Rates & Inflation (%),Food CPI (YoY %),4.8
+2003-05,Rates & Inflation (%),Housing CPI (YoY %),-6.6
+2003-05,Rates & Inflation (%),Rent CPI (YoY %),-5.4
+2003-05,Rates & Inflation (%),Dwelling Prices (YoY %),-8.8
+2003-05,Exchange Rates (NIS),USD / ILS,4.478
+2003-05,Exchange Rates (NIS),EUR / ILS,5.189
+2003-05,Exchange Rates (NIS),GBP / ILS,7.277
+2003-04,Rates & Inflation (%),BOI Policy Rate (%),8.7
+2003-04,Rates & Inflation (%),Headline CPI (YoY %),3.1
+2003-04,Rates & Inflation (%),Real Policy Rate (%),5.6
+2003-04,Rates & Inflation (%),Food CPI (YoY %),5.1
+2003-04,Rates & Inflation (%),Housing CPI (YoY %),-2.9
+2003-04,Rates & Inflation (%),Rent CPI (YoY %),-1.1
+2003-04,Rates & Inflation (%),Dwelling Prices (YoY %),-7.5
+2003-04,Exchange Rates (NIS),USD / ILS,4.619
+2003-04,Exchange Rates (NIS),EUR / ILS,4.998
+2003-04,Exchange Rates (NIS),GBP / ILS,7.261
+2003-03,Rates & Inflation (%),BOI Policy Rate (%),8.7
+2003-03,Rates & Inflation (%),Headline CPI (YoY %),4.8
+2003-03,Rates & Inflation (%),Real Policy Rate (%),3.9
+2003-03,Rates & Inflation (%),Food CPI (YoY %),4.9
+2003-03,Rates & Inflation (%),Housing CPI (YoY %),1.0
+2003-03,Rates & Inflation (%),Rent CPI (YoY %),2.8
+2003-03,Rates & Inflation (%),Dwelling Prices (YoY %),-4.8
+2003-03,Exchange Rates (NIS),USD / ILS,4.781
+2003-03,Exchange Rates (NIS),EUR / ILS,5.179
+2003-03,Exchange Rates (NIS),GBP / ILS,7.583
+2003-02,Rates & Inflation (%),BOI Policy Rate (%),8.9
+2003-02,Rates & Inflation (%),Headline CPI (YoY %),5.1
+2003-02,Rates & Inflation (%),Real Policy Rate (%),3.8
+2003-02,Rates & Inflation (%),Food CPI (YoY %),4.4
+2003-02,Rates & Inflation (%),Housing CPI (YoY %),3.0
+2003-02,Rates & Inflation (%),Rent CPI (YoY %),4.7
+2003-02,Rates & Inflation (%),Dwelling Prices (YoY %),-2.0
+2003-02,Exchange Rates (NIS),USD / ILS,4.866
+2003-02,Exchange Rates (NIS),EUR / ILS,5.243
+2003-02,Exchange Rates (NIS),GBP / ILS,7.829
+2003-01,Rates & Inflation (%),BOI Policy Rate (%),8.9
+2003-01,Rates & Inflation (%),Headline CPI (YoY %),5.6
+2003-01,Rates & Inflation (%),Real Policy Rate (%),3.3
+2003-01,Rates & Inflation (%),Food CPI (YoY %),4.7
+2003-01,Rates & Inflation (%),Housing CPI (YoY %),5.5
+2003-01,Rates & Inflation (%),Rent CPI (YoY %),7.1
+2003-01,Rates & Inflation (%),Dwelling Prices (YoY %),-0.3
+2003-01,Exchange Rates (NIS),USD / ILS,4.836
+2003-01,Exchange Rates (NIS),EUR / ILS,5.133
+2003-01,Exchange Rates (NIS),GBP / ILS,7.812
+2002-12,Rates & Inflation (%),BOI Policy Rate (%),8.9
+2002-12,Rates & Inflation (%),Headline CPI (YoY %),6.5
+2002-12,Rates & Inflation (%),Real Policy Rate (%),2.4
+2002-12,Rates & Inflation (%),Food CPI (YoY %),4.9
+2002-12,Rates & Inflation (%),Housing CPI (YoY %),8.2
+2002-12,Rates & Inflation (%),Rent CPI (YoY %),9.4
+2002-12,Rates & Inflation (%),Dwelling Prices (YoY %),2.5
+2002-12,Exchange Rates (NIS),USD / ILS,4.694
+2002-12,Exchange Rates (NIS),EUR / ILS,4.786
+2002-12,Exchange Rates (NIS),GBP / ILS,7.446
+2002-11,Rates & Inflation (%),BOI Policy Rate (%),9.1
+2002-11,Rates & Inflation (%),Headline CPI (YoY %),6.7
+2002-11,Rates & Inflation (%),Real Policy Rate (%),2.4
+2002-11,Rates & Inflation (%),Food CPI (YoY %),4.8
+2002-11,Rates & Inflation (%),Housing CPI (YoY %),9.5
+2002-11,Rates & Inflation (%),Rent CPI (YoY %),10.4
+2002-11,Rates & Inflation (%),Dwelling Prices (YoY %),4.4
+2002-11,Exchange Rates (NIS),USD / ILS,4.687
+2002-11,Exchange Rates (NIS),EUR / ILS,4.691
+2002-11,Exchange Rates (NIS),GBP / ILS,7.366
+2002-10,Rates & Inflation (%),BOI Policy Rate (%),9.1
+2002-10,Rates & Inflation (%),Headline CPI (YoY %),6.9
+2002-10,Rates & Inflation (%),Real Policy Rate (%),2.2
+2002-10,Rates & Inflation (%),Food CPI (YoY %),5.0
+2002-10,Rates & Inflation (%),Housing CPI (YoY %),10.7
+2002-10,Rates & Inflation (%),Rent CPI (YoY %),10.7
+2002-10,Rates & Inflation (%),Dwelling Prices (YoY %),4.8
+2002-10,Exchange Rates (NIS),USD / ILS,4.798
+2002-10,Exchange Rates (NIS),EUR / ILS,4.707
+2002-10,Exchange Rates (NIS),GBP / ILS,7.472
+2002-09,Rates & Inflation (%),BOI Policy Rate (%),9.1
+2002-09,Rates & Inflation (%),Headline CPI (YoY %),6.4
+2002-09,Rates & Inflation (%),Real Policy Rate (%),2.7
+2002-09,Rates & Inflation (%),Food CPI (YoY %),4.3
+2002-09,Rates & Inflation (%),Housing CPI (YoY %),9.7
+2002-09,Rates & Inflation (%),Rent CPI (YoY %),9.9
+2002-09,Rates & Inflation (%),Dwelling Prices (YoY %),4.8
+2002-09,Exchange Rates (NIS),USD / ILS,4.775
+2002-09,Exchange Rates (NIS),EUR / ILS,4.685
+2002-09,Exchange Rates (NIS),GBP / ILS,7.427
+2002-08,Rates & Inflation (%),BOI Policy Rate (%),9.1
+2002-08,Rates & Inflation (%),Headline CPI (YoY %),6.2
+2002-08,Rates & Inflation (%),Real Policy Rate (%),2.9
+2002-08,Rates & Inflation (%),Food CPI (YoY %),3.8
+2002-08,Rates & Inflation (%),Housing CPI (YoY %),9.3
+2002-08,Rates & Inflation (%),Rent CPI (YoY %),9.9
+2002-08,Rates & Inflation (%),Dwelling Prices (YoY %),5.0
+2002-08,Exchange Rates (NIS),USD / ILS,4.676
+2002-08,Exchange Rates (NIS),EUR / ILS,4.571
+2002-08,Exchange Rates (NIS),GBP / ILS,7.186
+2002-07,Rates & Inflation (%),BOI Policy Rate (%),9.1
+2002-07,Rates & Inflation (%),Headline CPI (YoY %),6.9
+2002-07,Rates & Inflation (%),Real Policy Rate (%),2.2
+2002-07,Rates & Inflation (%),Food CPI (YoY %),2.8
+2002-07,Rates & Inflation (%),Housing CPI (YoY %),13.4
+2002-07,Rates & Inflation (%),Rent CPI (YoY %),13.3
+2002-07,Rates & Inflation (%),Dwelling Prices (YoY %),5.6
+2002-07,Exchange Rates (NIS),USD / ILS,4.721
+2002-07,Exchange Rates (NIS),EUR / ILS,4.681
+2002-07,Exchange Rates (NIS),GBP / ILS,7.333
+2002-06,Rates & Inflation (%),BOI Policy Rate (%),9.1
+2002-06,Rates & Inflation (%),Headline CPI (YoY %),6.6
+2002-06,Rates & Inflation (%),Real Policy Rate (%),2.5
+2002-06,Rates & Inflation (%),Food CPI (YoY %),1.6
+2002-06,Rates & Inflation (%),Housing CPI (YoY %),16.9
+2002-06,Rates & Inflation (%),Rent CPI (YoY %),16.1
+2002-06,Rates & Inflation (%),Dwelling Prices (YoY %),7.1
+2002-06,Exchange Rates (NIS),USD / ILS,4.939
+2002-06,Exchange Rates (NIS),EUR / ILS,4.718
+2002-06,Exchange Rates (NIS),GBP / ILS,7.327
+2002-05,Rates & Inflation (%),BOI Policy Rate (%),5.6
+2002-05,Rates & Inflation (%),Headline CPI (YoY %),5.5
+2002-05,Rates & Inflation (%),Real Policy Rate (%),0.1
+2002-05,Rates & Inflation (%),Food CPI (YoY %),0.3
+2002-05,Rates & Inflation (%),Housing CPI (YoY %),15.1
+2002-05,Rates & Inflation (%),Rent CPI (YoY %),15.2
+2002-05,Rates & Inflation (%),Dwelling Prices (YoY %),8.6
+2002-05,Exchange Rates (NIS),USD / ILS,4.894
+2002-05,Exchange Rates (NIS),EUR / ILS,4.485
+2002-05,Exchange Rates (NIS),GBP / ILS,7.144
+2002-04,Rates & Inflation (%),BOI Policy Rate (%),4.6
+2002-04,Rates & Inflation (%),Headline CPI (YoY %),5.0
+2002-04,Rates & Inflation (%),Real Policy Rate (%),-0.4
+2002-04,Rates & Inflation (%),Food CPI (YoY %),0.9
+2002-04,Rates & Inflation (%),Housing CPI (YoY %),13.2
+2002-04,Rates & Inflation (%),Rent CPI (YoY %),12.8
+2002-04,Rates & Inflation (%),Dwelling Prices (YoY %),7.7
+2002-04,Exchange Rates (NIS),USD / ILS,4.806
+2002-04,Exchange Rates (NIS),EUR / ILS,4.26
+2002-04,Exchange Rates (NIS),GBP / ILS,6.936
+2002-03,Rates & Inflation (%),BOI Policy Rate (%),4.4
+2002-03,Rates & Inflation (%),Headline CPI (YoY %),4.3
+2002-03,Rates & Inflation (%),Real Policy Rate (%),0.1
+2002-03,Rates & Inflation (%),Food CPI (YoY %),0.9
+2002-03,Rates & Inflation (%),Housing CPI (YoY %),11.7
+2002-03,Rates & Inflation (%),Rent CPI (YoY %),11.6
+2002-03,Rates & Inflation (%),Dwelling Prices (YoY %),5.6
+2002-03,Exchange Rates (NIS),USD / ILS,4.664
+2002-03,Exchange Rates (NIS),EUR / ILS,4.086
+2002-03,Exchange Rates (NIS),GBP / ILS,6.631
+2002-02,Rates & Inflation (%),BOI Policy Rate (%),4.4
+2002-02,Rates & Inflation (%),Headline CPI (YoY %),4.0
+2002-02,Rates & Inflation (%),Real Policy Rate (%),0.4
+2002-02,Rates & Inflation (%),Food CPI (YoY %),0.8
+2002-02,Rates & Inflation (%),Housing CPI (YoY %),11.9
+2002-02,Rates & Inflation (%),Rent CPI (YoY %),11.3
+2002-02,Rates & Inflation (%),Dwelling Prices (YoY %),4.4
+2002-02,Exchange Rates (NIS),USD / ILS,4.662
+2002-02,Exchange Rates (NIS),EUR / ILS,4.056
+2002-02,Exchange Rates (NIS),GBP / ILS,6.63
+2002-01,Rates & Inflation (%),BOI Policy Rate (%),3.8
+2002-01,Rates & Inflation (%),Headline CPI (YoY %),3.1
+2002-01,Rates & Inflation (%),Real Policy Rate (%),0.7
+2002-01,Rates & Inflation (%),Food CPI (YoY %),0.7
+2002-01,Rates & Inflation (%),Housing CPI (YoY %),9.1
+2002-01,Rates & Inflation (%),Rent CPI (YoY %),8.1
+2002-01,Rates & Inflation (%),Dwelling Prices (YoY %),2.9
+2002-01,Exchange Rates (NIS),USD / ILS,4.537
+2002-01,Exchange Rates (NIS),EUR / ILS,4.008
+2002-01,Exchange Rates (NIS),GBP / ILS,6.5
+2001-12,Rates & Inflation (%),BOI Policy Rate (%),3.8
+2001-12,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2001-12,Rates & Inflation (%),Real Policy Rate (%),2.4
+2001-12,Rates & Inflation (%),Food CPI (YoY %),1.1
+2001-12,Rates & Inflation (%),Housing CPI (YoY %),5.2
+2001-12,Rates & Inflation (%),Rent CPI (YoY %),4.6
+2001-12,Rates & Inflation (%),Dwelling Prices (YoY %),0.2
+2001-12,Exchange Rates (NIS),USD / ILS,4.276
+2001-12,Exchange Rates (NIS),EUR / ILS,3.814
+2001-12,Exchange Rates (NIS),GBP / ILS,6.157
+2001-11,Rates & Inflation (%),BOI Policy Rate (%),5.8
+2001-11,Rates & Inflation (%),Headline CPI (YoY %),1.4
+2001-11,Rates & Inflation (%),Real Policy Rate (%),4.4
+2001-11,Rates & Inflation (%),Food CPI (YoY %),1.3
+2001-11,Rates & Inflation (%),Housing CPI (YoY %),5.5
+2001-11,Rates & Inflation (%),Rent CPI (YoY %),4.9
+2001-11,Rates & Inflation (%),Dwelling Prices (YoY %),-2.3
+2001-11,Exchange Rates (NIS),USD / ILS,4.239
+2001-11,Exchange Rates (NIS),EUR / ILS,3.764
+2001-11,Exchange Rates (NIS),GBP / ILS,6.088
+2001-10,Rates & Inflation (%),BOI Policy Rate (%),6.3
+2001-10,Rates & Inflation (%),Headline CPI (YoY %),2.0
+2001-10,Rates & Inflation (%),Real Policy Rate (%),4.3
+2001-10,Rates & Inflation (%),Food CPI (YoY %),1.3
+2001-10,Rates & Inflation (%),Housing CPI (YoY %),6.7
+2001-10,Rates & Inflation (%),Rent CPI (YoY %),6.4
+2001-10,Rates & Inflation (%),Dwelling Prices (YoY %),-3.4
+2001-10,Exchange Rates (NIS),USD / ILS,4.315
+2001-10,Exchange Rates (NIS),EUR / ILS,3.903
+2001-10,Exchange Rates (NIS),GBP / ILS,6.252
+2001-09,Rates & Inflation (%),BOI Policy Rate (%),6.3
+2001-09,Rates & Inflation (%),Headline CPI (YoY %),2.5
+2001-09,Rates & Inflation (%),Real Policy Rate (%),3.8
+2001-09,Rates & Inflation (%),Food CPI (YoY %),1.8
+2001-09,Rates & Inflation (%),Housing CPI (YoY %),6.1
+2001-09,Rates & Inflation (%),Rent CPI (YoY %),5.9
+2001-09,Rates & Inflation (%),Dwelling Prices (YoY %),-2.0
+2001-09,Exchange Rates (NIS),USD / ILS,4.322
+2001-09,Exchange Rates (NIS),EUR / ILS,3.92
+2001-09,Exchange Rates (NIS),GBP / ILS,6.312
+2001-08,Rates & Inflation (%),BOI Policy Rate (%),6.3
+2001-08,Rates & Inflation (%),Headline CPI (YoY %),1.7
+2001-08,Rates & Inflation (%),Real Policy Rate (%),4.6
+2001-08,Rates & Inflation (%),Food CPI (YoY %),2.2
+2001-08,Rates & Inflation (%),Housing CPI (YoY %),5.7
+2001-08,Rates & Inflation (%),Rent CPI (YoY %),4.7
+2001-08,Rates & Inflation (%),Dwelling Prices (YoY %),-2.8
+2001-08,Exchange Rates (NIS),USD / ILS,4.233
+2001-08,Exchange Rates (NIS),EUR / ILS,3.813
+2001-08,Exchange Rates (NIS),GBP / ILS,6.085
+2001-07,Rates & Inflation (%),BOI Policy Rate (%),6.3
+2001-07,Rates & Inflation (%),Headline CPI (YoY %),0.8
+2001-07,Rates & Inflation (%),Real Policy Rate (%),5.5
+2001-07,Rates & Inflation (%),Food CPI (YoY %),2.5
+2001-07,Rates & Inflation (%),Housing CPI (YoY %),4.3
+2001-07,Rates & Inflation (%),Rent CPI (YoY %),3.8
+2001-07,Rates & Inflation (%),Dwelling Prices (YoY %),-4.2
+2001-07,Exchange Rates (NIS),USD / ILS,4.198
+2001-07,Exchange Rates (NIS),EUR / ILS,3.612
+2001-07,Exchange Rates (NIS),GBP / ILS,5.934
+2001-06,Rates & Inflation (%),BOI Policy Rate (%),6.5
+2001-06,Rates & Inflation (%),Headline CPI (YoY %),0.7
+2001-06,Rates & Inflation (%),Real Policy Rate (%),5.8
+2001-06,Rates & Inflation (%),Food CPI (YoY %),3.2
+2001-06,Rates & Inflation (%),Housing CPI (YoY %),1.5
+2001-06,Rates & Inflation (%),Rent CPI (YoY %),1.7
+2001-06,Rates & Inflation (%),Dwelling Prices (YoY %),-4.9
+2001-06,Exchange Rates (NIS),USD / ILS,4.163
+2001-06,Exchange Rates (NIS),EUR / ILS,3.553
+2001-06,Exchange Rates (NIS),GBP / ILS,5.832
+2001-05,Rates & Inflation (%),BOI Policy Rate (%),7.0
+2001-05,Rates & Inflation (%),Headline CPI (YoY %),0.7
+2001-05,Rates & Inflation (%),Real Policy Rate (%),6.3
+2001-05,Rates & Inflation (%),Food CPI (YoY %),3.1
+2001-05,Rates & Inflation (%),Housing CPI (YoY %),2.2
+2001-05,Rates & Inflation (%),Rent CPI (YoY %),2.0
+2001-05,Rates & Inflation (%),Dwelling Prices (YoY %),-6.2
+2001-05,Exchange Rates (NIS),USD / ILS,4.14
+2001-05,Exchange Rates (NIS),EUR / ILS,3.626
+2001-05,Exchange Rates (NIS),GBP / ILS,5.902
+2001-04,Rates & Inflation (%),BOI Policy Rate (%),7.2
+2001-04,Rates & Inflation (%),Headline CPI (YoY %),1.2
+2001-04,Rates & Inflation (%),Real Policy Rate (%),6.0
+2001-04,Rates & Inflation (%),Food CPI (YoY %),3.6
+2001-04,Rates & Inflation (%),Housing CPI (YoY %),4.8
+2001-04,Rates & Inflation (%),Rent CPI (YoY %),4.2
+2001-04,Rates & Inflation (%),Dwelling Prices (YoY %),-5.9
+2001-04,Exchange Rates (NIS),USD / ILS,4.176
+2001-04,Exchange Rates (NIS),EUR / ILS,3.725
+2001-04,Exchange Rates (NIS),GBP / ILS,5.991
+2001-03,Rates & Inflation (%),BOI Policy Rate (%),7.2
+2001-03,Rates & Inflation (%),Headline CPI (YoY %),0.7
+2001-03,Rates & Inflation (%),Real Policy Rate (%),6.5
+2001-03,Rates & Inflation (%),Food CPI (YoY %),3.0
+2001-03,Rates & Inflation (%),Housing CPI (YoY %),4.1
+2001-03,Rates & Inflation (%),Rent CPI (YoY %),3.4
+2001-03,Rates & Inflation (%),Dwelling Prices (YoY %),-3.6
+2001-03,Exchange Rates (NIS),USD / ILS,4.165
+2001-03,Exchange Rates (NIS),EUR / ILS,3.782
+2001-03,Exchange Rates (NIS),GBP / ILS,6.014
+2001-02,Rates & Inflation (%),BOI Policy Rate (%),7.7
+2001-02,Rates & Inflation (%),Headline CPI (YoY %),0.3
+2001-02,Rates & Inflation (%),Real Policy Rate (%),7.4
+2001-02,Rates & Inflation (%),Food CPI (YoY %),3.1
+2001-02,Rates & Inflation (%),Housing CPI (YoY %),1.1
+2001-02,Rates & Inflation (%),Rent CPI (YoY %),1.0
+2001-02,Rates & Inflation (%),Dwelling Prices (YoY %),-2.8
+2001-02,Exchange Rates (NIS),USD / ILS,4.122
+2001-02,Exchange Rates (NIS),EUR / ILS,3.795
+2001-02,Exchange Rates (NIS),GBP / ILS,5.991
+2001-01,Rates & Inflation (%),BOI Policy Rate (%),8.0
+2001-01,Rates & Inflation (%),Headline CPI (YoY %),-0.1
+2001-01,Rates & Inflation (%),Real Policy Rate (%),8.1
+2001-01,Rates & Inflation (%),Food CPI (YoY %),3.4
+2001-01,Rates & Inflation (%),Housing CPI (YoY %),-1.1
+2001-01,Rates & Inflation (%),Rent CPI (YoY %),-1.1
+2001-01,Rates & Inflation (%),Dwelling Prices (YoY %),-3.7
+2001-01,Exchange Rates (NIS),USD / ILS,4.119
+2001-01,Exchange Rates (NIS),EUR / ILS,3.866
+2001-01,Exchange Rates (NIS),GBP / ILS,6.092
+2000-12,Rates & Inflation (%),BOI Policy Rate (%),8.0
+2000-12,Rates & Inflation (%),Headline CPI (YoY %),0.0
+2000-12,Rates & Inflation (%),Real Policy Rate (%),8.0
+2000-12,Rates & Inflation (%),Food CPI (YoY %),3.3
+2000-12,Rates & Inflation (%),Housing CPI (YoY %),-2.4
+2000-12,Rates & Inflation (%),Rent CPI (YoY %),-2.6
+2000-12,Rates & Inflation (%),Dwelling Prices (YoY %),-6.2
+2000-12,Exchange Rates (NIS),USD / ILS,4.081
+2000-12,Exchange Rates (NIS),EUR / ILS,3.66
+2000-12,Exchange Rates (NIS),GBP / ILS,5.965
+2000-11,Rates & Inflation (%),BOI Policy Rate (%),8.2
+2000-11,Rates & Inflation (%),Headline CPI (YoY %),0.1
+2000-11,Rates & Inflation (%),Real Policy Rate (%),8.1
+2000-11,Rates & Inflation (%),Food CPI (YoY %),3.7
+2000-11,Rates & Inflation (%),Housing CPI (YoY %),-4.5
+2000-11,Rates & Inflation (%),Rent CPI (YoY %),-4.1
+2000-11,Rates & Inflation (%),Dwelling Prices (YoY %),-8.2
+2000-11,Exchange Rates (NIS),USD / ILS,4.11
+2000-11,Exchange Rates (NIS),EUR / ILS,3.517
+2000-11,Exchange Rates (NIS),GBP / ILS,5.858
+2000-10,Rates & Inflation (%),BOI Policy Rate (%),8.4
+2000-10,Rates & Inflation (%),Headline CPI (YoY %),-0.1
+2000-10,Rates & Inflation (%),Real Policy Rate (%),8.5
+2000-10,Rates & Inflation (%),Food CPI (YoY %),3.8
+2000-10,Rates & Inflation (%),Housing CPI (YoY %),-6.0
+2000-10,Rates & Inflation (%),Rent CPI (YoY %),-5.3
+2000-10,Rates & Inflation (%),Dwelling Prices (YoY %),-5.9
+2000-10,Exchange Rates (NIS),USD / ILS,4.105
+2000-10,Exchange Rates (NIS),EUR / ILS,3.509
+2000-10,Exchange Rates (NIS),GBP / ILS,5.96
+2000-09,Rates & Inflation (%),BOI Policy Rate (%),8.6
+2000-09,Rates & Inflation (%),Headline CPI (YoY %),0.0
+2000-09,Rates & Inflation (%),Real Policy Rate (%),8.6
+2000-09,Rates & Inflation (%),Food CPI (YoY %),3.3
+2000-09,Rates & Inflation (%),Housing CPI (YoY %),-6.3
+2000-09,Rates & Inflation (%),Rent CPI (YoY %),-5.2
+2000-09,Rates & Inflation (%),Dwelling Prices (YoY %),-6.3
+2000-09,Exchange Rates (NIS),USD / ILS,4.038
+2000-09,Exchange Rates (NIS),EUR / ILS,3.515
+2000-09,Exchange Rates (NIS),GBP / ILS,5.786
+2000-08,Rates & Inflation (%),BOI Policy Rate (%),8.9
+2000-08,Rates & Inflation (%),Headline CPI (YoY %),1.0
+2000-08,Rates & Inflation (%),Real Policy Rate (%),7.9
+2000-08,Rates & Inflation (%),Food CPI (YoY %),3.0
+2000-08,Rates & Inflation (%),Housing CPI (YoY %),-4.2
+2000-08,Rates & Inflation (%),Rent CPI (YoY %),-3.1
+2000-08,Rates & Inflation (%),Dwelling Prices (YoY %),-6.6
+2000-08,Exchange Rates (NIS),USD / ILS,4.048
+2000-08,Exchange Rates (NIS),EUR / ILS,3.662
+2000-08,Exchange Rates (NIS),GBP / ILS,6.027
+2000-07,Rates & Inflation (%),BOI Policy Rate (%),9.1
+2000-07,Rates & Inflation (%),Headline CPI (YoY %),2.1
+2000-07,Rates & Inflation (%),Real Policy Rate (%),7.0
+2000-07,Rates & Inflation (%),Food CPI (YoY %),3.0
+2000-07,Rates & Inflation (%),Housing CPI (YoY %),-1.7
+2000-07,Rates & Inflation (%),Rent CPI (YoY %),-0.9
+2000-07,Rates & Inflation (%),Dwelling Prices (YoY %),-4.2
+2000-07,Exchange Rates (NIS),USD / ILS,4.09
+2000-07,Exchange Rates (NIS),EUR / ILS,3.845
+2000-07,Exchange Rates (NIS),GBP / ILS,6.169
+2000-06,Rates & Inflation (%),BOI Policy Rate (%),9.3
+2000-06,Rates & Inflation (%),Headline CPI (YoY %),2.1
+2000-06,Rates & Inflation (%),Real Policy Rate (%),7.2
+2000-06,Rates & Inflation (%),Food CPI (YoY %),2.6
+2000-06,Rates & Inflation (%),Housing CPI (YoY %),0.3
+2000-06,Rates & Inflation (%),Rent CPI (YoY %),0.5
+2000-06,Rates & Inflation (%),Dwelling Prices (YoY %),-2.4
+2000-06,Exchange Rates (NIS),USD / ILS,4.107
+2000-06,Exchange Rates (NIS),EUR / ILS,3.895
+2000-06,Exchange Rates (NIS),GBP / ILS,6.195
+2000-05,Rates & Inflation (%),BOI Policy Rate (%),9.3
+2000-05,Rates & Inflation (%),Headline CPI (YoY %),2.1
+2000-05,Rates & Inflation (%),Real Policy Rate (%),7.2
+2000-05,Rates & Inflation (%),Food CPI (YoY %),2.4
+2000-05,Rates & Inflation (%),Housing CPI (YoY %),0.6
+2000-05,Rates & Inflation (%),Rent CPI (YoY %),-0.1
+2000-05,Rates & Inflation (%),Dwelling Prices (YoY %),-2.2
+2000-05,Exchange Rates (NIS),USD / ILS,4.146
+2000-05,Exchange Rates (NIS),EUR / ILS,3.752
+2000-05,Exchange Rates (NIS),GBP / ILS,6.245
+2000-04,Rates & Inflation (%),BOI Policy Rate (%),9.3
+2000-04,Rates & Inflation (%),Headline CPI (YoY %),1.7
+2000-04,Rates & Inflation (%),Real Policy Rate (%),7.6
+2000-04,Rates & Inflation (%),Food CPI (YoY %),1.5
+2000-04,Rates & Inflation (%),Housing CPI (YoY %),-0.4
+2000-04,Rates & Inflation (%),Rent CPI (YoY %),-0.9
+2000-04,Rates & Inflation (%),Dwelling Prices (YoY %),-2.8
+2000-04,Exchange Rates (NIS),USD / ILS,4.04
+2000-04,Exchange Rates (NIS),EUR / ILS,3.841
+2000-04,Exchange Rates (NIS),GBP / ILS,6.402
+2000-03,Rates & Inflation (%),BOI Policy Rate (%),9.6
+2000-03,Rates & Inflation (%),Headline CPI (YoY %),1.5
+2000-03,Rates & Inflation (%),Real Policy Rate (%),8.1
+2000-03,Rates & Inflation (%),Food CPI (YoY %),2.2
+2000-03,Rates & Inflation (%),Housing CPI (YoY %),-0.6
+2000-03,Rates & Inflation (%),Rent CPI (YoY %),-0.9
+2000-03,Rates & Inflation (%),Dwelling Prices (YoY %),-3.7
+2000-03,Exchange Rates (NIS),USD / ILS,4.004
+2000-03,Exchange Rates (NIS),EUR / ILS,3.863
+2000-03,Exchange Rates (NIS),GBP / ILS,6.329
+2000-02,Rates & Inflation (%),BOI Policy Rate (%),9.9
+2000-02,Rates & Inflation (%),Headline CPI (YoY %),1.6
+2000-02,Rates & Inflation (%),Real Policy Rate (%),8.3
+2000-02,Rates & Inflation (%),Food CPI (YoY %),2.2
+2000-02,Rates & Inflation (%),Housing CPI (YoY %),0.7
+2000-02,Rates & Inflation (%),Rent CPI (YoY %),0.1
+2000-02,Rates & Inflation (%),Dwelling Prices (YoY %),-4.7
+2000-02,Exchange Rates (NIS),USD / ILS,4.054
+2000-02,Exchange Rates (NIS),EUR / ILS,3.991
+2000-02,Exchange Rates (NIS),GBP / ILS,6.487
+2000-01,Rates & Inflation (%),BOI Policy Rate (%),10.3
+2000-01,Rates & Inflation (%),Headline CPI (YoY %),1.3
+2000-01,Rates & Inflation (%),Real Policy Rate (%),9.0
+2000-01,Rates & Inflation (%),Food CPI (YoY %),2.7
+2000-01,Rates & Inflation (%),Housing CPI (YoY %),-0.3
+2000-01,Rates & Inflation (%),Rent CPI (YoY %),0.4
+2000-01,Rates & Inflation (%),Dwelling Prices (YoY %),-4.3
+2000-01,Exchange Rates (NIS),USD / ILS,4.105
+2000-01,Exchange Rates (NIS),EUR / ILS,4.165
+2000-01,Exchange Rates (NIS),GBP / ILS,6.733

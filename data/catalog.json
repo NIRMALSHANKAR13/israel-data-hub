@@ -2981,6 +2981,40 @@
           "he": "מרווח רוב קואליציוני (מול 61)"
         }
       ]
+    },
+    {
+      "id": "lab_macro_real_rate_monthly",
+      "axis": "MONTH",
+      "domain": "economy",
+      "span": "2000-01–2026-12",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_macro_real_rate_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_macro_real_rate_monthly_he.csv",
+      "title_en": "Real Policy Rate & Housing-CPI Spread (Monthly)",
+      "title_he": "ריבית ריאלית ופער מחירי דירות מול אינפלציה (חודשי)",
+      "source_en": "Bank of Israel & CBS",
+      "source_he": "בנק ישראל והלמ\"ס",
+      "series": [
+        {
+          "col": 1,
+          "en": "BOI Policy Rate (%)",
+          "he": "ריבית בנק ישראל (%)"
+        },
+        {
+          "col": 2,
+          "en": "Headline CPI (YoY %)",
+          "he": "אינפלציה שנתית (%)"
+        },
+        {
+          "col": 3,
+          "en": "Real Policy Rate (%)",
+          "he": "ריבית ריאלית (%)"
+        },
+        {
+          "col": 4,
+          "en": "Dwelling Prices vs. CPI Spread (pp)",
+          "he": "פער מחירי דירות מול אינפלציה (נ\"א)"
+        }
+      ]
     }
   ]
 }

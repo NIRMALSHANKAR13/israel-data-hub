@@ -28,6 +28,7 @@ SCOPES = {
         ('scripts/build_society_cbs_batch2.py', 240),
         ('scripts/patch_society_cbs.py', 180),
         ('scripts/build_wave3a.py', 240),
+        ('scripts/build_macro_monitor.py', 120),
     ],
     'polity': [
         ('scripts/build_polity_api.py', 240),

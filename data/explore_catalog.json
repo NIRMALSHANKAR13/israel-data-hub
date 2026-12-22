@@ -290,6 +290,30 @@
       "unit_he": "%",
       "default_top_n": 0,
       "chronological_asc": false
+    },
+    {
+      "id": "explore_macro_monthly",
+      "title_en": "Monthly Macro & Monetary Monitor",
+      "title_he": "מוניטור מקרו ומוניטרי חודשי",
+      "subtitle_en": "Track Bank of Israel policy rates, real interest rates, CPI inflation components, dwelling prices, and major ILS exchange rates month by month.",
+      "subtitle_he": "מעקב חודשי אחר ריבית בנק ישראל, ריבית ריאלית, רכיבי האינפלציה, מחירי הדירות ושערי החליפין המרכזיים.",
+      "span": "2000–2026",
+      "source_en": "Bank of Israel (SDMX) & Central Bureau of Statistics (CBS)",
+      "source_he": "בנק ישראל (SDMX) והלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_macro_monthly_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_macro_monthly_he.csv",
+      "time_col": 0,
+      "filter_col": 1,
+      "category_col": 2,
+      "value_cols": [
+        3
+      ],
+      "unit_prefix_en": "",
+      "unit_en": "",
+      "unit_prefix_he": "",
+      "unit_he": "",
+      "default_top_n": 0,
+      "chronological_asc": false
     }
   ]
 }
