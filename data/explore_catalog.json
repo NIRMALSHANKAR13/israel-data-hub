@@ -266,7 +266,7 @@
       "title_he": "אטלס מחוזות ישראל: איכות חיים ורווחה",
       "subtitle_en": "Interactive district choropleth comparing employment, housing burden, healthcare trust, life satisfaction, and safety across Israel's districts.",
       "subtitle_he": "מפת מחוזות אינטראקטיבית המשווה תעסוקה, עומס דיור, אמון בבריאות, שביעות רצון מהחיים וביטחון אישי.",
-      "span": "6 Districts",
+      "span": "7 Regions",
       "source_en": "Central Bureau of Statistics (CBS) & geoBoundaries (CC BY 4.0)",
       "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס) ו-geoBoundaries",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_districts_wellbeing_en.csv",
