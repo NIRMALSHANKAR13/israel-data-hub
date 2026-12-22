@@ -1,4 +1,4 @@
-/* Israel Data Hub: Quantitative Studio Companion UI (v2.2.0 — Cite, Deep-Links, Presets, Residuals) */
+/* Israel Data Hub: Quantitative Studio Companion UI (v2.3.0 — Plain KPI Labels, Glossary Guide & Axis Polish) */
 (function () {
   'use strict';
 
@@ -20,6 +20,8 @@
       cardTags: ['OLS & VIF', 'Lag CCF', 'Gini & HHI', 'LaTeX / CSV'],
       cardCta: 'Open Quant Studio →',
       back: '← Back to Chooser',
+      guide: '? Guide & Glossary',
+      guideTitle: 'Quantitative Studio Guide & Metric Dictionary',
       subtabs: {
         ts: 'Time-Series Diagnostics',
         biv: 'Bivariate & Lag OLS',
@@ -64,6 +66,8 @@
       cardTags: ['OLS ו-VIF', 'מתאם פיגור', 'ג׳יני ו-HHI', 'LaTeX / CSV'],
       cardCta: '← כניסה למעבדה הכמותית',
       back: 'חזרה לבחירה →',
+      guide: '? מדריך ומילון מונחים',
+      guideTitle: 'מדריך הסטודיו הכמותי ומילון מדדים',
       subtabs: {
         ts: 'אבחון סדרות עתיות',
         biv: 'רגרסיה ומתאם פיגור',
@@ -112,7 +116,21 @@
       .idh-pane-quant .idh-q-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 14px; }
       .idh-pane-quant .idh-q-preset-label { font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.72; margin-inline-end: 4px; }
       .idh-pane-quant .idh-q-preset-btn { font-size: 12px; padding: 4px 10px; border-radius: 999px; }
-      .idh-pane-quant .idh-q-back-pill { margin-inline-start: auto; white-space: nowrap; }
+      .idh-pane-quant .idh-q-actions-end { margin-inline-start: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+      .idh-pane-quant .idh-q-back-pill, .idh-pane-quant .idh-q-guide-btn { white-space: nowrap; }
+      .idh-pane-quant .idh-q-kpi-label { text-transform: none !important; letter-spacing: 0.01em; display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+      .idh-pane-quant .idh-q-kpi-tip { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%; border: 1px solid currentColor; font-size: 10px; line-height: 1; opacity: 0.55; cursor: help; flex-shrink: 0; }
+      .idh-pane-quant .idh-q-kpi-tip:hover { opacity: 1; }
+      .idh-q-guide-card { max-width: 760px; max-height: 84vh; overflow-y: auto; }
+      .idh-q-guide-sec { margin-bottom: 16px; }
+      .idh-q-guide-sec h4 { margin: 0 0 8px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.78; }
+      .idh-q-guide-tool { padding: 11px 13px; border-radius: 8px; border: 1px solid rgba(128,128,128,0.24); margin-bottom: 8px; font-size: 13px; line-height: 1.5; }
+      .idh-q-guide-tool.is-current { border-inline-start: 3px solid #7A1C2E; }
+      .idh-q-guide-tool strong { display: block; margin-bottom: 3px; font-size: 13.5px; }
+      .idh-q-guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 9px; }
+      .idh-q-gloss-item { padding: 9px 11px; border-radius: 7px; border: 1px solid rgba(128,128,128,0.2); font-size: 12.5px; line-height: 1.46; }
+      .idh-q-gloss-item b { display: block; margin-bottom: 2px; font-size: 12.8px; }
+      .idh-q-gloss-rule { display: block; margin-top: 4px; opacity: 0.82; font-size: 11.8px; }
       .idh-pane-quant .idh-q-chart { width: 100%; height: 390px; display: none; }
       .idh-pane-quant .idh-q-chart.is-ready { display: block; }
       .idh-pane-quant .idh-lab-footer.is-empty { display: none; }
@@ -124,7 +142,7 @@
       .idh-q-cite-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; font-size: 12px; font-weight: 600; opacity: 0.82; }
       .idh-q-cite-pre { margin: 0; padding: 10px 12px; border-radius: 6px; font-size: 12.5px; line-height: 1.48; white-space: pre-wrap; word-break: break-word; border: 1px solid rgba(128,128,128,0.22); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
       @media (max-width: 680px) {
-        .idh-pane-quant .idh-q-back-pill { margin-inline-start: 0; }
+        .idh-pane-quant .idh-q-actions-end { margin-inline-start: 0; }
         .idh-pane-quant .idh-q-chart { height: 320px; }
       }
     `;
@@ -437,7 +455,14 @@
     const out = [];
     const yr = (st.cmpCat?.datasets || []).filter(d => d.axis === 'YEAR' && d.series && d.series.length);
     const findYr = (re, excludeIds = []) => yr.find(d => !excludeIds.includes(d.id) && re.test(`${d.id} ${d.title_en || ''}`));
-    const firstCol = d => d?.series?.[0]?.col ?? 1;
+    const firstCol = (d, re) => {
+      if (!d?.series?.length) return 1;
+      if (re) {
+        const hit = d.series.find(s => re.test(`${s.en || ''} ${s.he || ''}`));
+        if (hit) return hit.col;
+      }
+      return d.series[0].col;
+    };
 
     const aliyah = findYr(/aliyah|immigra/i);
     const fiscal = findYr(/fiscal|deficit|budget|debt/i, aliyah ? [aliyah.id] : []);
@@ -456,7 +481,7 @@
       out.push({
         en: inflation ? 'Fiscal Balance vs. Inflation' : 'Fiscal Balance vs. GDP',
         he: inflation ? 'מאזן פיסקלי מול אינפלציה' : 'מאזן פיסקלי מול תמ״ג',
-        apply: () => { st.sub = 'biv'; st.axis = 'YEAR'; st.biv = { dsX: fiscal.id, colX: firstCol(fiscal), dsY: yDs.id, colY: firstCol(yDs), view: 'scatter' }; }
+        apply: () => { st.sub = 'biv'; st.axis = 'YEAR'; st.biv = { dsX: fiscal.id, colX: firstCol(fiscal, /balance|deficit/i), dsY: yDs.id, colY: firstCol(yDs), view: 'scatter' }; }
       });
     }
     if (aliyah && (labor || gdp || inflation)) {
@@ -498,6 +523,105 @@
     u.presetsEl.innerHTML =
       `<span class="idh-q-preset-label">${esc(T[st.lang].presetsLabel)}</span>` +
       presets.map((pr, i) => `<button type="button" class="idh-lab-btn idh-q-preset-btn" data-qpreset="${i}">${esc(st.lang === 'he' ? pr.he : pr.en)}</button>`).join('');
+  }
+
+  const GUIDE = {
+    en: {
+      toolsHeading: 'What Each Workspace Tool Does',
+      glossHeading: 'Metric Dictionary & Reading Rules',
+      activeTag: 'Active Tab',
+      tools: [
+        { k: 'ts', title: '1. Time-Series Diagnostics', body: 'Inspect a single indicator over time: compute summary statistics, apply transforms (YoY %, moving averages, Z-scores, base-100 index, natural log), flag extreme outliers (|Z| ≥ 2), and fit a linear OLS time trend.' },
+        { k: 'biv', title: '2. Bivariate & Lag OLS', body: 'Test whether two series on the same axis move together. Estimates a straight-line OLS regression with a 95% confidence band, plus a Lag Cross-Correlation (CCF) bar chart to see whether X leads or lags Y.' },
+        { k: 'ols', title: '3. Multiple OLS (VIF)', body: 'Model one outcome (Y) using up to 5 predictors (X) simultaneously to isolate partial effects. Reports standardized betas (comparing effect sizes on different scales), VIF multicollinearity checks, and a Residuals vs. Fitted diagnostic plot.' },
+        { k: 'cs', title: '4. Cross-Section & Concentration', body: 'Measure how evenly or unevenly a quantity is distributed across entities (localities, sectors, trade partners, or Knesset lists) in a single snapshot using Gini, HHI, Top-3/Top-5 shares, Lorenz curves, and histograms.' }
+      ],
+      gloss: [
+        { term: 'Observations (n / df)', def: 'Number of complete data points analyzed (n) and degrees of freedom (df) left after estimating model parameters.', rule: 'Rule: Very small samples (n < 15) have wide confidence intervals.' },
+        { term: 'Linear Correlation (r)', def: 'Pearson correlation measuring the strength and direction of a straight-line relationship between −1 and +1.', rule: 'Rule: |r| < 0.3 weak, 0.3–0.6 moderate, > 0.6 strong. Always check p-value.' },
+        { term: 'Rank Correlation (ρ)', def: 'Spearman rank-order correlation. Captures monotonic relationships even if curved or skewed by extreme outliers.', rule: 'Rule: If r and ρ diverge sharply, a few extreme observations are driving r.' },
+        { term: 'Variance Explained (R² / Adj. R²)', def: 'Share of Y’s variation explained by the model (0 to 1). Adjusted R² penalizes adding extra predictors that do not improve fit.', rule: 'Rule: Use Adjusted R² when comparing Multiple OLS models with different predictor counts.' },
+        { term: 'p-value & Stars (*, **, ***)', def: 'Probability of seeing an effect this large by chance if the true effect were zero.', rule: 'Rule: * p < 0.05, ** p < 0.01, *** p < 0.001. Statistical significance ≠ causation.' },
+        { term: 'Avg. Error (RMSE)', def: 'Root Mean Squared Error—typical size of the model’s prediction error in the original units of Y.', rule: 'Rule: Lower RMSE means tighter predictions; compare across models of the same Y.' },
+        { term: 'Autocorrelation (Durbin-Watson)', def: 'Tests whether consecutive regression residuals correlate with each other over time (0 to 4 scale).', rule: 'Rule: ≈ 2.0 is ideal; < 1.5 suggests positive serial correlation (try First Difference or YoY %).' },
+        { term: 'Overall Model Test (F-stat)', def: 'Tests whether all predictors in Multiple OLS jointly explain Y better than a flat average.', rule: 'Rule: A significant F-stat (p < 0.05) indicates the overall model has explanatory power.' },
+        { term: 'Model Fit Penalty (AIC / BIC)', def: 'Akaike and Bayesian Information Criteria balancing goodness-of-fit against model complexity.', rule: 'Rule: Lower is better when comparing competing models estimated on the exact same n.' },
+        { term: 'Multicollinearity (VIF)', def: 'Variance Inflation Factor measuring how strongly a predictor X is already explained by the other X variables.', rule: 'Rule: VIF = 1 none; 1–5 acceptable; > 5 (highlighted) signals overlapping predictors.' },
+        { term: 'Inequality (Gini, 0–1)', def: 'Summary of the Lorenz curve showing how unequally a total is shared across entities.', rule: 'Rule: 0 = perfect equality across all entities; 1 = one entity holds 100%.' },
+        { term: 'Concentration (HHI, 0–10,000)', def: 'Herfindahl-Hirschman Index: sum of squared percentage shares, plus Effective N (1 / HHI share).', rule: 'Rule: < 1,500 unconcentrated; 1,500–2,500 moderate; > 2,500 highly concentrated.' }
+      ]
+    },
+    he: {
+      toolsHeading: 'מה עושה כל כלי בסטודיו',
+      glossHeading: 'מילון מדדים וכללי אצבע לקריאה',
+      activeTag: 'לשונית פעילה',
+      tools: [
+        { k: 'ts', title: '1. אבחון סדרות עתיות', body: 'ניתוח מדד בודד לאורך זמן: סטטיסטיקה תיאורית, טרנספורמציות (שינוי שנתי, ממוצע נע, ציון תקן Z, בסיס 100, לוגריתם), זיהוי חריגים (|Z| ≥ 2) וקו מגמה ליניארי.' },
+        { k: 'biv', title: '2. רגרסיה ומתאם פיגור', body: 'בדיקת קשר בין שני מדדים על אותו ציר. מחשב רגרסיית OLS עם רווח סמך 95% וגרף מתאם פיגור (CCF) לבדיקה האם X מקדים או מפגר אחרי Y.' },
+        { k: 'ols', title: '3. רגרסיה מרובה (VIF)', body: 'מידול משתנה תלוי (Y) באמצעות עד 5 משתנים מסבירים (X) בו-זמנית. מציג מקדמי בטא מתוקננים, בדיקת מולטיקולינאריות (VIF) וגרף שאריות מול חזוי.' },
+        { k: 'cs', title: '4. חתך רוחב וריכוזיות', body: 'מדידת פיזור ואי-שוויון בין ישויות (יישובים, ענפים, שותפות סחר או רשימות לכנסת) בנקודת זמן אחת באמצעות ג׳יני, HHI, נתח שלושת/חמשת המובילים ועקומת לורנץ.' }
+      ],
+      gloss: [
+        { term: 'תצפיות (n / df)', def: 'מספר התצפיות המלאות בניתוח (n) ודרגות החופש (df) שנותרו לאחר אמידת הפרמטרים.', rule: 'כלל אצבע: במדגמים קטנים (n < 15) רווחי הסמך רחבים.' },
+        { term: 'מתאם ליניארי (Pearson r)', def: 'מודד עוצמה וכיוון של קשר קווי בין שני משתנים בטווח ‎−1 עד ‎+1.', rule: 'כלל אצבע: |r| מתחת ל-0.3 חלש, 0.3–0.6 בינוני, מעל 0.6 חזק.' },
+        { term: 'מתאם דרגות (Spearman ρ)', def: 'מתאם המבוסס על דירוג הערכים. עמיד יותר לתצפיות קיצון ולקשרים לא-ליניאריים.', rule: 'כלל אצבע: פער חד בין r ל-ρ מרמז שחריגים מושכים את המתאם.' },
+        { term: 'שונות מוסברת (R² / Adj. R²)', def: 'שיעור השונות ב-Y שמוסבר על ידי המודל (0 עד 1). R² מתואם מקזז תוספת משתנים לא תורמים.', rule: 'כלל אצבע: השוו בין מודלים מרובי משתנים לפי R² מתואם.' },
+        { term: 'מובהקות (p-value וכוכביות)', def: 'ההסתברות לקבל אפקט בעוצמה כזו במקרה אם האפקט האמיתי היה אפס.', rule: 'כלל אצבע: * p < 0.05, ** p < 0.01, *** p < 0.001. מתאם אינו סיבתיות.' },
+        { term: 'שגיאת חיזוי ממוצעת (RMSE)', def: 'שורש ממוצע ריבועי השגיאות—גודל הטעות האופיינית ביחידות המקוריות של Y.', rule: 'כלל אצבע: ערך נמוך יותר מעיד על דיוק חיזוי טוב יותר.' },
+        { term: 'מתאם עצמי (Durbin-Watson)', def: 'בודק אם שאריות עוקבות בזמן מתואמות זו עם זו (סולם 0 עד 4).', rule: 'כלל אצבע: סביב 2.0 תקין; מתחת ל-1.5 מצביע על מתאם עצמי חיובי.' },
+        { term: 'מבחן מודל כולל (F-stat)', def: 'בודק האם כל המשתנים המסבירים יחד מסבירים את Y טוב יותר מממוצע קבוע.', rule: 'כלל אצבע: ערך p < 0.05 מעיד שלמודל הכולל יש כוח הסבר.' },
+        { term: 'קריטריוני מידע (AIC / BIC)', def: 'מדדים המאזנים בין טיב ההתאמה למורכבות המודל.', rule: 'כלל אצבע: נמוך יותר = טוב יותר (בהשוואה על אותו מדגם n).' },
+        { term: 'מולטיקולינאריות (VIF)', def: 'מודד עד כמה משתנה מסביר חופף למשתנים המסבירים האחרים במודל.', rule: 'כלל אצבע: עד 5 תקין; מעל 5 (מסומן) מעיד על חפיפה גבוהה.' },
+        { term: 'אי-שוויון (Gini, 0–1)', def: 'סיכום עקומת לורנץ למדידת אי-שוויון בחלוקת סך כלשהו בין ישויות.', rule: 'כלל אצבע: 0 = שוויון מלא; 1 = ריכוז מלא אצל ישות אחת.' },
+        { term: 'ריכוזיות (HHI, 0–10,000)', def: 'מדד הרפינדל-הירשמן (סכום ריבועי הנתחים באחוזים) ומספר ישויות אפקטיבי.', rule: 'כלל אצבע: מתחת ל-1,500 מבוזר; 1,500–2,500 בינוני; מעל 2,500 ריכוזי מאוד.' }
+      ]
+    }
+  };
+
+  function openGuideModal(root, st) {
+    document.querySelectorAll('.idh-q-cite-modal').forEach(m => m.remove());
+    const th = getTheme(root);
+    const g = GUIDE[st.lang] || GUIDE.en;
+    const t = T[st.lang];
+    const cardBg = th.isDark ? '#1a2027' : '#ffffff';
+    const boxBg = th.isDark ? '#11161c' : '#f7f8fa';
+    const sortedTools = [...g.tools].sort((a, b) => (a.k === st.sub ? -1 : b.k === st.sub ? 1 : 0));
+
+    const modal = document.createElement('div');
+    modal.className = 'idh-q-cite-modal';
+    modal.innerHTML = `
+      <div class="idh-q-cite-card idh-q-guide-card" dir="${isRtl(root) ? 'rtl' : 'ltr'}" style="background:${cardBg};color:${th.text}">
+        <div class="idh-q-cite-head">
+          <span>${esc(t.guideTitle)}</span>
+          <button type="button" class="idh-lab-btn idh-q-cite-close">${esc(t.btn.close)}</button>
+        </div>
+        <div class="idh-q-guide-sec">
+          <h4>${esc(g.toolsHeading)}</h4>
+          ${sortedTools.map(item => `
+            <div class="idh-q-guide-tool${item.k === st.sub ? ' is-current' : ''}" style="background:${boxBg}">
+              <strong>${esc(item.title)}${item.k === st.sub ? ` <span style="font-size:11px;font-weight:600;color:#7A1C2E;margin-inline-start:6px;">(${esc(g.activeTag)})</span>` : ''}</strong>
+              <span>${esc(item.body)}</span>
+            </div>
+          `).join('')}
+        </div>
+        <div class="idh-q-guide-sec">
+          <h4>${esc(g.glossHeading)}</h4>
+          <div class="idh-q-guide-grid">
+            ${g.gloss.map(item => `
+              <div class="idh-q-gloss-item" style="background:${boxBg}">
+                <b>${esc(item.term)}</b>
+                <span>${esc(item.def)}</span>
+                <span class="idh-q-gloss-rule">${esc(item.rule)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      </div>
+    `;
+    modal.addEventListener('click', e => {
+      if (e.target === modal || e.target.closest('.idh-q-cite-close')) modal.remove();
+    });
+    document.body.appendChild(modal);
   }
 
   function getState(root) {
@@ -710,7 +834,7 @@
   }
 
   function setKPIs(u, items) {
-    u.kpiEl.innerHTML = items.map(it => `<div class="idh-q-kpi"><div class="idh-q-kpi-label">${esc(it.label)}</div><div class="idh-q-kpi-val">${esc(it.val)}</div>${it.sub ? `<div class="idh-q-kpi-sub">${esc(it.sub)}</div>` : ''}</div>`).join('');
+    u.kpiEl.innerHTML = items.map(it => `<div class="idh-q-kpi"${it.tip ? ` title="${esc(it.tip)}"` : ''}><div class="idh-q-kpi-label"><span>${esc(it.label)}</span>${it.tip ? `<span class="idh-q-kpi-tip" title="${esc(it.tip)}" aria-label="${esc(it.tip)}">?</span>` : ''}</div><div class="idh-q-kpi-val">${esc(it.val)}</div>${it.sub ? `<div class="idh-q-kpi-sub">${esc(it.sub)}</div>` : ''}</div>`).join('');
   }
 
   function setTable(st, u, title, headers, rows) {
@@ -732,7 +856,7 @@
     const u = uiParts(ensurePane(root));
     u.subtabsEl.innerHTML =
       ['ts', 'biv', 'ols', 'cs'].map(k => `<button type="button" class="idh-lab-btn${st.sub === k ? ' is-active' : ''}" data-qsub="${k}">${esc(t.subtabs[k])}</button>`).join('') +
-      `<button type="button" class="idh-lab-btn idh-q-back-pill">${esc(t.back)}</button>`;
+      `<span class="idh-q-actions-end"><button type="button" class="idh-lab-btn idh-q-guide-btn">${esc(t.guide)}</button><button type="button" class="idh-lab-btn idh-q-back-pill">${esc(t.back)}</button></span>`;
     const b = t.btn;
     u.citeBtn.textContent = b.cite;
     u.linkBtn.textContent = b.link;
@@ -848,13 +972,14 @@
     u.statusEl.style.display = 'none';
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Source: ') + (st.lang === 'he' ? ds.source_he : ds.source_en);
     const trSlope = d.trend && !d.trend.error ? `${d.trend.slope >= 0 ? '+' : ''}${fmt(d.trend.slope, 3)}/per (p=${fmtP(d.trend.pSlope)})` : '—';
+    const isHe = st.lang === 'he';
     setKPIs(u, [
-      { label: 'n', val: String(d.n), sub: `${d.first.label} → ${d.last.label}` },
-      { label: st.lang === 'he' ? 'ממוצע / חציון' : 'Mean / Median', val: `${fmt(d.mean)} / ${fmt(d.median)}` },
-      { label: st.lang === 'he' ? 'סטיית תקן / IQR' : 'SD / IQR', val: `${fmt(d.sd)} / ${fmt(d.iqr)}` },
-      { label: st.lang === 'he' ? 'מינ׳ / מקס׳' : 'Min / Max', val: `${fmt(d.min)} / ${fmt(d.max)}`, sub: `${d.minLabel} | ${d.maxLabel}` },
-      { label: st.lang === 'he' ? 'צידוד (Skew)' : 'Skewness', val: fmt(d.skewness, 2), sub: d.outliers.length ? `|Z|≥2: ${d.outliers.length}` : 'No |Z|≥2 outliers' },
-      { label: st.lang === 'he' ? 'מגמה ליניארית' : 'Linear Trend', val: trSlope }
+      { label: isHe ? 'תצפיות (n)' : 'Observations (n)', val: String(d.n), sub: `${d.first.label} → ${d.last.label}`, tip: isHe ? 'מספר התקופות המלאות בטווח' : 'Total non-missing periods in the series' },
+      { label: isHe ? 'ממוצע / חציון' : 'Mean / Median', val: `${fmt(d.mean)} / ${fmt(d.median)}`, tip: isHe ? 'ממוצע אריתמטי לעומת הערך האמצעי' : 'Arithmetic average vs. middle value (50th percentile)' },
+      { label: isHe ? 'פיזור (SD / IQR)' : 'Spread (SD / IQR)', val: `${fmt(d.sd)} / ${fmt(d.iqr)}`, tip: isHe ? 'סטיית תקן וטווח בין-רבעוני' : 'Standard deviation and interquartile range (Q3 − Q1)' },
+      { label: isHe ? 'טווח (מינ׳ / מקס׳)' : 'Range (Min / Max)', val: `${fmt(d.min)} / ${fmt(d.max)}`, sub: `${d.minLabel} | ${d.maxLabel}`, tip: isHe ? 'הערכים הנמוך והגבוה ביותר והתקופות שלהם' : 'Lowest and highest observed values with their periods' },
+      { label: isHe ? 'צידוד (Skewness)' : 'Asymmetry (Skew)', val: fmt(d.skewness, 2), sub: d.outliers.length ? `|Z|≥2: ${d.outliers.length}` : (isHe ? 'ללא חריגי |Z|≥2' : 'No |Z|≥2 outliers'), tip: isHe ? '0 = סימטרי; חיובי = זנב ימני ארוך' : '0 = symmetric; positive = right tail; negative = left tail' },
+      { label: isHe ? 'מגמה ליניארית (OLS)' : 'Linear Trend (OLS)', val: trSlope, tip: isHe ? 'שינוי ממוצע לתקופה ורמת מובהקות p' : 'Average change per period from a linear trend fit and its p-value' }
     ]);
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
     if (ch) {
@@ -892,13 +1017,14 @@
     const srcs = [...new Set([st.lang === 'he' ? dsX?.source_he : dsX?.source_en, st.lang === 'he' ? dsY?.source_he : dsY?.source_en].filter(Boolean))];
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Sources: ') + srcs.join(' · ');
     u.eqEl.innerHTML = `<strong>OLS:</strong> Y = ${fmt(res.intercept, 3)} ${res.slope >= 0 ? '+' : '−'} ${fmt(Math.abs(res.slope), 4)}·X &nbsp;|&nbsp; 95% CI: [${fmt(res.ciLo, 4)}, ${fmt(res.ciHi, 4)}] &nbsp;|&nbsp; <strong>t</strong> = ${fmt(res.tSlope, 2)}, <strong>p</strong> = ${fmtP(res.pSlope)} <span class="idh-q-sig">${M.sigStars(res.pSlope)}</span>`;
+    const isHe = st.lang === 'he';
     setKPIs(u, [
-      { label: 'n (df)', val: `${res.n} (${res.df})` },
-      { label: 'Pearson r', val: `${res.r >= 0 ? '+' : ''}${fmt(res.r, 3)}`, sub: `p = ${fmtP(res.pSlope)} ${M.sigStars(res.pSlope)}` },
-      { label: 'Spearman ρ', val: `${res.spearmanRho >= 0 ? '+' : ''}${fmt(res.spearmanRho, 3)}`, sub: `p = ${fmtP(res.pSpear)}` },
-      { label: 'R² / Adj R²', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}` },
-      { label: 'RMSE', val: fmt(res.rmse, 3) },
-      { label: 'Durbin-Watson', val: fmt(res.durbinWatson, 2) }
+      { label: isHe ? 'תצפיות (n / df)' : 'Observations (n / df)', val: `${res.n} (${res.df})`, tip: isHe ? 'מספר התצפיות החופפות ודרגות החופש' : 'Overlapping observations (n) and residual degrees of freedom (df)' },
+      { label: isHe ? 'מתאם ליניארי (r)' : 'Linear Correlation (r)', val: `${res.r >= 0 ? '+' : ''}${fmt(res.r, 3)}`, sub: `p = ${fmtP(res.pSlope)} ${M.sigStars(res.pSlope)}`, tip: isHe ? 'מתאם פירסון (‎−1 עד ‎+1) ומובהקות p' : 'Pearson r (−1 to +1): strength and direction of a linear relationship' },
+      { label: isHe ? 'מתאם דרגות (ρ)' : 'Rank Correlation (ρ)', val: `${res.spearmanRho >= 0 ? '+' : ''}${fmt(res.spearmanRho, 3)}`, sub: `p = ${fmtP(res.pSpear)}`, tip: isHe ? 'מתאם ספירמן לפי דירוג — עמיד לחריגים' : 'Spearman ρ: rank-based correlation robust to outliers and curves' },
+      { label: isHe ? 'שונות מוסברת (R²)' : 'Variance Explained (R² / Adj. R²)', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות ב-Y שמוסבר על ידי X (0 עד 1)' : 'Share of Y variance explained by X (0 to 1); Adjusted R² penalizes complexity' },
+      { label: isHe ? 'שגיאת חיזוי (RMSE)' : 'Avg. Error (RMSE)', val: fmt(res.rmse, 3), tip: isHe ? 'שגיאת חיזוי אופיינית ביחידות Y' : 'Root Mean Squared Error: typical prediction error in units of Y' },
+      { label: isHe ? 'מתאם עצמי (DW)' : 'Autocorrelation (Durbin-Watson)', val: fmt(res.durbinWatson, 2), tip: isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Tests residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation' }
     ]);
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
     if (ch) {
@@ -907,7 +1033,7 @@
         const ccf = M.crossCorrelation(pairs, Math.max(2, maxLag));
         ch.setOption({ backgroundColor: 'transparent', animationDuration: 260, tooltip: { trigger: 'axis', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text } }, grid: { top: 24, left: 16, right: 20, bottom: 34, containLabel: true }, xAxis: { type: 'category', data: ccf.map(c => `Lag ${c.lag >= 0 ? '+' : ''}${c.lag}`), axisLabel: { color: th.muted } }, yAxis: { type: 'value', min: -1, max: 1, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, series: [{ type: 'bar', barMaxWidth: 30, data: ccf.map(c => ({ value: c.r !== null ? +c.r.toFixed(3) : 0, itemStyle: { color: (c.p !== null && c.p < 0.05) ? COLOR_B : COLOR_A } })) }] }, true);
       } else {
-        ch.setOption({ backgroundColor: 'transparent', animationDuration: 260, tooltip: { trigger: 'item', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text } }, grid: { top: 24, left: 16, right: 24, bottom: 42, containLabel: true }, xAxis: { type: 'value', scale: true, name: lblX, nameLocation: 'middle', nameGap: 28, nameTextStyle: { color: COLOR_A, fontSize: 11.5 }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, yAxis: { type: 'value', scale: true, name: lblY, nameTextStyle: { color: COLOR_B, fontSize: 11.5 }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, series: [{ name: 'Observed', type: 'scatter', symbolSize: pairs.length <= 28 ? 10 : 7, itemStyle: { color: COLOR_A, opacity: 0.85 }, data: pairs.map(p => ({ value: [p.x, p.y], name: p.label })) }, { name: 'OLS Fit', type: 'line', showSymbol: false, silent: true, lineStyle: { color: COLOR_B, width: 2.2 }, data: res.band.map(b => [b.x, +b.yhat.toFixed(4)]) }, { name: '95% CI Upper', type: 'line', showSymbol: false, silent: true, lineStyle: { color: COLOR_B, width: 1, type: 'dashed', opacity: 0.55 }, data: res.band.map(b => [b.x, +b.hi.toFixed(4)]) }, { name: '95% CI Lower', type: 'line', showSymbol: false, silent: true, lineStyle: { color: COLOR_B, width: 1, type: 'dashed', opacity: 0.55 }, data: res.band.map(b => [b.x, +b.lo.toFixed(4)]) }] }, true);
+        ch.setOption({ backgroundColor: 'transparent', animationDuration: 260, tooltip: { trigger: 'item', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text } }, grid: { top: 40, left: 16, right: 24, bottom: 44, containLabel: true }, xAxis: { type: 'value', scale: true, name: lblX, nameLocation: 'middle', nameGap: 28, nameTextStyle: { color: COLOR_A, fontSize: 11.5 }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, yAxis: { type: 'value', scale: true, name: lblY, nameGap: 14, nameTextStyle: { color: COLOR_B, fontSize: 11.5, align: 'left' }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, series: [{ name: 'Observed', type: 'scatter', symbolSize: pairs.length <= 28 ? 10 : 7, itemStyle: { color: COLOR_A, opacity: 0.85 }, data: pairs.map(p => ({ value: [p.x, p.y], name: p.label })) }, { name: 'OLS Fit', type: 'line', showSymbol: false, silent: true, lineStyle: { color: COLOR_B, width: 2.2 }, data: res.band.map(b => [b.x, +b.yhat.toFixed(4)]) }, { name: '95% CI Upper', type: 'line', showSymbol: false, silent: true, lineStyle: { color: COLOR_B, width: 1, type: 'dashed', opacity: 0.55 }, data: res.band.map(b => [b.x, +b.hi.toFixed(4)]) }, { name: '95% CI Lower', type: 'line', showSymbol: false, silent: true, lineStyle: { color: COLOR_B, width: 1, type: 'dashed', opacity: 0.55 }, data: res.band.map(b => [b.x, +b.lo.toFixed(4)]) }] }, true);
       }
       resizeChart(root);
     }
@@ -936,12 +1062,13 @@
     const allIds = [st.ols.dsY, ...st.ols.xs.map(x => x.ds)];
     const srcs = [...new Set(allIds.map(id => { const d = getDs(st, id); return st.lang === 'he' ? d?.source_he : d?.source_en; }).filter(Boolean))];
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Sources: ') + srcs.join(' · ');
+    const isHe = st.lang === 'he';
     setKPIs(u, [
-      { label: 'n / k', val: `${res.n} / ${res.k}`, sub: `df = ${res.dfResid}` },
-      { label: 'R² / Adj R²', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}` },
-      { label: 'F-statistic', val: fmt(res.fStat, 2), sub: `p = ${fmtP(res.fP)} ${M.sigStars(res.fP)}` },
-      { label: 'AIC / BIC', val: `${fmt(res.aic, 1)} / ${fmt(res.bic, 1)}` },
-      { label: 'Durbin-Watson', val: fmt(res.durbinWatson, 2) }
+      { label: isHe ? 'תצפיות / מסבירים (n / k)' : 'Observations / Predictors (n / k)', val: `${res.n} / ${res.k}`, sub: `df = ${res.dfResid}`, tip: isHe ? 'מספר תצפיות מלאות (n), משתנים מסבירים (k) ודרגות חופש' : 'Complete observations (n), number of predictors (k), and residual df' },
+      { label: isHe ? 'שונות מוסברת (R² / Adj.)' : 'Variance Explained (R² / Adj. R²)', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות המוסברת; העדיפו R² מתואם להשוואת מודלים' : 'Share of Y variance explained; prefer Adjusted R² when adding predictors' },
+      { label: isHe ? 'מבחן מודל כולל (F-stat)' : 'Overall Model Test (F-stat)', val: fmt(res.fStat, 2), sub: `p = ${fmtP(res.fP)} ${M.sigStars(res.fP)}`, tip: isHe ? 'בודק אם כל המסבירים יחד מובהקים' : 'Tests whether all predictors jointly explain Y better than a flat mean' },
+      { label: isHe ? 'איזון התאמה (AIC / BIC)' : 'Model Fit Penalty (AIC / BIC)', val: `${fmt(res.aic, 1)} / ${fmt(res.bic, 1)}`, tip: isHe ? 'נמוך יותר עדיף בהשוואת מודלים על אותו מדגם' : 'Information criteria penalizing complexity; lower is better on the same n' },
+      { label: isHe ? 'מתאם עצמי (DW)' : 'Autocorrelation (Durbin-Watson)', val: fmt(res.durbinWatson, 2), tip: isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Checks residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation' }
     ]);
     const xLabels = st.ols.xs.map(x => seriesLabel(st, x.ds, x.col));
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
@@ -960,9 +1087,9 @@
             trigger: 'item', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text, fontSize: 12.5 },
             formatter: p => `<strong>${esc(p.data.name)}</strong><br/>Fitted (Ŷ): ${fmt(p.data.value[0], 3)}<br/>Residual (Y − Ŷ): ${fmt(p.data.value[1], 3)}`
           },
-          grid: { top: 28, left: 16, right: 24, bottom: 42, containLabel: true },
+          grid: { top: 40, left: 16, right: 24, bottom: 44, containLabel: true },
           xAxis: { type: 'value', scale: true, name: 'Fitted (Ŷ)', nameLocation: 'middle', nameGap: 28, nameTextStyle: { color: COLOR_A, fontSize: 11.5 }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } },
-          yAxis: { type: 'value', scale: true, name: 'Residual (Y − Ŷ)', nameTextStyle: { color: COLOR_B, fontSize: 11.5 }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } },
+          yAxis: { type: 'value', scale: true, name: 'Residual (Y − Ŷ)', nameGap: 14, nameTextStyle: { color: COLOR_B, fontSize: 11.5, align: 'left' }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } },
           series: [{
             name: 'Residuals', type: 'scatter', symbolSize: resids.length <= 28 ? 10 : 7,
             itemStyle: { color: COLOR_A, opacity: 0.85 },
@@ -1023,20 +1150,21 @@
     u.statusEl.style.display = 'none';
     u.eqEl.style.display = 'none';
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Source: ') + (st.lang === 'he' ? ds.source_he : ds.source_en);
+    const isHe = st.lang === 'he';
     setKPIs(u, [
-      { label: 'n', val: String(cs.n) },
-      { label: 'Mean / Median', val: `${fmt(cs.desc.mean)} / ${fmt(cs.desc.median)}` },
-      { label: 'Gini', val: fmt(cs.gini, 3) },
-      { label: 'HHI (0–10,000)', val: fmt(cs.hhi10k, 0), sub: cs.effectiveN ? `Eff. N = ${fmt(cs.effectiveN, 2)}` : '' },
-      { label: 'Top-3 / Top-5', val: cs.cr3 !== null ? `${fmt(cs.cr3, 1)}% / ${fmt(cs.cr5, 1)}%` : '—' },
-      { label: '80% Share Count', val: cs.pareto80 !== null ? `${cs.pareto80} of ${cs.n}` : '—' }
+      { label: isHe ? 'ישויות (n)' : 'Entities (n)', val: String(cs.n), tip: isHe ? 'מספר הישויות בחתך הנוכחי' : 'Total entities included in this cross-sectional slice' },
+      { label: isHe ? 'ממוצע / חציון' : 'Mean / Median', val: `${fmt(cs.desc.mean)} / ${fmt(cs.desc.median)}`, tip: isHe ? 'פער גדול ביניהם מעיד על פיזור מוטה' : 'Large gap between mean and median signals a skewed distribution' },
+      { label: isHe ? 'אי-שוויון (Gini)' : 'Inequality (Gini, 0–1)', val: fmt(cs.gini, 3), tip: isHe ? '0 = שוויון מלא; 1 = ריכוז מלא בישות אחת' : '0 = perfect equality across entities; 1 = one entity holds 100%' },
+      { label: isHe ? 'ריכוזיות (HHI)' : 'Concentration (HHI)', val: fmt(cs.hhi10k, 0), sub: cs.effectiveN ? `Eff. N = ${fmt(cs.effectiveN, 2)}` : '', tip: isHe ? 'מתחת ל-1,500 מבוזר; מעל 2,500 ריכוזי מאוד' : 'Herfindahl-Hirschman Index (0–10,000): <1,500 low, >2,500 highly concentrated' },
+      { label: isHe ? 'נתח מובילים (Top-3 / 5)' : 'Top-3 / Top-5 Share', val: cs.cr3 !== null ? `${fmt(cs.cr3, 1)}% / ${fmt(cs.cr5, 1)}%` : '—', tip: isHe ? 'הנתח המצטבר של 3 ו-5 הישויות הגדולות ביותר' : 'Combined percentage share held by the largest 3 and 5 entities' },
+      { label: isHe ? 'ישויות ל-80% (פארטו)' : '80% Share Count (Pareto)', val: cs.pareto80 !== null ? `${cs.pareto80} of ${cs.n}` : '—', tip: isHe ? 'כמה ישויות מובילות מרכיבות יחד 80% מהסך' : 'How many top-ranked entities account for 80% of the total' }
     ]);
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
     if (ch) {
       if (st.cs.view === 'hist' || !cs.lorenz.length) {
         ch.setOption({ backgroundColor: 'transparent', animationDuration: 260, tooltip: { trigger: 'axis', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text } }, grid: { top: 24, left: 16, right: 20, bottom: 42, containLabel: true }, xAxis: { type: 'category', data: cs.histogram.map(b => `${fmt(b.lo, 1)}–${fmt(b.hi, 1)}`), axisLabel: { color: th.muted, fontSize: 10, rotate: 30 } }, yAxis: { type: 'value', axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, series: [{ name: 'Count', type: 'bar', itemStyle: { color: COLOR_A, borderRadius: [3, 3, 0, 0] }, data: cs.histogram.map(b => b.count) }] }, true);
       } else {
-        ch.setOption({ backgroundColor: 'transparent', animationDuration: 260, tooltip: { trigger: 'axis', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text } }, legend: { top: 0, textStyle: { color: th.text } }, grid: { top: 36, left: 16, right: 24, bottom: 38, containLabel: true }, xAxis: { type: 'value', min: 0, max: 100, name: 'Cumulative Entities (%)', nameLocation: 'middle', nameGap: 24, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, yAxis: { type: 'value', min: 0, max: 100, name: 'Cumulative Share (%)', axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, series: [{ name: 'Equality Line', type: 'line', showSymbol: false, lineStyle: { type: 'dashed', color: th.muted, width: 1.5 }, data: [[0, 0], [100, 100]] }, { name: `Lorenz (Gini = ${fmt(cs.gini, 3)})`, type: 'line', showSymbol: false, lineStyle: { color: COLOR_B, width: 2.5 }, areaStyle: { color: 'rgba(122,28,46,0.12)' }, data: cs.lorenz.map(p => [+p.popPct.toFixed(2), +p.valPct.toFixed(2)]) }] }, true);
+        ch.setOption({ backgroundColor: 'transparent', animationDuration: 260, tooltip: { trigger: 'axis', confine: true, backgroundColor: th.tipBg, borderColor: th.border, textStyle: { color: th.text } }, legend: { top: 0, textStyle: { color: th.text } }, grid: { top: 52, left: 16, right: 24, bottom: 40, containLabel: true }, xAxis: { type: 'value', min: 0, max: 100, name: 'Cumulative Entities (%)', nameLocation: 'middle', nameGap: 24, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, yAxis: { type: 'value', min: 0, max: 100, name: 'Cumulative Share (%)', nameGap: 12, nameTextStyle: { align: 'left', color: th.muted, fontSize: 11 }, axisLabel: { color: th.muted }, splitLine: { lineStyle: { color: th.grid } } }, series: [{ name: 'Equality Line', type: 'line', showSymbol: false, lineStyle: { type: 'dashed', color: th.muted, width: 1.5 }, data: [[0, 0], [100, 100]] }, { name: `Lorenz (Gini = ${fmt(cs.gini, 3)})`, type: 'line', showSymbol: false, lineStyle: { color: COLOR_B, width: 2.5 }, areaStyle: { color: 'rgba(122,28,46,0.12)' }, data: cs.lorenz.map(p => [+p.popPct.toFixed(2), +p.valPct.toFixed(2)]) }] }, true);
       }
       resizeChart(root);
     }
@@ -1127,6 +1255,12 @@
     if (subBtn) {
       const root = subBtn.closest('.idh-lab');
       if (root) { e.preventDefault(); openStudio(root, subBtn.dataset.qsub); }
+      return;
+    }
+    const guideBtn = e.target.closest('.idh-q-guide-btn');
+    if (guideBtn) {
+      const root = guideBtn.closest('.idh-lab');
+      if (root) { e.preventDefault(); openGuideModal(root, getState(root)); }
       return;
     }
     const backBtn = e.target.closest('.idh-q-back-pill');
