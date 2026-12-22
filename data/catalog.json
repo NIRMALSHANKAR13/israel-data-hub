@@ -3278,6 +3278,55 @@
           "he": "מגבלות שיפוטיות על הרשות המבצעת (0–1)"
         }
       ]
+    },
+    {
+      "id": "lab_cities_knesset25",
+      "axis": "CITY",
+      "domain": "polity",
+      "span": "19 cities",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cities_knesset25_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cities_knesset25_he.csv",
+      "title_en": "Top 19 Cities Knesset 25 Voting Blocs & Turnout",
+      "title_he": "תוצאות הבחירות לכנסת ה-25 לפי גושים — 19 הערים הגדולות",
+      "source_en": "Central Elections Committee (25th Knesset, via data.gov.il)",
+      "source_he": "ועדת הבחירות המרכזית (הכנסת ה-25, via data.gov.il)",
+      "series": [
+        {
+          "col": 1,
+          "en": "Voter Turnout (%)",
+          "he": "שיעור הצבעה (%)"
+        },
+        {
+          "col": 2,
+          "en": "Right-Religious Bloc (%)",
+          "he": "גוש ימין-דתי (%)"
+        },
+        {
+          "col": 3,
+          "en": "Center-Left Bloc (%)",
+          "he": "גוש מרכז-שמאל (%)"
+        },
+        {
+          "col": 4,
+          "en": "Arab Parties Bloc (%)",
+          "he": "מפלגות ערביות (%)"
+        },
+        {
+          "col": 5,
+          "en": "Likud Share (%)",
+          "he": "הליכוד (%)"
+        },
+        {
+          "col": 6,
+          "en": "Yesh Atid Share (%)",
+          "he": "יש עתיד (%)"
+        },
+        {
+          "col": 7,
+          "en": "Haredi Parties Share (%)",
+          "he": "מפלגות חרדיות (%)"
+        }
+      ]
     }
   ]
 }
