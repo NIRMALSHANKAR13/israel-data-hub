@@ -174,7 +174,14 @@
       "unit_prefix_he": "",
       "unit_he": "",
       "default_top_n": 15,
-      "chronological_asc": false
+      "chronological_asc": false,
+      "map_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/israel_districts.geojson",
+      "map_name": "israel_districts",
+      "map_mode": "scatter",
+      "coords_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/localities_coords.json",
+      "size_col": 3,
+      "default_view": "map",
+      "no_trend": true
     },
     {
       "id": "explore_oecd_benchmarks",
