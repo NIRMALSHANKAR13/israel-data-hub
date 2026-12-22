@@ -60,12 +60,46 @@
 2025,Netherlands,"Mineral Fuels, Oil & Gas [HS 27]",354.06,8.72,345.34
 2025,Netherlands,Plastics & Rubber [HS 39–40],142.48,151.48,-9.0
 2025,Netherlands,"Aircraft, Ships & Rail [HS 86, 88–89]",46.25,164.26,-118.01
-2025,Netherlands,"Textiles, Apparel & Leather [HS 41–43, 50–67]",54.94,107.35,-52.41
+2025,Netherlands,"Textiles, Apparel & Leather [HS 41–43, 50–67]",54.95,107.35,-52.4
 2025,Netherlands,Base Metals & Metal Products [HS 72–83],74.89,63.99,10.9
 2025,Netherlands,"Wood, Paper & Furniture [HS 44–49, 94]",23.81,51.55,-27.74
 2025,Netherlands,"Other & Unspecified Goods [HS 91–92, 95–99]",3.56,43.24,-39.68
 2025,Netherlands,"Minerals, Stone & Glass [HS 25–26, 68–70]",13.25,33.03,-19.78
 2025,Netherlands,Diamonds & Precious Metals [HS 71],9.73,19.78,-10.05
+2025,Türkiye,Base Metals & Metal Products [HS 72–83],0.08,183.18,-183.1
+2025,Türkiye,Electrical & Electronics [HS 85],5.48,127.27,-121.79
+2025,Türkiye,"Textiles, Apparel & Leather [HS 41–43, 50–67]",0.18,127.61,-127.43
+2025,Türkiye,"Minerals, Stone & Glass [HS 25–26, 68–70]",0.0,116.5,-116.5
+2025,Türkiye,"Agriculture, Food & Beverages [HS 01–24]",0.0,88.78,-88.78
+2025,Türkiye,Plastics & Rubber [HS 39–40],0.07,86.15,-86.08
+2025,Türkiye,"Wood, Paper & Furniture [HS 44–49, 94]",0.0,64.7,-64.7
+2025,Türkiye,Machinery & Computers [HS 84],4.6,45.4,-40.8
+2025,Türkiye,Motor Vehicles & Parts [HS 87],0.1,37.14,-37.04
+2025,Türkiye,Chemicals & Fertilizers [HS 28–38],0.0,17.47,-17.47
+2025,Türkiye,"Other & Unspecified Goods [HS 91–92, 95–99]",0.01,11.61,-11.6
+2025,Türkiye,"Optical, Medical & Precision [HS 90]",0.31,6.67,-6.36
+2025,Türkiye,Diamonds & Precious Metals [HS 71],0.0,6.47,-6.47
+2025,Türkiye,"Mineral Fuels, Oil & Gas [HS 27]",0.0,3.32,-3.32
+2025,Türkiye,"Aircraft, Ships & Rail [HS 86, 88–89]",0.0,1.19,-1.19
+2025,Türkiye,Pharmaceuticals [HS 30],0.05,0.29,-0.24
+2025,Türkiye,Arms & Ammunition [HS 93],0.0,0.23,-0.23
+2025,India,Electrical & Electronics [HS 85],999.88,187.26,812.62
+2025,India,Diamonds & Precious Metals [HS 71],399.65,667.94,-268.29
+2025,India,Chemicals & Fertilizers [HS 28–38],370.39,131.41,238.98
+2025,India,Base Metals & Metal Products [HS 72–83],161.78,127.26,34.52
+2025,India,"Optical, Medical & Precision [HS 90]",236.91,34.69,202.22
+2025,India,"Textiles, Apparel & Leather [HS 41–43, 50–67]",10.29,234.29,-224.0
+2025,India,Machinery & Computers [HS 84],136.75,79.62,57.13
+2025,India,Plastics & Rubber [HS 39–40],34.06,122.85,-88.79
+2025,India,"Agriculture, Food & Beverages [HS 01–24]",30.75,111.87,-81.12
+2025,India,"Minerals, Stone & Glass [HS 25–26, 68–70]",6.54,67.57,-61.03
+2025,India,"Aircraft, Ships & Rail [HS 86, 88–89]",36.54,17.36,19.18
+2025,India,"Wood, Paper & Furniture [HS 44–49, 94]",9.78,22.21,-12.43
+2025,India,Pharmaceuticals [HS 30],10.03,15.63,-5.6
+2025,India,"Mineral Fuels, Oil & Gas [HS 27]",5.87,3.97,1.9
+2025,India,"Other & Unspecified Goods [HS 91–92, 95–99]",0.57,7.55,-6.98
+2025,India,Motor Vehicles & Parts [HS 87],3.3,3.36,-0.06
+2025,India,Arms & Ammunition [HS 93],0.0,1.24,-1.24
 2025,Italy,Machinery & Computers [HS 84],86.13,669.87,-583.74
 2025,Italy,"Agriculture, Food & Beverages [HS 01–24]",66.04,587.66,-521.62
 2025,Italy,Chemicals & Fertilizers [HS 28–38],292.69,240.94,51.75
@@ -100,23 +134,6 @@
 2025,United Kingdom,"Minerals, Stone & Glass [HS 25–26, 68–70]",8.72,20.08,-11.36
 2025,United Kingdom,"Mineral Fuels, Oil & Gas [HS 27]",5.5,11.72,-6.22
 2025,United Kingdom,Arms & Ammunition [HS 93],0.0,0.05,-0.05
-2025,India,Electrical & Electronics [HS 85],999.88,187.26,812.62
-2025,India,Diamonds & Precious Metals [HS 71],399.65,667.94,-268.29
-2025,India,Chemicals & Fertilizers [HS 28–38],370.39,131.41,238.98
-2025,India,Base Metals & Metal Products [HS 72–83],161.78,127.26,34.52
-2025,India,"Optical, Medical & Precision [HS 90]",236.91,34.69,202.22
-2025,India,"Textiles, Apparel & Leather [HS 41–43, 50–67]",10.29,234.29,-224.0
-2025,India,Machinery & Computers [HS 84],136.75,79.62,57.13
-2025,India,Plastics & Rubber [HS 39–40],34.06,122.85,-88.79
-2025,India,"Agriculture, Food & Beverages [HS 01–24]",30.75,111.87,-81.12
-2025,India,"Minerals, Stone & Glass [HS 25–26, 68–70]",6.54,67.57,-61.03
-2025,India,"Aircraft, Ships & Rail [HS 86, 88–89]",36.54,17.36,19.18
-2025,India,"Wood, Paper & Furniture [HS 44–49, 94]",9.78,22.21,-12.43
-2025,India,Pharmaceuticals [HS 30],10.03,15.63,-5.6
-2025,India,"Mineral Fuels, Oil & Gas [HS 27]",5.87,3.97,1.9
-2025,India,"Other & Unspecified Goods [HS 91–92, 95–99]",0.57,7.55,-6.98
-2025,India,Motor Vehicles & Parts [HS 87],3.3,3.36,-0.06
-2025,India,Arms & Ammunition [HS 93],0.0,1.24,-1.24
 2025,Ireland,Electrical & Electronics [HS 85],1404.27,1033.59,370.68
 2025,Ireland,Machinery & Computers [HS 84],21.54,794.2,-772.66
 2025,Ireland,Pharmaceuticals [HS 30],8.9,232.08,-223.18
@@ -200,20 +217,874 @@
 2025,Japan,"Minerals, Stone & Glass [HS 25–26, 68–70]",2.55,6.71,-4.16
 2025,Japan,"Mineral Fuels, Oil & Gas [HS 27]",0.23,0.4,-0.17
 2025,Japan,Arms & Ammunition [HS 93],0.0,0.01,-0.01
-2025,Türkiye,Base Metals & Metal Products [HS 72–83],0.08,183.18,-183.1
-2025,Türkiye,Electrical & Electronics [HS 85],5.48,127.27,-121.79
-2025,Türkiye,"Textiles, Apparel & Leather [HS 41–43, 50–67]",0.18,127.61,-127.43
-2025,Türkiye,"Minerals, Stone & Glass [HS 25–26, 68–70]",0.0,116.5,-116.5
-2025,Türkiye,"Agriculture, Food & Beverages [HS 01–24]",0.0,88.78,-88.78
-2025,Türkiye,Plastics & Rubber [HS 39–40],0.07,86.15,-86.08
-2025,Türkiye,"Wood, Paper & Furniture [HS 44–49, 94]",0.0,64.7,-64.7
-2025,Türkiye,Machinery & Computers [HS 84],4.6,45.4,-40.8
-2025,Türkiye,Motor Vehicles & Parts [HS 87],0.1,37.14,-37.04
-2025,Türkiye,Chemicals & Fertilizers [HS 28–38],0.0,17.47,-17.47
-2025,Türkiye,"Other & Unspecified Goods [HS 91–92, 95–99]",0.01,11.61,-11.6
-2025,Türkiye,"Optical, Medical & Precision [HS 90]",0.31,6.67,-6.36
-2025,Türkiye,Diamonds & Precious Metals [HS 71],0.0,6.47,-6.47
-2025,Türkiye,"Mineral Fuels, Oil & Gas [HS 27]",0.0,3.32,-3.32
-2025,Türkiye,"Aircraft, Ships & Rail [HS 86, 88–89]",0.0,1.19,-1.19
-2025,Türkiye,Pharmaceuticals [HS 30],0.05,0.29,-0.24
-2025,Türkiye,Arms & Ammunition [HS 93],0.0,0.23,-0.23
+2024,United States,Electrical & Electronics [HS 85],3869.82,1916.42,1953.4
+2024,United States,Diamonds & Precious Metals [HS 71],3432.56,410.67,3021.89
+2024,United States,Machinery & Computers [HS 84],1587.05,1642.29,-55.24
+2024,United States,"Optical, Medical & Precision [HS 90]",2191.76,794.18,1397.58
+2024,United States,Chemicals & Fertilizers [HS 28–38],1355.9,781.79,574.11
+2024,United States,Pharmaceuticals [HS 30],1203.07,287.0,916.07
+2024,United States,Base Metals & Metal Products [HS 72–83],662.43,665.75,-3.32
+2024,United States,Plastics & Rubber [HS 39–40],764.11,359.9,404.21
+2024,United States,"Agriculture, Food & Beverages [HS 01–24]",555.61,503.71,51.9
+2024,United States,"Aircraft, Ships & Rail [HS 86, 88–89]",640.12,233.86,406.26
+2024,United States,"Other & Unspecified Goods [HS 91–92, 95–99]",119.33,573.47,-454.14
+2024,United States,"Textiles, Apparel & Leather [HS 41–43, 50–67]",334.22,304.22,30.0
+2024,United States,Motor Vehicles & Parts [HS 87],33.82,478.7,-444.88
+2024,United States,"Wood, Paper & Furniture [HS 44–49, 94]",213.42,154.8,58.62
+2024,United States,"Minerals, Stone & Glass [HS 25–26, 68–70]",96.61,60.2,36.41
+2024,United States,"Mineral Fuels, Oil & Gas [HS 27]",64.02,23.66,40.36
+2024,United States,Arms & Ammunition [HS 93],3.01,37.1,-34.09
+2024,China,Electrical & Electronics [HS 85],355.14,1828.22,-1473.08
+2024,China,Motor Vehicles & Parts [HS 87],1.36,2134.91,-2133.55
+2024,China,"Textiles, Apparel & Leather [HS 41–43, 50–67]",43.64,1804.41,-1760.77
+2024,China,"Optical, Medical & Precision [HS 90]",1253.69,412.83,840.86
+2024,China,"Other & Unspecified Goods [HS 91–92, 95–99]",1.67,1591.19,-1589.52
+2024,China,Machinery & Computers [HS 84],296.26,1223.77,-927.51
+2024,China,Base Metals & Metal Products [HS 72–83],98.58,1310.0,-1211.42
+2024,China,Chemicals & Fertilizers [HS 28–38],533.22,636.79,-103.57
+2024,China,"Wood, Paper & Furniture [HS 44–49, 94]",12.96,916.48,-903.52
+2024,China,Plastics & Rubber [HS 39–40],51.64,842.12,-790.48
+2024,China,"Agriculture, Food & Beverages [HS 01–24]",111.94,359.6,-247.66
+2024,China,"Minerals, Stone & Glass [HS 25–26, 68–70]",12.79,299.57,-286.78
+2024,China,"Aircraft, Ships & Rail [HS 86, 88–89]",6.08,94.87,-88.79
+2024,China,Diamonds & Precious Metals [HS 71],50.16,45.58,4.58
+2024,China,Pharmaceuticals [HS 30],1.68,24.07,-22.39
+2024,China,"Mineral Fuels, Oil & Gas [HS 27]",0.43,3.17,-2.74
+2024,China,Arms & Ammunition [HS 93],0.0,1.62,-1.62
+2024,Germany,Machinery & Computers [HS 84],301.3,1181.73,-880.43
+2024,Germany,Electrical & Electronics [HS 85],466.59,877.79,-411.2
+2024,Germany,Motor Vehicles & Parts [HS 87],6.34,1040.28,-1033.94
+2024,Germany,"Optical, Medical & Precision [HS 90]",329.65,600.12,-270.47
+2024,Germany,"Aircraft, Ships & Rail [HS 86, 88–89]",322.39,390.06,-67.67
+2024,Germany,Chemicals & Fertilizers [HS 28–38],155.37,537.15,-381.78
+2024,Germany,Plastics & Rubber [HS 39–40],139.16,379.48,-240.32
+2024,Germany,Pharmaceuticals [HS 30],180.75,332.75,-152.0
+2024,Germany,Base Metals & Metal Products [HS 72–83],123.47,298.4,-174.93
+2024,Germany,"Agriculture, Food & Beverages [HS 01–24]",88.81,273.09,-184.28
+2024,Germany,"Wood, Paper & Furniture [HS 44–49, 94]",28.79,159.94,-131.15
+2024,Germany,"Minerals, Stone & Glass [HS 25–26, 68–70]",30.93,122.97,-92.04
+2024,Germany,"Textiles, Apparel & Leather [HS 41–43, 50–67]",55.07,93.17,-38.1
+2024,Germany,"Other & Unspecified Goods [HS 91–92, 95–99]",6.83,72.81,-65.98
+2024,Germany,Diamonds & Precious Metals [HS 71],39.62,18.33,21.29
+2024,Germany,"Mineral Fuels, Oil & Gas [HS 27]",2.02,21.03,-19.01
+2024,Germany,Arms & Ammunition [HS 93],0.54,0.18,0.36
+2024,Netherlands,"Agriculture, Food & Beverages [HS 01–24]",319.41,837.03,-517.62
+2024,Netherlands,Machinery & Computers [HS 84],464.66,562.28,-97.62
+2024,Netherlands,Chemicals & Fertilizers [HS 28–38],643.0,277.97,365.03
+2024,Netherlands,Electrical & Electronics [HS 85],276.74,591.79,-315.05
+2024,Netherlands,"Optical, Medical & Precision [HS 90]",251.98,256.42,-4.44
+2024,Netherlands,Pharmaceuticals [HS 30],13.74,406.81,-393.07
+2024,Netherlands,Motor Vehicles & Parts [HS 87],1.61,408.69,-407.08
+2024,Netherlands,"Mineral Fuels, Oil & Gas [HS 27]",374.69,8.19,366.5
+2024,Netherlands,Plastics & Rubber [HS 39–40],148.19,147.7,0.49
+2024,Netherlands,"Textiles, Apparel & Leather [HS 41–43, 50–67]",71.5,95.98,-24.48
+2024,Netherlands,Base Metals & Metal Products [HS 72–83],55.76,52.05,3.71
+2024,Netherlands,"Wood, Paper & Furniture [HS 44–49, 94]",21.67,44.41,-22.74
+2024,Netherlands,"Other & Unspecified Goods [HS 91–92, 95–99]",3.44,47.73,-44.29
+2024,Netherlands,"Aircraft, Ships & Rail [HS 86, 88–89]",36.57,7.45,29.12
+2024,Netherlands,"Minerals, Stone & Glass [HS 25–26, 68–70]",13.18,29.03,-15.85
+2024,Netherlands,Diamonds & Precious Metals [HS 71],5.91,11.12,-5.21
+2024,Türkiye,Base Metals & Metal Products [HS 72–83],59.95,385.69,-325.74
+2024,Türkiye,Chemicals & Fertilizers [HS 28–38],310.9,68.44,242.46
+2024,Türkiye,Plastics & Rubber [HS 39–40],59.22,190.34,-131.12
+2024,Türkiye,"Minerals, Stone & Glass [HS 25–26, 68–70]",4.99,236.88,-231.89
+2024,Türkiye,"Agriculture, Food & Beverages [HS 01–24]",14.84,226.09,-211.25
+2024,Türkiye,"Wood, Paper & Furniture [HS 44–49, 94]",25.79,168.78,-142.99
+2024,Türkiye,"Textiles, Apparel & Leather [HS 41–43, 50–67]",7.12,182.39,-175.27
+2024,Türkiye,Electrical & Electronics [HS 85],10.95,173.3,-162.35
+2024,Türkiye,Motor Vehicles & Parts [HS 87],8.61,162.46,-153.85
+2024,Türkiye,Machinery & Computers [HS 84],34.87,92.74,-57.87
+2024,Türkiye,Diamonds & Precious Metals [HS 71],7.95,83.55,-75.6
+2024,Türkiye,"Mineral Fuels, Oil & Gas [HS 27]",33.52,12.41,21.11
+2024,Türkiye,"Optical, Medical & Precision [HS 90]",15.02,7.04,7.98
+2024,Türkiye,"Aircraft, Ships & Rail [HS 86, 88–89]",0.05,16.27,-16.22
+2024,Türkiye,"Other & Unspecified Goods [HS 91–92, 95–99]",0.29,10.96,-10.67
+2024,Türkiye,Pharmaceuticals [HS 30],4.54,1.11,3.43
+2024,Türkiye,Arms & Ammunition [HS 93],0.0,0.58,-0.58
+2024,India,Electrical & Electronics [HS 85],1018.4,183.74,834.66
+2024,India,Diamonds & Precious Metals [HS 71],357.8,639.35,-281.55
+2024,India,Chemicals & Fertilizers [HS 28–38],279.63,129.52,150.11
+2024,India,"Textiles, Apparel & Leather [HS 41–43, 50–67]",16.16,213.84,-197.68
+2024,India,Machinery & Computers [HS 84],131.83,59.59,72.24
+2024,India,"Optical, Medical & Precision [HS 90]",160.03,25.49,134.54
+2024,India,Base Metals & Metal Products [HS 72–83],82.16,98.71,-16.55
+2024,India,Plastics & Rubber [HS 39–40],31.93,110.73,-78.8
+2024,India,"Agriculture, Food & Beverages [HS 01–24]",32.85,105.06,-72.21
+2024,India,"Minerals, Stone & Glass [HS 25–26, 68–70]",13.32,56.76,-43.44
+2024,India,"Aircraft, Ships & Rail [HS 86, 88–89]",54.0,11.73,42.27
+2024,India,"Wood, Paper & Furniture [HS 44–49, 94]",6.72,24.18,-17.46
+2024,India,Pharmaceuticals [HS 30],13.02,13.24,-0.22
+2024,India,"Mineral Fuels, Oil & Gas [HS 27]",12.38,5.84,6.54
+2024,India,"Other & Unspecified Goods [HS 91–92, 95–99]",0.73,5.59,-4.86
+2024,India,Motor Vehicles & Parts [HS 87],0.78,3.46,-2.68
+2024,India,Arms & Ammunition [HS 93],0.0,2.78,-2.78
+2024,Italy,Machinery & Computers [HS 84],100.66,640.58,-539.92
+2024,Italy,"Agriculture, Food & Beverages [HS 01–24]",68.88,464.88,-396.0
+2024,Italy,Chemicals & Fertilizers [HS 28–38],266.48,240.47,26.01
+2024,Italy,Plastics & Rubber [HS 39–40],233.53,163.32,70.21
+2024,Italy,Diamonds & Precious Metals [HS 71],69.19,322.78,-253.59
+2024,Italy,Electrical & Electronics [HS 85],62.36,243.66,-181.3
+2024,Italy,"Wood, Paper & Furniture [HS 44–49, 94]",25.23,253.67,-228.44
+2024,Italy,Base Metals & Metal Products [HS 72–83],46.3,211.26,-164.96
+2024,Italy,"Textiles, Apparel & Leather [HS 41–43, 50–67]",24.25,225.65,-201.4
+2024,Italy,"Aircraft, Ships & Rail [HS 86, 88–89]",93.33,140.73,-47.4
+2024,Italy,"Optical, Medical & Precision [HS 90]",83.83,122.55,-38.72
+2024,Italy,"Minerals, Stone & Glass [HS 25–26, 68–70]",7.82,195.21,-187.39
+2024,Italy,Motor Vehicles & Parts [HS 87],2.2,133.56,-131.36
+2024,Italy,"Mineral Fuels, Oil & Gas [HS 27]",85.19,5.47,79.72
+2024,Italy,"Other & Unspecified Goods [HS 91–92, 95–99]",3.52,53.4,-49.88
+2024,Italy,Pharmaceuticals [HS 30],10.82,31.69,-20.87
+2024,Italy,Arms & Ammunition [HS 93],0.0,0.87,-0.87
+2024,United Kingdom,Machinery & Computers [HS 84],114.11,581.54,-467.43
+2024,United Kingdom,Electrical & Electronics [HS 85],115.37,436.46,-321.09
+2024,United Kingdom,"Agriculture, Food & Beverages [HS 01–24]",179.11,303.16,-124.05
+2024,United Kingdom,Chemicals & Fertilizers [HS 28–38],253.99,166.51,87.48
+2024,United Kingdom,Diamonds & Precious Metals [HS 71],294.42,43.31,251.11
+2024,United Kingdom,Plastics & Rubber [HS 39–40],216.43,91.27,125.16
+2024,United Kingdom,Pharmaceuticals [HS 30],28.67,266.59,-237.92
+2024,United Kingdom,"Other & Unspecified Goods [HS 91–92, 95–99]",23.79,203.19,-179.4
+2024,United Kingdom,"Optical, Medical & Precision [HS 90]",96.45,129.88,-33.43
+2024,United Kingdom,Base Metals & Metal Products [HS 72–83],43.63,111.41,-67.78
+2024,United Kingdom,"Textiles, Apparel & Leather [HS 41–43, 50–67]",46.13,79.24,-33.11
+2024,United Kingdom,"Wood, Paper & Furniture [HS 44–49, 94]",69.28,34.41,34.87
+2024,United Kingdom,Motor Vehicles & Parts [HS 87],0.65,85.67,-85.02
+2024,United Kingdom,"Aircraft, Ships & Rail [HS 86, 88–89]",23.69,24.23,-0.54
+2024,United Kingdom,"Minerals, Stone & Glass [HS 25–26, 68–70]",12.28,24.47,-12.19
+2024,United Kingdom,"Mineral Fuels, Oil & Gas [HS 27]",9.96,16.65,-6.69
+2024,United Kingdom,Arms & Ammunition [HS 93],0.01,0.17,-0.16
+2024,Ireland,Electrical & Electronics [HS 85],3012.15,1093.75,1918.4
+2024,Ireland,Machinery & Computers [HS 84],9.17,574.27,-565.1
+2024,Ireland,"Aircraft, Ships & Rail [HS 86, 88–89]",146.92,43.17,103.75
+2024,Ireland,Chemicals & Fertilizers [HS 28–38],15.96,159.3,-143.34
+2024,Ireland,Pharmaceuticals [HS 30],0.83,164.53,-163.7
+2024,Ireland,"Agriculture, Food & Beverages [HS 01–24]",7.68,73.22,-65.54
+2024,Ireland,"Optical, Medical & Precision [HS 90]",33.21,45.42,-12.21
+2024,Ireland,"Textiles, Apparel & Leather [HS 41–43, 50–67]",0.13,23.94,-23.81
+2024,Ireland,Plastics & Rubber [HS 39–40],5.75,14.7,-8.95
+2024,Ireland,Base Metals & Metal Products [HS 72–83],7.91,7.56,0.35
+2024,Ireland,"Other & Unspecified Goods [HS 91–92, 95–99]",0.27,13.59,-13.32
+2024,Ireland,"Wood, Paper & Furniture [HS 44–49, 94]",0.35,6.53,-6.18
+2024,Ireland,"Minerals, Stone & Glass [HS 25–26, 68–70]",1.07,4.05,-2.98
+2024,Ireland,"Mineral Fuels, Oil & Gas [HS 27]",0.0,3.9,-3.9
+2024,Ireland,Motor Vehicles & Parts [HS 87],0.01,1.45,-1.44
+2024,Ireland,Diamonds & Precious Metals [HS 71],1.02,0.05,0.97
+2024,France,Chemicals & Fertilizers [HS 28–38],166.61,550.38,-383.77
+2024,France,"Agriculture, Food & Beverages [HS 01–24]",354.22,266.54,87.68
+2024,France,Motor Vehicles & Parts [HS 87],1.49,493.37,-491.88
+2024,France,Electrical & Electronics [HS 85],167.12,275.8,-108.68
+2024,France,Machinery & Computers [HS 84],132.49,228.27,-95.78
+2024,France,"Optical, Medical & Precision [HS 90]",153.72,138.65,15.07
+2024,France,Pharmaceuticals [HS 30],19.52,188.26,-168.74
+2024,France,Diamonds & Precious Metals [HS 71],173.02,17.61,155.41
+2024,France,Plastics & Rubber [HS 39–40],100.85,69.86,30.99
+2024,France,Base Metals & Metal Products [HS 72–83],27.15,126.84,-99.69
+2024,France,"Aircraft, Ships & Rail [HS 86, 88–89]",22.06,65.28,-43.22
+2024,France,"Textiles, Apparel & Leather [HS 41–43, 50–67]",12.38,74.47,-62.09
+2024,France,"Wood, Paper & Furniture [HS 44–49, 94]",29.18,51.12,-21.94
+2024,France,"Other & Unspecified Goods [HS 91–92, 95–99]",20.24,51.21,-30.97
+2024,France,"Minerals, Stone & Glass [HS 25–26, 68–70]",12.1,30.46,-18.36
+2024,France,"Mineral Fuels, Oil & Gas [HS 27]",0.01,6.45,-6.44
+2024,France,Arms & Ammunition [HS 93],0.0,0.02,-0.02
+2024,South Korea,Electrical & Electronics [HS 85],220.2,874.35,-654.15
+2024,South Korea,Motor Vehicles & Parts [HS 87],0.56,928.7,-928.14
+2024,South Korea,"Optical, Medical & Precision [HS 90]",327.79,52.07,275.72
+2024,South Korea,Machinery & Computers [HS 84],82.05,274.98,-192.93
+2024,South Korea,Chemicals & Fertilizers [HS 28–38],98.5,92.76,5.74
+2024,South Korea,Base Metals & Metal Products [HS 72–83],60.93,53.75,7.18
+2024,South Korea,Plastics & Rubber [HS 39–40],14.66,97.09,-82.43
+2024,South Korea,"Agriculture, Food & Beverages [HS 01–24]",40.44,49.22,-8.78
+2024,South Korea,"Aircraft, Ships & Rail [HS 86, 88–89]",11.78,52.58,-40.8
+2024,South Korea,"Textiles, Apparel & Leather [HS 41–43, 50–67]",14.97,38.99,-24.02
+2024,South Korea,"Other & Unspecified Goods [HS 91–92, 95–99]",2.66,14.12,-11.46
+2024,South Korea,"Minerals, Stone & Glass [HS 25–26, 68–70]",2.22,9.17,-6.95
+2024,South Korea,Pharmaceuticals [HS 30],1.63,8.28,-6.65
+2024,South Korea,"Wood, Paper & Furniture [HS 44–49, 94]",2.89,6.81,-3.92
+2024,South Korea,"Mineral Fuels, Oil & Gas [HS 27]",2.03,2.48,-0.45
+2024,South Korea,Diamonds & Precious Metals [HS 71],0.39,2.84,-2.45
+2024,South Korea,Arms & Ammunition [HS 93],0.0,0.27,-0.27
+2024,United Arab Emirates,Diamonds & Precious Metals [HS 71],222.28,528.88,-306.6
+2024,United Arab Emirates,Base Metals & Metal Products [HS 72–83],6.42,653.8,-647.38
+2024,United Arab Emirates,"Agriculture, Food & Beverages [HS 01–24]",16.95,422.33,-405.38
+2024,United Arab Emirates,Electrical & Electronics [HS 85],62.85,335.96,-273.11
+2024,United Arab Emirates,"Mineral Fuels, Oil & Gas [HS 27]",0.04,391.63,-391.59
+2024,United Arab Emirates,Chemicals & Fertilizers [HS 28–38],11.54,159.18,-147.64
+2024,United Arab Emirates,"Optical, Medical & Precision [HS 90]",129.22,6.9,122.32
+2024,United Arab Emirates,Machinery & Computers [HS 84],29.04,85.44,-56.4
+2024,United Arab Emirates,Plastics & Rubber [HS 39–40],4.72,87.37,-82.65
+2024,United Arab Emirates,"Minerals, Stone & Glass [HS 25–26, 68–70]",2.68,25.7,-23.02
+2024,United Arab Emirates,"Wood, Paper & Furniture [HS 44–49, 94]",3.04,24.11,-21.07
+2024,United Arab Emirates,"Textiles, Apparel & Leather [HS 41–43, 50–67]",5.28,11.92,-6.64
+2024,United Arab Emirates,Motor Vehicles & Parts [HS 87],0.99,10.83,-9.84
+2024,United Arab Emirates,"Aircraft, Ships & Rail [HS 86, 88–89]",4.48,3.1,1.38
+2024,United Arab Emirates,"Other & Unspecified Goods [HS 91–92, 95–99]",1.02,5.38,-4.36
+2024,United Arab Emirates,Pharmaceuticals [HS 30],0.13,0.83,-0.7
+2024,Japan,Motor Vehicles & Parts [HS 87],0.41,578.91,-578.5
+2024,Japan,"Optical, Medical & Precision [HS 90]",310.21,62.59,247.62
+2024,Japan,Machinery & Computers [HS 84],79.41,193.0,-113.59
+2024,Japan,Electrical & Electronics [HS 85],83.47,114.76,-31.29
+2024,Japan,Chemicals & Fertilizers [HS 28–38],98.52,84.36,14.16
+2024,Japan,"Agriculture, Food & Beverages [HS 01–24]",131.79,8.72,123.07
+2024,Japan,Base Metals & Metal Products [HS 72–83],83.6,17.28,66.32
+2024,Japan,Plastics & Rubber [HS 39–40],29.32,55.91,-26.59
+2024,Japan,Diamonds & Precious Metals [HS 71],11.94,23.02,-11.08
+2024,Japan,"Other & Unspecified Goods [HS 91–92, 95–99]",0.69,29.18,-28.49
+2024,Japan,Pharmaceuticals [HS 30],16.5,2.06,14.44
+2024,Japan,"Textiles, Apparel & Leather [HS 41–43, 50–67]",8.06,8.37,-0.31
+2024,Japan,"Minerals, Stone & Glass [HS 25–26, 68–70]",3.06,8.41,-5.35
+2024,Japan,"Wood, Paper & Furniture [HS 44–49, 94]",5.7,4.6,1.1
+2024,Japan,"Aircraft, Ships & Rail [HS 86, 88–89]",0.73,4.63,-3.9
+2024,Japan,"Mineral Fuels, Oil & Gas [HS 27]",0.22,0.43,-0.21
+2024,Japan,Arms & Ammunition [HS 93],0.0,0.01,-0.01
+2023,United States,Diamonds & Precious Metals [HS 71],4294.25,685.34,3608.91
+2023,United States,Electrical & Electronics [HS 85],3146.12,1478.21,1667.91
+2023,United States,"Optical, Medical & Precision [HS 90]",2184.64,907.46,1277.18
+2023,United States,Machinery & Computers [HS 84],1644.51,1435.26,209.25
+2023,United States,Chemicals & Fertilizers [HS 28–38],1242.2,868.16,374.04
+2023,United States,Pharmaceuticals [HS 30],927.46,728.12,199.34
+2023,United States,"Aircraft, Ships & Rail [HS 86, 88–89]",917.34,502.64,414.7
+2023,United States,Plastics & Rubber [HS 39–40],816.09,555.93,260.16
+2023,United States,Base Metals & Metal Products [HS 72–83],771.88,567.16,204.72
+2023,United States,"Agriculture, Food & Beverages [HS 01–24]",515.22,562.33,-47.11
+2023,United States,"Other & Unspecified Goods [HS 91–92, 95–99]",115.56,477.65,-362.09
+2023,United States,"Textiles, Apparel & Leather [HS 41–43, 50–67]",370.6,209.21,161.39
+2023,United States,Motor Vehicles & Parts [HS 87],56.94,398.54,-341.6
+2023,United States,"Wood, Paper & Furniture [HS 44–49, 94]",228.49,142.65,85.84
+2023,United States,"Minerals, Stone & Glass [HS 25–26, 68–70]",94.75,53.91,40.84
+2023,United States,"Mineral Fuels, Oil & Gas [HS 27]",0.0,90.08,-90.08
+2023,United States,Arms & Ammunition [HS 93],6.42,23.74,-17.32
+2023,China,Electrical & Electronics [HS 85],485.95,3494.17,-3008.22
+2023,China,Machinery & Computers [HS 84],335.91,2248.02,-1912.11
+2023,China,Motor Vehicles & Parts [HS 87],2.36,2048.48,-2046.12
+2023,China,"Optical, Medical & Precision [HS 90]",1466.92,478.23,988.69
+2023,China,"Textiles, Apparel & Leather [HS 41–43, 50–67]",47.37,1762.37,-1715.0
+2023,China,Base Metals & Metal Products [HS 72–83],110.85,1631.84,-1520.99
+2023,China,"Other & Unspecified Goods [HS 91–92, 95–99]",1.8,1422.29,-1420.49
+2023,China,Chemicals & Fertilizers [HS 28–38],635.04,730.71,-95.67
+2023,China,"Wood, Paper & Furniture [HS 44–49, 94]",7.15,869.6,-862.45
+2023,China,Plastics & Rubber [HS 39–40],54.05,783.87,-729.82
+2023,China,"Agriculture, Food & Beverages [HS 01–24]",116.53,297.07,-180.54
+2023,China,"Minerals, Stone & Glass [HS 25–26, 68–70]",12.38,280.8,-268.42
+2023,China,"Aircraft, Ships & Rail [HS 86, 88–89]",5.25,186.37,-181.12
+2023,China,Diamonds & Precious Metals [HS 71],115.94,57.91,58.03
+2023,China,Pharmaceuticals [HS 30],2.48,31.2,-28.72
+2023,China,"Mineral Fuels, Oil & Gas [HS 27]",0.0,4.12,-4.12
+2023,China,Arms & Ammunition [HS 93],0.0,2.28,-2.28
+2023,Germany,Machinery & Computers [HS 84],321.56,1071.44,-749.88
+2023,Germany,Electrical & Electronics [HS 85],442.68,597.9,-155.22
+2023,Germany,Motor Vehicles & Parts [HS 87],8.27,1027.11,-1018.84
+2023,Germany,"Optical, Medical & Precision [HS 90]",358.58,476.31,-117.73
+2023,Germany,Pharmaceuticals [HS 30],157.39,544.37,-386.98
+2023,Germany,Chemicals & Fertilizers [HS 28–38],145.46,456.79,-311.33
+2023,Germany,Plastics & Rubber [HS 39–40],128.15,360.28,-232.13
+2023,Germany,"Agriculture, Food & Beverages [HS 01–24]",98.74,290.15,-191.41
+2023,Germany,"Aircraft, Ships & Rail [HS 86, 88–89]",184.87,188.43,-3.56
+2023,Germany,Base Metals & Metal Products [HS 72–83],124.94,235.77,-110.83
+2023,Germany,"Wood, Paper & Furniture [HS 44–49, 94]",26.28,160.13,-133.85
+2023,Germany,"Textiles, Apparel & Leather [HS 41–43, 50–67]",52.95,44.51,8.44
+2023,Germany,"Minerals, Stone & Glass [HS 25–26, 68–70]",30.27,64.09,-33.82
+2023,Germany,"Other & Unspecified Goods [HS 91–92, 95–99]",4.85,88.82,-83.97
+2023,Germany,Diamonds & Precious Metals [HS 71],33.54,17.9,15.64
+2023,Germany,"Mineral Fuels, Oil & Gas [HS 27]",0.0,24.47,-24.47
+2023,Germany,Arms & Ammunition [HS 93],0.06,0.14,-0.08
+2023,Netherlands,Chemicals & Fertilizers [HS 28–38],686.89,150.81,536.08
+2023,Netherlands,"Agriculture, Food & Beverages [HS 01–24]",317.29,372.67,-55.38
+2023,Netherlands,Machinery & Computers [HS 84],440.25,207.54,232.71
+2023,Netherlands,Electrical & Electronics [HS 85],284.23,285.87,-1.64
+2023,Netherlands,"Optical, Medical & Precision [HS 90]",272.87,89.67,183.2
+2023,Netherlands,Plastics & Rubber [HS 39–40],112.71,81.86,30.85
+2023,Netherlands,Motor Vehicles & Parts [HS 87],1.47,183.98,-182.51
+2023,Netherlands,Pharmaceuticals [HS 30],56.68,101.11,-44.43
+2023,Netherlands,"Textiles, Apparel & Leather [HS 41–43, 50–67]",93.65,41.04,52.61
+2023,Netherlands,Base Metals & Metal Products [HS 72–83],45.31,43.76,1.55
+2023,Netherlands,"Aircraft, Ships & Rail [HS 86, 88–89]",44.26,5.41,38.85
+2023,Netherlands,"Wood, Paper & Furniture [HS 44–49, 94]",17.02,30.06,-13.04
+2023,Netherlands,"Other & Unspecified Goods [HS 91–92, 95–99]",2.67,33.36,-30.69
+2023,Netherlands,"Minerals, Stone & Glass [HS 25–26, 68–70]",16.91,11.93,4.98
+2023,Netherlands,Diamonds & Precious Metals [HS 71],7.12,0.55,6.57
+2023,Netherlands,"Mineral Fuels, Oil & Gas [HS 27]",0.0,5.46,-5.46
+2023,Netherlands,Arms & Ammunition [HS 93],0.0,0.03,-0.03
+2023,Türkiye,Base Metals & Metal Products [HS 72–83],211.63,1138.93,-927.3
+2023,Türkiye,Chemicals & Fertilizers [HS 28–38],679.48,190.02,489.46
+2023,Türkiye,"Minerals, Stone & Glass [HS 25–26, 68–70]",11.92,719.97,-708.05
+2023,Türkiye,Plastics & Rubber [HS 39–40],201.87,407.53,-205.66
+2023,Türkiye,"Agriculture, Food & Beverages [HS 01–24]",42.19,504.8,-462.61
+2023,Türkiye,Motor Vehicles & Parts [HS 87],15.33,479.63,-464.3
+2023,Türkiye,"Textiles, Apparel & Leather [HS 41–43, 50–67]",24.17,398.94,-374.77
+2023,Türkiye,Machinery & Computers [HS 84],125.14,292.0,-166.86
+2023,Türkiye,Electrical & Electronics [HS 85],36.43,377.2,-340.77
+2023,Türkiye,"Wood, Paper & Furniture [HS 44–49, 94]",55.53,328.93,-273.4
+2023,Türkiye,Diamonds & Precious Metals [HS 71],15.43,204.0,-188.57
+2023,Türkiye,"Mineral Fuels, Oil & Gas [HS 27]",0.0,140.88,-140.88
+2023,Türkiye,"Other & Unspecified Goods [HS 91–92, 95–99]",0.96,71.66,-70.7
+2023,Türkiye,"Optical, Medical & Precision [HS 90]",43.31,8.78,34.53
+2023,Türkiye,Pharmaceuticals [HS 30],10.5,4.61,5.89
+2023,Türkiye,"Aircraft, Ships & Rail [HS 86, 88–89]",0.91,4.37,-3.46
+2023,Türkiye,Arms & Ammunition [HS 93],0.0,0.15,-0.15
+2023,India,Diamonds & Precious Metals [HS 71],349.34,970.21,-620.87
+2023,India,Electrical & Electronics [HS 85],836.64,345.31,491.33
+2023,India,Chemicals & Fertilizers [HS 28–38],318.36,219.78,98.58
+2023,India,"Textiles, Apparel & Leather [HS 41–43, 50–67]",11.56,236.97,-225.41
+2023,India,"Aircraft, Ships & Rail [HS 86, 88–89]",232.6,8.82,223.78
+2023,India,Machinery & Computers [HS 84],152.22,72.8,79.42
+2023,India,Base Metals & Metal Products [HS 72–83],91.04,116.32,-25.28
+2023,India,"Optical, Medical & Precision [HS 90]",158.93,36.0,122.93
+2023,India,Plastics & Rubber [HS 39–40],30.7,115.54,-84.84
+2023,India,"Agriculture, Food & Beverages [HS 01–24]",27.68,115.49,-87.81
+2023,India,"Minerals, Stone & Glass [HS 25–26, 68–70]",5.08,88.6,-83.52
+2023,India,Motor Vehicles & Parts [HS 87],2.41,38.54,-36.13
+2023,India,"Wood, Paper & Furniture [HS 44–49, 94]",9.83,25.38,-15.55
+2023,India,Pharmaceuticals [HS 30],12.78,17.85,-5.07
+2023,India,"Mineral Fuels, Oil & Gas [HS 27]",0.0,12.1,-12.1
+2023,India,"Other & Unspecified Goods [HS 91–92, 95–99]",0.43,7.8,-7.37
+2023,India,Arms & Ammunition [HS 93],0.0,2.06,-2.06
+2023,Italy,Machinery & Computers [HS 84],148.11,692.86,-544.75
+2023,Italy,"Agriculture, Food & Beverages [HS 01–24]",68.52,500.71,-432.19
+2023,Italy,Chemicals & Fertilizers [HS 28–38],270.72,284.69,-13.97
+2023,Italy,Plastics & Rubber [HS 39–40],236.03,172.31,63.72
+2023,Italy,Electrical & Electronics [HS 85],90.69,238.66,-147.97
+2023,Italy,"Wood, Paper & Furniture [HS 44–49, 94]",13.94,308.97,-295.03
+2023,Italy,Base Metals & Metal Products [HS 72–83],37.41,236.42,-199.01
+2023,Italy,Diamonds & Precious Metals [HS 71],76.87,154.11,-77.24
+2023,Italy,"Textiles, Apparel & Leather [HS 41–43, 50–67]",32.74,194.48,-161.74
+2023,Italy,"Minerals, Stone & Glass [HS 25–26, 68–70]",13.84,205.34,-191.5
+2023,Italy,Pharmaceuticals [HS 30],17.48,199.11,-181.63
+2023,Italy,Motor Vehicles & Parts [HS 87],1.02,157.72,-156.7
+2023,Italy,"Optical, Medical & Precision [HS 90]",56.52,89.58,-33.06
+2023,Italy,"Aircraft, Ships & Rail [HS 86, 88–89]",26.3,41.29,-14.99
+2023,Italy,"Other & Unspecified Goods [HS 91–92, 95–99]",11.18,54.67,-43.49
+2023,Italy,"Mineral Fuels, Oil & Gas [HS 27]",0.0,8.55,-8.55
+2023,Italy,Arms & Ammunition [HS 93],0.0,1.88,-1.88
+2023,United Kingdom,Machinery & Computers [HS 84],165.65,675.07,-509.42
+2023,United Kingdom,Pharmaceuticals [HS 30],385.35,174.35,211.0
+2023,United Kingdom,Chemicals & Fertilizers [HS 28–38],291.9,145.62,146.28
+2023,United Kingdom,Diamonds & Precious Metals [HS 71],299.18,30.18,269.0
+2023,United Kingdom,Electrical & Electronics [HS 85],145.94,172.42,-26.48
+2023,United Kingdom,"Agriculture, Food & Beverages [HS 01–24]",160.35,153.35,7.0
+2023,United Kingdom,Plastics & Rubber [HS 39–40],205.92,70.77,135.15
+2023,United Kingdom,"Optical, Medical & Precision [HS 90]",121.34,109.05,12.29
+2023,United Kingdom,Motor Vehicles & Parts [HS 87],1.47,170.33,-168.86
+2023,United Kingdom,"Other & Unspecified Goods [HS 91–92, 95–99]",30.67,133.73,-103.06
+2023,United Kingdom,"Aircraft, Ships & Rail [HS 86, 88–89]",138.4,19.78,118.62
+2023,United Kingdom,Base Metals & Metal Products [HS 72–83],41.24,82.96,-41.72
+2023,United Kingdom,"Wood, Paper & Furniture [HS 44–49, 94]",57.93,31.79,26.14
+2023,United Kingdom,"Textiles, Apparel & Leather [HS 41–43, 50–67]",52.36,33.41,18.95
+2023,United Kingdom,"Minerals, Stone & Glass [HS 25–26, 68–70]",13.47,20.18,-6.71
+2023,United Kingdom,"Mineral Fuels, Oil & Gas [HS 27]",0.0,21.55,-21.55
+2023,United Kingdom,Arms & Ammunition [HS 93],0.0,0.06,-0.06
+2023,Ireland,Electrical & Electronics [HS 85],2917.6,76.17,2841.43
+2023,Ireland,"Aircraft, Ships & Rail [HS 86, 88–89]",403.8,0.1,403.7
+2023,Ireland,Pharmaceuticals [HS 30],5.19,352.25,-347.06
+2023,Ireland,Chemicals & Fertilizers [HS 28–38],11.35,107.62,-96.27
+2023,Ireland,"Agriculture, Food & Beverages [HS 01–24]",9.37,99.92,-90.55
+2023,Ireland,"Optical, Medical & Precision [HS 90]",28.46,73.9,-45.44
+2023,Ireland,Machinery & Computers [HS 84],20.18,67.17,-46.99
+2023,Ireland,Base Metals & Metal Products [HS 72–83],16.09,3.58,12.51
+2023,Ireland,Plastics & Rubber [HS 39–40],6.89,5.62,1.27
+2023,Ireland,"Wood, Paper & Furniture [HS 44–49, 94]",0.64,4.1,-3.46
+2023,Ireland,"Other & Unspecified Goods [HS 91–92, 95–99]",0.19,2.82,-2.63
+2023,Ireland,"Minerals, Stone & Glass [HS 25–26, 68–70]",0.99,1.31,-0.32
+2023,Ireland,"Textiles, Apparel & Leather [HS 41–43, 50–67]",0.42,1.79,-1.37
+2023,Ireland,Motor Vehicles & Parts [HS 87],0.18,1.98,-1.8
+2023,Ireland,"Mineral Fuels, Oil & Gas [HS 27]",0.0,1.08,-1.08
+2023,Ireland,Diamonds & Precious Metals [HS 71],0.73,0.07,0.66
+2023,France,Chemicals & Fertilizers [HS 28–38],178.61,441.05,-262.44
+2023,France,"Agriculture, Food & Beverages [HS 01–24]",330.28,247.21,83.07
+2023,France,Machinery & Computers [HS 84],117.32,283.91,-166.59
+2023,France,Electrical & Electronics [HS 85],180.51,196.48,-15.97
+2023,France,Motor Vehicles & Parts [HS 87],2.62,280.14,-277.52
+2023,France,"Optical, Medical & Precision [HS 90]",159.15,108.5,50.65
+2023,France,Diamonds & Precious Metals [HS 71],219.34,17.73,201.61
+2023,France,Plastics & Rubber [HS 39–40],108.39,96.78,11.61
+2023,France,Pharmaceuticals [HS 30],15.8,142.87,-127.07
+2023,France,Base Metals & Metal Products [HS 72–83],25.98,114.33,-88.35
+2023,France,"Wood, Paper & Furniture [HS 44–49, 94]",25.86,52.09,-26.23
+2023,France,"Textiles, Apparel & Leather [HS 41–43, 50–67]",20.94,35.68,-14.74
+2023,France,"Aircraft, Ships & Rail [HS 86, 88–89]",19.42,17.62,1.8
+2023,France,"Other & Unspecified Goods [HS 91–92, 95–99]",8.01,28.47,-20.46
+2023,France,"Minerals, Stone & Glass [HS 25–26, 68–70]",11.64,23.27,-11.63
+2023,France,"Mineral Fuels, Oil & Gas [HS 27]",0.0,13.86,-13.86
+2023,France,Arms & Ammunition [HS 93],0.0,0.04,-0.04
+2023,South Korea,Motor Vehicles & Parts [HS 87],1.02,1195.77,-1194.75
+2023,South Korea,"Optical, Medical & Precision [HS 90]",523.54,44.32,479.22
+2023,South Korea,Electrical & Electronics [HS 85],195.8,309.74,-113.94
+2023,South Korea,Machinery & Computers [HS 84],93.45,265.82,-172.37
+2023,South Korea,Chemicals & Fertilizers [HS 28–38],113.18,89.31,23.87
+2023,South Korea,Plastics & Rubber [HS 39–40],11.22,112.46,-101.24
+2023,South Korea,Base Metals & Metal Products [HS 72–83],64.6,48.56,16.04
+2023,South Korea,"Agriculture, Food & Beverages [HS 01–24]",29.21,43.23,-14.02
+2023,South Korea,"Aircraft, Ships & Rail [HS 86, 88–89]",12.96,38.76,-25.8
+2023,South Korea,"Textiles, Apparel & Leather [HS 41–43, 50–67]",14.23,24.56,-10.33
+2023,South Korea,"Minerals, Stone & Glass [HS 25–26, 68–70]",9.35,9.18,0.17
+2023,South Korea,Pharmaceuticals [HS 30],1.78,11.7,-9.92
+2023,South Korea,"Wood, Paper & Furniture [HS 44–49, 94]",3.25,7.33,-4.08
+2023,South Korea,"Other & Unspecified Goods [HS 91–92, 95–99]",3.64,6.94,-3.3
+2023,South Korea,"Mineral Fuels, Oil & Gas [HS 27]",0.0,3.68,-3.68
+2023,South Korea,Arms & Ammunition [HS 93],0.0,2.54,-2.54
+2023,South Korea,Diamonds & Precious Metals [HS 71],0.24,1.35,-1.11
+2023,United Arab Emirates,Diamonds & Precious Metals [HS 71],326.2,312.74,13.46
+2023,United Arab Emirates,"Optical, Medical & Precision [HS 90]",128.5,1.93,126.57
+2023,United Arab Emirates,Electrical & Electronics [HS 85],47.69,81.58,-33.89
+2023,United Arab Emirates,Base Metals & Metal Products [HS 72–83],6.77,121.84,-115.07
+2023,United Arab Emirates,Chemicals & Fertilizers [HS 28–38],35.7,71.73,-36.03
+2023,United Arab Emirates,Plastics & Rubber [HS 39–40],3.0,77.9,-74.9
+2023,United Arab Emirates,Machinery & Computers [HS 84],34.78,16.06,18.72
+2023,United Arab Emirates,"Agriculture, Food & Beverages [HS 01–24]",14.16,15.57,-1.41
+2023,United Arab Emirates,"Mineral Fuels, Oil & Gas [HS 27]",0.0,22.69,-22.69
+2023,United Arab Emirates,"Aircraft, Ships & Rail [HS 86, 88–89]",17.59,1.44,16.15
+2023,United Arab Emirates,"Minerals, Stone & Glass [HS 25–26, 68–70]",3.13,3.09,0.04
+2023,United Arab Emirates,"Other & Unspecified Goods [HS 91–92, 95–99]",2.83,3.02,-0.19
+2023,United Arab Emirates,"Wood, Paper & Furniture [HS 44–49, 94]",1.07,4.67,-3.6
+2023,United Arab Emirates,"Textiles, Apparel & Leather [HS 41–43, 50–67]",2.95,2.7,0.25
+2023,United Arab Emirates,Motor Vehicles & Parts [HS 87],1.99,2.43,-0.44
+2023,United Arab Emirates,Pharmaceuticals [HS 30],0.2,0.0,0.2
+2023,Japan,Motor Vehicles & Parts [HS 87],0.57,839.94,-839.37
+2023,Japan,"Optical, Medical & Precision [HS 90]",314.12,150.88,163.24
+2023,Japan,Machinery & Computers [HS 84],83.22,252.03,-168.81
+2023,Japan,Electrical & Electronics [HS 85],125.67,141.96,-16.29
+2023,Japan,Chemicals & Fertilizers [HS 28–38],110.09,151.63,-41.54
+2023,Japan,Base Metals & Metal Products [HS 72–83],112.07,27.97,84.1
+2023,Japan,"Agriculture, Food & Beverages [HS 01–24]",110.45,7.03,103.42
+2023,Japan,Plastics & Rubber [HS 39–40],27.15,54.92,-27.77
+2023,Japan,Diamonds & Precious Metals [HS 71],26.9,27.59,-0.69
+2023,Japan,Pharmaceuticals [HS 30],13.2,39.29,-26.09
+2023,Japan,"Other & Unspecified Goods [HS 91–92, 95–99]",0.38,27.56,-27.18
+2023,Japan,"Wood, Paper & Furniture [HS 44–49, 94]",6.59,7.4,-0.81
+2023,Japan,"Textiles, Apparel & Leather [HS 41–43, 50–67]",6.75,5.9,0.85
+2023,Japan,"Minerals, Stone & Glass [HS 25–26, 68–70]",3.68,8.31,-4.63
+2023,Japan,"Aircraft, Ships & Rail [HS 86, 88–89]",3.75,1.1,2.65
+2023,Japan,"Mineral Fuels, Oil & Gas [HS 27]",0.0,1.0,-1.0
+2023,Japan,Arms & Ammunition [HS 93],0.09,0.03,0.06
+2022,United States,Diamonds & Precious Metals [HS 71],5644.98,954.13,4690.85
+2022,United States,Electrical & Electronics [HS 85],2543.92,1758.11,785.81
+2022,United States,Machinery & Computers [HS 84],1756.79,1409.52,347.27
+2022,United States,"Optical, Medical & Precision [HS 90]",2134.41,729.65,1404.76
+2022,United States,Chemicals & Fertilizers [HS 28–38],1877.86,965.32,912.54
+2022,United States,Plastics & Rubber [HS 39–40],916.35,466.38,449.97
+2022,United States,Base Metals & Metal Products [HS 72–83],746.36,541.58,204.78
+2022,United States,"Agriculture, Food & Beverages [HS 01–24]",487.87,659.82,-171.95
+2022,United States,"Aircraft, Ships & Rail [HS 86, 88–89]",791.17,183.26,607.91
+2022,United States,Pharmaceuticals [HS 30],752.33,205.16,547.17
+2022,United States,"Other & Unspecified Goods [HS 91–92, 95–99]",113.31,647.24,-533.93
+2022,United States,"Textiles, Apparel & Leather [HS 41–43, 50–67]",364.24,284.31,79.93
+2022,United States,Motor Vehicles & Parts [HS 87],54.12,524.24,-470.12
+2022,United States,"Wood, Paper & Furniture [HS 44–49, 94]",237.43,159.99,77.44
+2022,United States,"Minerals, Stone & Glass [HS 25–26, 68–70]",123.7,81.9,41.8
+2022,United States,"Mineral Fuels, Oil & Gas [HS 27]",78.5,77.47,1.03
+2022,United States,Arms & Ammunition [HS 93],0.0,8.78,-8.78
+2022,China,Electrical & Electronics [HS 85],1750.08,1923.53,-173.45
+2022,China,Chemicals & Fertilizers [HS 28–38],925.91,1082.5,-156.59
+2022,China,"Textiles, Apparel & Leather [HS 41–43, 50–67]",25.87,1836.34,-1810.47
+2022,China,"Optical, Medical & Precision [HS 90]",1278.34,381.98,896.36
+2022,China,Machinery & Computers [HS 84],264.91,1328.75,-1063.84
+2022,China,Base Metals & Metal Products [HS 72–83],120.13,1450.78,-1330.65
+2022,China,Motor Vehicles & Parts [HS 87],2.69,1442.06,-1439.37
+2022,China,"Other & Unspecified Goods [HS 91–92, 95–99]",0.54,1172.47,-1171.93
+2022,China,"Wood, Paper & Furniture [HS 44–49, 94]",5.69,969.62,-963.93
+2022,China,Plastics & Rubber [HS 39–40],95.24,744.78,-649.54
+2022,China,"Agriculture, Food & Beverages [HS 01–24]",76.44,307.28,-230.84
+2022,China,"Minerals, Stone & Glass [HS 25–26, 68–70]",13.45,279.15,-265.7
+2022,China,"Aircraft, Ships & Rail [HS 86, 88–89]",13.64,101.84,-88.2
+2022,China,Diamonds & Precious Metals [HS 71],52.61,59.65,-7.04
+2022,China,Pharmaceuticals [HS 30],5.78,67.61,-61.83
+2022,China,Arms & Ammunition [HS 93],0.0,1.62,-1.62
+2022,China,"Mineral Fuels, Oil & Gas [HS 27]",0.01,0.87,-0.86
+2022,Germany,Machinery & Computers [HS 84],329.05,1399.77,-1070.72
+2022,Germany,Electrical & Electronics [HS 85],373.78,1018.08,-644.3
+2022,Germany,Motor Vehicles & Parts [HS 87],11.21,1259.96,-1248.75
+2022,Germany,"Optical, Medical & Precision [HS 90]",320.3,604.64,-284.34
+2022,Germany,Chemicals & Fertilizers [HS 28–38],158.33,620.55,-462.22
+2022,Germany,Plastics & Rubber [HS 39–40],176.88,419.36,-242.48
+2022,Germany,Base Metals & Metal Products [HS 72–83],119.07,287.06,-167.99
+2022,Germany,"Agriculture, Food & Beverages [HS 01–24]",79.6,319.5,-239.9
+2022,Germany,Pharmaceuticals [HS 30],68.99,281.3,-212.31
+2022,Germany,"Aircraft, Ships & Rail [HS 86, 88–89]",54.03,276.86,-222.83
+2022,Germany,"Wood, Paper & Furniture [HS 44–49, 94]",40.29,234.35,-194.06
+2022,Germany,"Minerals, Stone & Glass [HS 25–26, 68–70]",32.68,142.07,-109.39
+2022,Germany,"Textiles, Apparel & Leather [HS 41–43, 50–67]",38.7,79.66,-40.96
+2022,Germany,Diamonds & Precious Metals [HS 71],72.02,18.33,53.69
+2022,Germany,"Other & Unspecified Goods [HS 91–92, 95–99]",4.72,84.73,-80.01
+2022,Germany,"Mineral Fuels, Oil & Gas [HS 27]",0.71,29.1,-28.39
+2022,Germany,Arms & Ammunition [HS 93],0.0,0.09,-0.09
+2022,Netherlands,"Agriculture, Food & Beverages [HS 01–24]",293.73,925.71,-631.98
+2022,Netherlands,Electrical & Electronics [HS 85],289.07,771.32,-482.25
+2022,Netherlands,Machinery & Computers [HS 84],391.66,599.81,-208.15
+2022,Netherlands,Chemicals & Fertilizers [HS 28–38],691.81,274.05,417.76
+2022,Netherlands,Pharmaceuticals [HS 30],87.36,480.69,-393.33
+2022,Netherlands,"Optical, Medical & Precision [HS 90]",211.2,259.04,-47.84
+2022,Netherlands,Motor Vehicles & Parts [HS 87],1.21,410.96,-409.75
+2022,Netherlands,Plastics & Rubber [HS 39–40],97.03,189.25,-92.22
+2022,Netherlands,"Textiles, Apparel & Leather [HS 41–43, 50–67]",103.09,132.34,-29.25
+2022,Netherlands,"Mineral Fuels, Oil & Gas [HS 27]",132.44,12.07,120.37
+2022,Netherlands,Base Metals & Metal Products [HS 72–83],46.45,56.39,-9.94
+2022,Netherlands,"Wood, Paper & Furniture [HS 44–49, 94]",23.09,57.57,-34.48
+2022,Netherlands,"Aircraft, Ships & Rail [HS 86, 88–89]",49.26,26.51,22.75
+2022,Netherlands,"Other & Unspecified Goods [HS 91–92, 95–99]",4.64,59.06,-54.42
+2022,Netherlands,"Minerals, Stone & Glass [HS 25–26, 68–70]",9.7,21.35,-11.65
+2022,Netherlands,Diamonds & Precious Metals [HS 71],7.45,2.19,5.26
+2022,Türkiye,Base Metals & Metal Products [HS 72–83],266.31,1725.09,-1458.78
+2022,Türkiye,Chemicals & Fertilizers [HS 28–38],1280.37,230.56,1049.81
+2022,Türkiye,Plastics & Rubber [HS 39–40],245.95,507.53,-261.58
+2022,Türkiye,"Minerals, Stone & Glass [HS 25–26, 68–70]",9.91,703.23,-693.32
+2022,Türkiye,"Wood, Paper & Furniture [HS 44–49, 94]",58.99,409.04,-350.05
+2022,Türkiye,"Agriculture, Food & Beverages [HS 01–24]",41.98,403.79,-361.81
+2022,Türkiye,"Textiles, Apparel & Leather [HS 41–43, 50–67]",30.49,400.53,-370.04
+2022,Türkiye,Machinery & Computers [HS 84],107.96,298.89,-190.93
+2022,Türkiye,Electrical & Electronics [HS 85],29.17,346.83,-317.66
+2022,Türkiye,Motor Vehicles & Parts [HS 87],15.16,331.48,-316.32
+2022,Türkiye,Diamonds & Precious Metals [HS 71],10.89,261.66,-250.77
+2022,Türkiye,"Mineral Fuels, Oil & Gas [HS 27]",190.87,25.02,165.85
+2022,Türkiye,"Optical, Medical & Precision [HS 90]",40.16,11.07,29.09
+2022,Türkiye,"Other & Unspecified Goods [HS 91–92, 95–99]",0.88,37.65,-36.77
+2022,Türkiye,Pharmaceuticals [HS 30],9.34,2.29,7.05
+2022,Türkiye,"Aircraft, Ships & Rail [HS 86, 88–89]",0.46,5.59,-5.13
+2022,Türkiye,Arms & Ammunition [HS 93],0.0,0.28,-0.28
+2022,India,Diamonds & Precious Metals [HS 71],945.87,1350.7,-404.83
+2022,India,Electrical & Electronics [HS 85],730.28,203.56,526.72
+2022,India,Chemicals & Fertilizers [HS 28–38],546.11,242.17,303.94
+2022,India,"Aircraft, Ships & Rail [HS 86, 88–89]",484.14,5.55,478.59
+2022,India,"Optical, Medical & Precision [HS 90]",324.88,47.56,277.32
+2022,India,"Textiles, Apparel & Leather [HS 41–43, 50–67]",14.84,231.97,-217.13
+2022,India,Plastics & Rubber [HS 39–40],29.59,172.92,-143.33
+2022,India,Machinery & Computers [HS 84],129.37,56.19,73.18
+2022,India,Base Metals & Metal Products [HS 72–83],70.66,113.89,-43.23
+2022,India,"Agriculture, Food & Beverages [HS 01–24]",27.43,89.0,-61.57
+2022,India,"Minerals, Stone & Glass [HS 25–26, 68–70]",5.32,83.88,-78.56
+2022,India,"Wood, Paper & Furniture [HS 44–49, 94]",24.46,46.82,-22.36
+2022,India,Motor Vehicles & Parts [HS 87],2.37,30.87,-28.5
+2022,India,Pharmaceuticals [HS 30],10.33,9.28,1.05
+2022,India,"Mineral Fuels, Oil & Gas [HS 27]",8.56,10.89,-2.33
+2022,India,"Other & Unspecified Goods [HS 91–92, 95–99]",0.3,5.53,-5.23
+2022,India,Arms & Ammunition [HS 93],0.0,2.13,-2.13
+2022,Italy,Machinery & Computers [HS 84],137.85,629.1,-491.25
+2022,Italy,Chemicals & Fertilizers [HS 28–38],468.7,265.5,203.2
+2022,Italy,Plastics & Rubber [HS 39–40],276.1,203.19,72.91
+2022,Italy,"Agriculture, Food & Beverages [HS 01–24]",61.33,412.78,-351.45
+2022,Italy,Electrical & Electronics [HS 85],93.69,264.8,-171.11
+2022,Italy,"Wood, Paper & Furniture [HS 44–49, 94]",15.49,332.27,-316.78
+2022,Italy,Base Metals & Metal Products [HS 72–83],55.39,252.14,-196.75
+2022,Italy,"Textiles, Apparel & Leather [HS 41–43, 50–67]",38.6,264.7,-226.1
+2022,Italy,"Minerals, Stone & Glass [HS 25–26, 68–70]",7.7,255.83,-248.13
+2022,Italy,Diamonds & Precious Metals [HS 71],74.65,150.94,-76.29
+2022,Italy,"Optical, Medical & Precision [HS 90]",65.72,117.59,-51.87
+2022,Italy,Motor Vehicles & Parts [HS 87],2.18,172.52,-170.34
+2022,Italy,"Mineral Fuels, Oil & Gas [HS 27]",159.21,6.88,152.33
+2022,Italy,"Aircraft, Ships & Rail [HS 86, 88–89]",55.24,45.52,9.72
+2022,Italy,"Other & Unspecified Goods [HS 91–92, 95–99]",8.16,60.12,-51.96
+2022,Italy,Pharmaceuticals [HS 30],4.47,33.48,-29.01
+2022,Italy,Arms & Ammunition [HS 93],0.0,4.24,-4.24
+2022,United Kingdom,Pharmaceuticals [HS 30],1415.32,241.49,1173.83
+2022,United Kingdom,Machinery & Computers [HS 84],154.41,943.27,-788.86
+2022,United Kingdom,Electrical & Electronics [HS 85],139.24,530.6,-391.36
+2022,United Kingdom,Chemicals & Fertilizers [HS 28–38],274.15,231.06,43.09
+2022,United Kingdom,Diamonds & Precious Metals [HS 71],435.86,34.63,401.23
+2022,United Kingdom,"Agriculture, Food & Beverages [HS 01–24]",133.98,224.61,-90.63
+2022,United Kingdom,Plastics & Rubber [HS 39–40],212.41,105.94,106.47
+2022,United Kingdom,"Other & Unspecified Goods [HS 91–92, 95–99]",26.75,258.26,-231.51
+2022,United Kingdom,"Optical, Medical & Precision [HS 90]",108.74,136.69,-27.95
+2022,United Kingdom,Base Metals & Metal Products [HS 72–83],49.8,112.36,-62.56
+2022,United Kingdom,"Textiles, Apparel & Leather [HS 41–43, 50–67]",35.14,94.18,-59.04
+2022,United Kingdom,"Wood, Paper & Furniture [HS 44–49, 94]",70.1,55.2,14.9
+2022,United Kingdom,Motor Vehicles & Parts [HS 87],4.35,115.29,-110.94
+2022,United Kingdom,"Mineral Fuels, Oil & Gas [HS 27]",12.35,65.36,-53.01
+2022,United Kingdom,"Aircraft, Ships & Rail [HS 86, 88–89]",34.12,17.86,16.26
+2022,United Kingdom,"Minerals, Stone & Glass [HS 25–26, 68–70]",14.4,20.03,-5.63
+2022,United Kingdom,Arms & Ammunition [HS 93],0.0,0.18,-0.18
+2022,Ireland,Electrical & Electronics [HS 85],2265.02,804.06,1460.96
+2022,Ireland,Machinery & Computers [HS 84],46.45,626.01,-579.56
+2022,Ireland,Pharmaceuticals [HS 30],6.96,167.71,-160.75
+2022,Ireland,"Aircraft, Ships & Rail [HS 86, 88–89]",127.69,20.31,107.38
+2022,Ireland,"Optical, Medical & Precision [HS 90]",96.77,38.56,58.21
+2022,Ireland,Chemicals & Fertilizers [HS 28–38],8.28,105.53,-97.25
+2022,Ireland,"Agriculture, Food & Beverages [HS 01–24]",5.64,66.93,-61.29
+2022,Ireland,"Textiles, Apparel & Leather [HS 41–43, 50–67]",0.28,32.58,-32.3
+2022,Ireland,Plastics & Rubber [HS 39–40],6.82,18.45,-11.63
+2022,Ireland,"Wood, Paper & Furniture [HS 44–49, 94]",0.43,16.12,-15.69
+2022,Ireland,Base Metals & Metal Products [HS 72–83],9.07,4.47,4.6
+2022,Ireland,"Other & Unspecified Goods [HS 91–92, 95–99]",0.01,9.86,-9.85
+2022,Ireland,"Minerals, Stone & Glass [HS 25–26, 68–70]",1.18,4.41,-3.23
+2022,Ireland,"Mineral Fuels, Oil & Gas [HS 27]",0.0,4.06,-4.06
+2022,Ireland,Diamonds & Precious Metals [HS 71],1.49,0.04,1.45
+2022,Ireland,Motor Vehicles & Parts [HS 87],0.11,0.8,-0.69
+2022,France,"Aircraft, Ships & Rail [HS 86, 88–89]",239.59,950.03,-710.44
+2022,France,Chemicals & Fertilizers [HS 28–38],214.02,534.74,-320.72
+2022,France,Pharmaceuticals [HS 30],403.06,154.36,248.7
+2022,France,"Agriculture, Food & Beverages [HS 01–24]",263.93,292.91,-28.98
+2022,France,Motor Vehicles & Parts [HS 87],1.68,510.93,-509.25
+2022,France,Machinery & Computers [HS 84],156.79,312.92,-156.13
+2022,France,Electrical & Electronics [HS 85],168.11,235.91,-67.8
+2022,France,Diamonds & Precious Metals [HS 71],246.64,43.18,203.46
+2022,France,"Optical, Medical & Precision [HS 90]",163.03,104.12,58.91
+2022,France,Plastics & Rubber [HS 39–40],114.27,96.35,17.92
+2022,France,Base Metals & Metal Products [HS 72–83],21.57,92.85,-71.28
+2022,France,"Textiles, Apparel & Leather [HS 41–43, 50–67]",22.7,85.48,-62.78
+2022,France,"Wood, Paper & Furniture [HS 44–49, 94]",34.97,64.69,-29.72
+2022,France,"Other & Unspecified Goods [HS 91–92, 95–99]",4.47,47.57,-43.1
+2022,France,"Minerals, Stone & Glass [HS 25–26, 68–70]",10.21,24.24,-14.03
+2022,France,"Mineral Fuels, Oil & Gas [HS 27]",17.97,2.61,15.36
+2022,France,Arms & Ammunition [HS 93],0.0,0.01,-0.01
+2022,South Korea,Motor Vehicles & Parts [HS 87],20.3,1240.55,-1220.25
+2022,South Korea,Electrical & Electronics [HS 85],225.92,678.27,-452.35
+2022,South Korea,"Optical, Medical & Precision [HS 90]",585.75,47.12,538.63
+2022,South Korea,Machinery & Computers [HS 84],91.48,324.46,-232.98
+2022,South Korea,Chemicals & Fertilizers [HS 28–38],147.29,112.4,34.89
+2022,South Korea,Plastics & Rubber [HS 39–40],16.44,174.39,-157.95
+2022,South Korea,"Aircraft, Ships & Rail [HS 86, 88–89]",106.76,49.77,56.99
+2022,South Korea,Base Metals & Metal Products [HS 72–83],64.3,36.26,28.04
+2022,South Korea,"Agriculture, Food & Beverages [HS 01–24]",21.77,48.53,-26.76
+2022,South Korea,"Textiles, Apparel & Leather [HS 41–43, 50–67]",12.85,41.44,-28.59
+2022,South Korea,Pharmaceuticals [HS 30],2.65,12.76,-10.11
+2022,South Korea,"Other & Unspecified Goods [HS 91–92, 95–99]",2.88,8.38,-5.5
+2022,South Korea,"Minerals, Stone & Glass [HS 25–26, 68–70]",1.91,6.96,-5.05
+2022,South Korea,"Wood, Paper & Furniture [HS 44–49, 94]",2.21,5.57,-3.36
+2022,South Korea,"Mineral Fuels, Oil & Gas [HS 27]",0.72,4.09,-3.37
+2022,South Korea,Arms & Ammunition [HS 93],0.0,4.07,-4.07
+2022,South Korea,Diamonds & Precious Metals [HS 71],0.77,1.61,-0.84
+2022,United Arab Emirates,Diamonds & Precious Metals [HS 71],298.08,525.23,-227.15
+2022,United Arab Emirates,Base Metals & Metal Products [HS 72–83],42.83,491.75,-448.92
+2022,United Arab Emirates,Electrical & Electronics [HS 85],58.43,210.71,-152.28
+2022,United Arab Emirates,"Agriculture, Food & Beverages [HS 01–24]",7.31,234.19,-226.88
+2022,United Arab Emirates,"Optical, Medical & Precision [HS 90]",126.38,5.01,121.37
+2022,United Arab Emirates,Chemicals & Fertilizers [HS 28–38],35.15,90.69,-55.54
+2022,United Arab Emirates,Plastics & Rubber [HS 39–40],3.35,105.38,-102.03
+2022,United Arab Emirates,"Mineral Fuels, Oil & Gas [HS 27]",0.03,94.55,-94.52
+2022,United Arab Emirates,Machinery & Computers [HS 84],21.32,66.5,-45.18
+2022,United Arab Emirates,"Aircraft, Ships & Rail [HS 86, 88–89]",36.25,0.71,35.54
+2022,United Arab Emirates,"Minerals, Stone & Glass [HS 25–26, 68–70]",1.7,28.64,-26.94
+2022,United Arab Emirates,"Wood, Paper & Furniture [HS 44–49, 94]",0.32,16.25,-15.93
+2022,United Arab Emirates,Motor Vehicles & Parts [HS 87],0.43,12.73,-12.3
+2022,United Arab Emirates,"Other & Unspecified Goods [HS 91–92, 95–99]",2.59,4.63,-2.04
+2022,United Arab Emirates,"Textiles, Apparel & Leather [HS 41–43, 50–67]",2.95,3.98,-1.03
+2022,United Arab Emirates,Pharmaceuticals [HS 30],0.21,0.01,0.2
+2022,Japan,Motor Vehicles & Parts [HS 87],0.24,638.34,-638.1
+2022,Japan,"Optical, Medical & Precision [HS 90]",270.49,65.82,204.67
+2022,Japan,Machinery & Computers [HS 84],76.5,254.02,-177.52
+2022,Japan,Chemicals & Fertilizers [HS 28–38],179.82,93.61,86.21
+2022,Japan,Electrical & Electronics [HS 85],110.43,124.3,-13.87
+2022,Japan,Base Metals & Metal Products [HS 72–83],100.85,23.47,77.38
+2022,Japan,Plastics & Rubber [HS 39–40],29.46,89.32,-59.86
+2022,Japan,"Agriculture, Food & Beverages [HS 01–24]",73.16,6.89,66.27
+2022,Japan,Diamonds & Precious Metals [HS 71],26.36,48.28,-21.92
+2022,Japan,"Other & Unspecified Goods [HS 91–92, 95–99]",0.43,35.01,-34.58
+2022,Japan,"Minerals, Stone & Glass [HS 25–26, 68–70]",16.65,10.88,5.77
+2022,Japan,Pharmaceuticals [HS 30],17.12,1.54,15.58
+2022,Japan,"Textiles, Apparel & Leather [HS 41–43, 50–67]",5.18,6.03,-0.85
+2022,Japan,"Wood, Paper & Furniture [HS 44–49, 94]",2.82,2.36,0.46
+2022,Japan,"Aircraft, Ships & Rail [HS 86, 88–89]",1.49,0.43,1.06
+2022,Japan,"Mineral Fuels, Oil & Gas [HS 27]",0.0,0.51,-0.51
+2021,United States,Diamonds & Precious Metals [HS 71],4724.4,805.53,3918.87
+2021,United States,Electrical & Electronics [HS 85],2509.11,1658.19,850.92
+2021,United States,Machinery & Computers [HS 84],1702.9,1362.69,340.21
+2021,United States,"Optical, Medical & Precision [HS 90]",1865.79,658.38,1207.41
+2021,United States,Chemicals & Fertilizers [HS 28–38],1250.2,843.05,407.15
+2021,United States,Pharmaceuticals [HS 30],1130.62,219.96,910.66
+2021,United States,Plastics & Rubber [HS 39–40],936.68,365.87,570.81
+2021,United States,"Agriculture, Food & Beverages [HS 01–24]",468.34,559.31,-90.97
+2021,United States,Base Metals & Metal Products [HS 72–83],561.84,380.92,180.92
+2021,United States,"Other & Unspecified Goods [HS 91–92, 95–99]",110.72,576.45,-465.73
+2021,United States,"Textiles, Apparel & Leather [HS 41–43, 50–67]",372.67,251.15,121.52
+2021,United States,Motor Vehicles & Parts [HS 87],36.31,544.66,-508.35
+2021,United States,"Wood, Paper & Furniture [HS 44–49, 94]",247.78,138.77,109.01
+2021,United States,"Aircraft, Ships & Rail [HS 86, 88–89]",252.19,103.42,148.77
+2021,United States,"Minerals, Stone & Glass [HS 25–26, 68–70]",152.68,76.53,76.15
+2021,United States,"Mineral Fuels, Oil & Gas [HS 27]",0.29,84.63,-84.34
+2021,United States,Arms & Ammunition [HS 93],0.0,8.63,-8.63
+2021,China,Electrical & Electronics [HS 85],1723.02,1677.17,45.85
+2021,China,"Optical, Medical & Precision [HS 90]",1324.87,344.33,980.54
+2021,China,"Textiles, Apparel & Leather [HS 41–43, 50–67]",33.45,1601.89,-1568.44
+2021,China,Chemicals & Fertilizers [HS 28–38],725.63,763.08,-37.45
+2021,China,Machinery & Computers [HS 84],182.72,1165.91,-983.19
+2021,China,Base Metals & Metal Products [HS 72–83],117.18,1182.46,-1065.28
+2021,China,"Other & Unspecified Goods [HS 91–92, 95–99]",2.1,1096.42,-1094.32
+2021,China,"Wood, Paper & Furniture [HS 44–49, 94]",8.69,1028.53,-1019.84
+2021,China,Plastics & Rubber [HS 39–40],97.36,692.61,-595.25
+2021,China,Motor Vehicles & Parts [HS 87],0.99,468.4,-467.41
+2021,China,"Agriculture, Food & Beverages [HS 01–24]",79.65,229.55,-149.9
+2021,China,"Minerals, Stone & Glass [HS 25–26, 68–70]",12.54,267.12,-254.58
+2021,China,"Aircraft, Ships & Rail [HS 86, 88–89]",1.56,137.9,-136.34
+2021,China,Diamonds & Precious Metals [HS 71],85.19,43.24,41.95
+2021,China,Pharmaceuticals [HS 30],3.44,26.77,-23.33
+2021,China,Arms & Ammunition [HS 93],0.0,1.43,-1.43
+2021,China,"Mineral Fuels, Oil & Gas [HS 27]",0.0,1.23,-1.23
+2021,Germany,Machinery & Computers [HS 84],283.35,1331.37,-1048.02
+2021,Germany,Electrical & Electronics [HS 85],390.53,892.33,-501.8
+2021,Germany,Motor Vehicles & Parts [HS 87],8.83,1110.57,-1101.74
+2021,Germany,"Optical, Medical & Precision [HS 90]",370.45,558.9,-188.45
+2021,Germany,Chemicals & Fertilizers [HS 28–38],146.38,578.22,-431.84
+2021,Germany,Plastics & Rubber [HS 39–40],184.05,408.07,-224.02
+2021,Germany,Base Metals & Metal Products [HS 72–83],109.7,279.95,-170.25
+2021,Germany,"Aircraft, Ships & Rail [HS 86, 88–89]",9.16,345.81,-336.65
+2021,Germany,"Agriculture, Food & Beverages [HS 01–24]",74.69,277.93,-203.24
+2021,Germany,Pharmaceuticals [HS 30],52.5,279.89,-227.39
+2021,Germany,"Wood, Paper & Furniture [HS 44–49, 94]",42.34,205.9,-163.56
+2021,Germany,"Textiles, Apparel & Leather [HS 41–43, 50–67]",35.32,80.07,-44.75
+2021,Germany,"Minerals, Stone & Glass [HS 25–26, 68–70]",29.13,77.56,-48.43
+2021,Germany,"Other & Unspecified Goods [HS 91–92, 95–99]",9.71,85.54,-75.83
+2021,Germany,Diamonds & Precious Metals [HS 71],46.2,16.36,29.84
+2021,Germany,"Mineral Fuels, Oil & Gas [HS 27]",0.0,31.77,-31.77
+2021,Germany,Arms & Ammunition [HS 93],0.0,0.26,-0.26
+2021,Netherlands,Machinery & Computers [HS 84],411.12,570.64,-159.52
+2021,Netherlands,"Agriculture, Food & Beverages [HS 01–24]",329.73,622.84,-293.11
+2021,Netherlands,Electrical & Electronics [HS 85],201.63,683.56,-481.93
+2021,Netherlands,Chemicals & Fertilizers [HS 28–38],557.13,237.83,319.3
+2021,Netherlands,Pharmaceuticals [HS 30],151.85,396.28,-244.43
+2021,Netherlands,Motor Vehicles & Parts [HS 87],1.74,474.16,-472.42
+2021,Netherlands,"Optical, Medical & Precision [HS 90]",192.93,221.78,-28.85
+2021,Netherlands,Plastics & Rubber [HS 39–40],122.03,173.02,-50.99
+2021,Netherlands,"Textiles, Apparel & Leather [HS 41–43, 50–67]",105.46,116.29,-10.83
+2021,Netherlands,Base Metals & Metal Products [HS 72–83],51.26,53.37,-2.11
+2021,Netherlands,"Wood, Paper & Furniture [HS 44–49, 94]",17.26,49.94,-32.68
+2021,Netherlands,"Other & Unspecified Goods [HS 91–92, 95–99]",4.62,52.68,-48.06
+2021,Netherlands,"Minerals, Stone & Glass [HS 25–26, 68–70]",25.51,30.2,-4.69
+2021,Netherlands,"Mineral Fuels, Oil & Gas [HS 27]",28.59,20.11,8.48
+2021,Netherlands,"Aircraft, Ships & Rail [HS 86, 88–89]",24.61,6.58,18.03
+2021,Netherlands,Diamonds & Precious Metals [HS 71],8.34,2.22,6.12
+2021,Türkiye,Base Metals & Metal Products [HS 72–83],264.33,1406.92,-1142.59
+2021,Türkiye,Chemicals & Fertilizers [HS 28–38],993.27,152.3,840.97
+2021,Türkiye,Plastics & Rubber [HS 39–40],188.75,481.75,-293.0
+2021,Türkiye,"Minerals, Stone & Glass [HS 25–26, 68–70]",3.29,596.77,-593.48
+2021,Türkiye,"Textiles, Apparel & Leather [HS 41–43, 50–67]",23.18,383.42,-360.24
+2021,Türkiye,Machinery & Computers [HS 84],112.56,256.38,-143.82
+2021,Türkiye,"Wood, Paper & Furniture [HS 44–49, 94]",29.52,329.08,-299.56
+2021,Türkiye,"Agriculture, Food & Beverages [HS 01–24]",35.52,312.62,-277.1
+2021,Türkiye,Electrical & Electronics [HS 85],25.06,275.98,-250.92
+2021,Türkiye,Motor Vehicles & Parts [HS 87],12.07,262.84,-250.77
+2021,Türkiye,Diamonds & Precious Metals [HS 71],12.63,245.14,-232.51
+2021,Türkiye,"Mineral Fuels, Oil & Gas [HS 27]",159.49,13.84,145.65
+2021,Türkiye,"Optical, Medical & Precision [HS 90]",45.59,10.65,34.94
+2021,Türkiye,"Other & Unspecified Goods [HS 91–92, 95–99]",1.06,29.51,-28.45
+2021,Türkiye,Pharmaceuticals [HS 30],11.92,2.42,9.5
+2021,Türkiye,"Aircraft, Ships & Rail [HS 86, 88–89]",0.76,4.71,-3.95
+2021,India,Diamonds & Precious Metals [HS 71],1137.4,1462.89,-325.49
+2021,India,Electrical & Electronics [HS 85],631.85,168.72,463.13
+2021,India,Chemicals & Fertilizers [HS 28–38],332.89,175.62,157.27
+2021,India,"Textiles, Apparel & Leather [HS 41–43, 50–67]",18.4,221.0,-202.6
+2021,India,Base Metals & Metal Products [HS 72–83],125.02,105.49,19.53
+2021,India,Plastics & Rubber [HS 39–40],38.2,168.72,-130.52
+2021,India,"Optical, Medical & Precision [HS 90]",157.56,38.06,119.5
+2021,India,Machinery & Computers [HS 84],142.57,41.83,100.74
+2021,India,"Agriculture, Food & Beverages [HS 01–24]",24.28,83.13,-58.85
+2021,India,"Minerals, Stone & Glass [HS 25–26, 68–70]",5.53,59.63,-54.1
+2021,India,"Aircraft, Ships & Rail [HS 86, 88–89]",50.98,12.37,38.61
+2021,India,"Mineral Fuels, Oil & Gas [HS 27]",43.22,9.37,33.85
+2021,India,"Wood, Paper & Furniture [HS 44–49, 94]",15.3,29.09,-13.79
+2021,India,Motor Vehicles & Parts [HS 87],0.54,41.84,-41.3
+2021,India,Pharmaceuticals [HS 30],11.16,4.59,6.57
+2021,India,"Other & Unspecified Goods [HS 91–92, 95–99]",0.19,4.75,-4.56
+2021,India,Arms & Ammunition [HS 93],0.0,2.75,-2.75
+2021,Italy,Machinery & Computers [HS 84],84.13,669.76,-585.63
+2021,Italy,Chemicals & Fertilizers [HS 28–38],253.52,268.11,-14.59
+2021,Italy,Plastics & Rubber [HS 39–40],240.78,222.78,18.0
+2021,Italy,"Agriculture, Food & Beverages [HS 01–24]",65.68,375.83,-310.15
+2021,Italy,Electrical & Electronics [HS 85],113.63,262.46,-148.83
+2021,Italy,"Aircraft, Ships & Rail [HS 86, 88–89]",311.58,16.47,295.11
+2021,Italy,"Wood, Paper & Furniture [HS 44–49, 94]",15.98,286.52,-270.54
+2021,Italy,Base Metals & Metal Products [HS 72–83],48.68,251.33,-202.65
+2021,Italy,"Textiles, Apparel & Leather [HS 41–43, 50–67]",37.37,253.05,-215.68
+2021,Italy,Diamonds & Precious Metals [HS 71],83.75,167.37,-83.62
+2021,Italy,"Minerals, Stone & Glass [HS 25–26, 68–70]",6.96,216.78,-209.82
+2021,Italy,"Optical, Medical & Precision [HS 90]",59.38,109.62,-50.24
+2021,Italy,Motor Vehicles & Parts [HS 87],0.47,166.11,-165.64
+2021,Italy,"Other & Unspecified Goods [HS 91–92, 95–99]",3.44,57.43,-53.99
+2021,Italy,"Mineral Fuels, Oil & Gas [HS 27]",49.77,8.45,41.32
+2021,Italy,Pharmaceuticals [HS 30],3.13,28.61,-25.48
+2021,Italy,Arms & Ammunition [HS 93],0.0,5.58,-5.58
+2021,United Kingdom,Machinery & Computers [HS 84],118.67,741.98,-623.31
+2021,United Kingdom,Pharmaceuticals [HS 30],415.38,261.02,154.36
+2021,United Kingdom,Electrical & Electronics [HS 85],123.58,450.48,-326.9
+2021,United Kingdom,Chemicals & Fertilizers [HS 28–38],231.87,231.12,0.75
+2021,United Kingdom,Diamonds & Precious Metals [HS 71],349.89,28.59,321.3
+2021,United Kingdom,Plastics & Rubber [HS 39–40],263.22,102.44,160.78
+2021,United Kingdom,"Agriculture, Food & Beverages [HS 01–24]",149.06,214.79,-65.73
+2021,United Kingdom,"Other & Unspecified Goods [HS 91–92, 95–99]",23.03,287.04,-264.01
+2021,United Kingdom,"Optical, Medical & Precision [HS 90]",108.5,124.64,-16.14
+2021,United Kingdom,Motor Vehicles & Parts [HS 87],22.5,187.91,-165.41
+2021,United Kingdom,Base Metals & Metal Products [HS 72–83],106.98,91.19,15.79
+2021,United Kingdom,"Wood, Paper & Furniture [HS 44–49, 94]",78.24,50.36,27.88
+2021,United Kingdom,"Textiles, Apparel & Leather [HS 41–43, 50–67]",47.68,79.76,-32.08
+2021,United Kingdom,"Mineral Fuels, Oil & Gas [HS 27]",0.0,113.0,-113.0
+2021,United Kingdom,"Minerals, Stone & Glass [HS 25–26, 68–70]",15.38,14.65,0.73
+2021,United Kingdom,"Aircraft, Ships & Rail [HS 86, 88–89]",3.57,11.2,-7.63
+2021,United Kingdom,Arms & Ammunition [HS 93],0.0,0.07,-0.07
+2021,Ireland,Electrical & Electronics [HS 85],1217.76,858.72,359.04
+2021,Ireland,Machinery & Computers [HS 84],25.84,590.67,-564.83
+2021,Ireland,"Aircraft, Ships & Rail [HS 86, 88–89]",157.32,34.88,122.44
+2021,Ireland,Pharmaceuticals [HS 30],0.72,187.1,-186.38
+2021,Ireland,Chemicals & Fertilizers [HS 28–38],3.93,123.25,-119.32
+2021,Ireland,"Agriculture, Food & Beverages [HS 01–24]",5.14,59.44,-54.3
+2021,Ireland,"Optical, Medical & Precision [HS 90]",5.58,34.9,-29.32
+2021,Ireland,"Textiles, Apparel & Leather [HS 41–43, 50–67]",1.14,27.66,-26.52
+2021,Ireland,Plastics & Rubber [HS 39–40],8.67,19.23,-10.56
+2021,Ireland,"Wood, Paper & Furniture [HS 44–49, 94]",0.67,14.01,-13.34
+2021,Ireland,"Other & Unspecified Goods [HS 91–92, 95–99]",0.09,13.09,-13.0
+2021,Ireland,Base Metals & Metal Products [HS 72–83],6.14,4.68,1.46
+2021,Ireland,"Minerals, Stone & Glass [HS 25–26, 68–70]",0.79,3.89,-3.1
+2021,Ireland,"Mineral Fuels, Oil & Gas [HS 27]",0.0,3.46,-3.46
+2021,Ireland,Diamonds & Precious Metals [HS 71],1.62,0.04,1.58
+2021,Ireland,Motor Vehicles & Parts [HS 87],0.14,0.76,-0.62
+2021,France,Chemicals & Fertilizers [HS 28–38],169.48,426.06,-256.58
+2021,France,"Agriculture, Food & Beverages [HS 01–24]",264.33,292.1,-27.77
+2021,France,Electrical & Electronics [HS 85],265.38,214.53,50.85
+2021,France,Machinery & Computers [HS 84],182.15,297.1,-114.95
+2021,France,Motor Vehicles & Parts [HS 87],2.08,416.55,-414.47
+2021,France,Plastics & Rubber [HS 39–40],132.95,101.15,31.8
+2021,France,"Optical, Medical & Precision [HS 90]",107.86,106.13,1.73
+2021,France,Pharmaceuticals [HS 30],12.96,168.76,-155.8
+2021,France,Diamonds & Precious Metals [HS 71],137.26,17.55,119.71
+2021,France,Base Metals & Metal Products [HS 72–83],26.38,105.09,-78.71
+2021,France,"Textiles, Apparel & Leather [HS 41–43, 50–67]",26.46,71.9,-45.44
+2021,France,"Wood, Paper & Furniture [HS 44–49, 94]",36.09,57.58,-21.49
+2021,France,"Other & Unspecified Goods [HS 91–92, 95–99]",14.65,56.44,-41.79
+2021,France,"Minerals, Stone & Glass [HS 25–26, 68–70]",10.73,20.42,-9.69
+2021,France,"Mineral Fuels, Oil & Gas [HS 27]",20.63,3.96,16.67
+2021,France,"Aircraft, Ships & Rail [HS 86, 88–89]",7.44,14.6,-7.16
+2021,France,Arms & Ammunition [HS 93],0.0,0.05,-0.05
+2021,South Korea,Motor Vehicles & Parts [HS 87],0.22,895.94,-895.72
+2021,South Korea,Electrical & Electronics [HS 85],223.34,589.9,-366.56
+2021,South Korea,"Optical, Medical & Precision [HS 90]",596.66,38.88,557.78
+2021,South Korea,Machinery & Computers [HS 84],72.92,249.38,-176.46
+2021,South Korea,Chemicals & Fertilizers [HS 28–38],84.2,135.85,-51.65
+2021,South Korea,Plastics & Rubber [HS 39–40],15.41,160.24,-144.83
+2021,South Korea,Base Metals & Metal Products [HS 72–83],98.55,30.48,68.07
+2021,South Korea,"Agriculture, Food & Beverages [HS 01–24]",19.29,37.37,-18.08
+2021,South Korea,"Textiles, Apparel & Leather [HS 41–43, 50–67]",13.42,37.77,-24.35
+2021,South Korea,"Aircraft, Ships & Rail [HS 86, 88–89]",12.63,15.14,-2.51
+2021,South Korea,"Mineral Fuels, Oil & Gas [HS 27]",0.0,26.27,-26.27
+2021,South Korea,Pharmaceuticals [HS 30],4.79,11.09,-6.3
+2021,South Korea,"Other & Unspecified Goods [HS 91–92, 95–99]",5.02,6.91,-1.89
+2021,South Korea,"Wood, Paper & Furniture [HS 44–49, 94]",4.07,5.19,-1.12
+2021,South Korea,"Minerals, Stone & Glass [HS 25–26, 68–70]",2.27,6.01,-3.74
+2021,South Korea,Arms & Ammunition [HS 93],0.0,3.45,-3.45
+2021,South Korea,Diamonds & Precious Metals [HS 71],0.82,1.17,-0.35
+2021,United Arab Emirates,Diamonds & Precious Metals [HS 71],287.26,418.09,-130.83
+2021,United Arab Emirates,Electrical & Electronics [HS 85],57.77,137.38,-79.61
+2021,United Arab Emirates,"Agriculture, Food & Beverages [HS 01–24]",2.22,62.63,-60.41
+2021,United Arab Emirates,"Mineral Fuels, Oil & Gas [HS 27]",0.06,58.54,-58.48
+2021,United Arab Emirates,Chemicals & Fertilizers [HS 28–38],6.51,47.91,-41.4
+2021,United Arab Emirates,Machinery & Computers [HS 84],14.6,30.36,-15.76
+2021,United Arab Emirates,Base Metals & Metal Products [HS 72–83],1.14,32.94,-31.8
+2021,United Arab Emirates,Plastics & Rubber [HS 39–40],0.75,31.12,-30.37
+2021,United Arab Emirates,"Optical, Medical & Precision [HS 90]",8.77,2.77,6.0
+2021,United Arab Emirates,Motor Vehicles & Parts [HS 87],0.13,4.95,-4.82
+2021,United Arab Emirates,"Textiles, Apparel & Leather [HS 41–43, 50–67]",1.79,2.62,-0.83
+2021,United Arab Emirates,"Other & Unspecified Goods [HS 91–92, 95–99]",0.77,2.75,-1.98
+2021,United Arab Emirates,"Aircraft, Ships & Rail [HS 86, 88–89]",0.96,2.33,-1.37
+2021,United Arab Emirates,"Minerals, Stone & Glass [HS 25–26, 68–70]",1.58,1.03,0.55
+2021,United Arab Emirates,"Wood, Paper & Furniture [HS 44–49, 94]",0.15,1.33,-1.18
+2021,United Arab Emirates,Pharmaceuticals [HS 30],0.05,0.15,-0.1
+2021,Japan,Motor Vehicles & Parts [HS 87],0.15,568.94,-568.79
+2021,Japan,Machinery & Computers [HS 84],107.65,360.87,-253.22
+2021,Japan,"Optical, Medical & Precision [HS 90]",305.49,82.78,222.71
+2021,Japan,Chemicals & Fertilizers [HS 28–38],148.47,87.74,60.73
+2021,Japan,Electrical & Electronics [HS 85],91.34,144.75,-53.41
+2021,Japan,Base Metals & Metal Products [HS 72–83],162.56,28.18,134.38
+2021,Japan,Plastics & Rubber [HS 39–40],31.84,88.32,-56.48
+2021,Japan,"Agriculture, Food & Beverages [HS 01–24]",73.24,7.35,65.89
+2021,Japan,Diamonds & Precious Metals [HS 71],31.34,29.49,1.85
+2021,Japan,"Other & Unspecified Goods [HS 91–92, 95–99]",0.88,31.1,-30.22
+2021,Japan,Pharmaceuticals [HS 30],22.45,2.66,19.79
+2021,Japan,"Minerals, Stone & Glass [HS 25–26, 68–70]",4.55,11.03,-6.48
+2021,Japan,"Textiles, Apparel & Leather [HS 41–43, 50–67]",4.21,5.42,-1.21
+2021,Japan,"Wood, Paper & Furniture [HS 44–49, 94]",3.67,1.58,2.09
+2021,Japan,"Aircraft, Ships & Rail [HS 86, 88–89]",1.18,0.53,0.65
+2021,Japan,"Mineral Fuels, Oil & Gas [HS 27]",0.0,0.28,-0.28
+2021,Japan,Arms & Ammunition [HS 93],0.0,0.01,-0.01

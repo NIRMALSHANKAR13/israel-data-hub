@@ -8,7 +8,6 @@ LAB_DIR.mkdir(exist_ok=True)
 RAW_LAB = 'https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab'
 HEADERS = {'User-Agent': 'IsraelDataHub/1.0 (https://github.com/NIRMALSHANKAR13/israel-data-hub)'}
 
-# (ISO3, fallback Comtrade M49 code, EN label, HE label, name keywords)
 TARGET_PARTNERS = [
     ('USA', 842, 'United States',        'ארצות הברית',     ('usa', 'united states')),
     ('CHN', 156, 'China',                'סין',              ('china',)),
@@ -25,7 +24,7 @@ TARGET_PARTNERS = [
     ('ARE', 784, 'United Arab Emirates', 'איחוד האמירויות',  ('united arab emirates',)),
 ]
 
-YEAR_BATCHES = ['2021,2022', '2023,2024', '2025']
+YEARS = ['2025', '2024', '2023', '2022', '2021']
 
 def sector_for_hs2(c):
     if 1 <= c <= 24: return ('Agriculture, Food & Beverages [HS 01–24]', 'חקלאות, מזון ומשקאות [HS 01–24]')
@@ -54,35 +53,32 @@ def fetch_comtrade(url, retries=4):
                 return json.loads(r.read().decode('utf-8')).get('data', [])
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503, 504):
-                wait = 7 * (attempt + 1)
+                wait = 6 * (attempt + 1)
                 print(f"    HTTP {e.code}, retrying in {wait}s...", flush=True)
                 time.sleep(wait)
             else:
+                print(f"    HTTP {e.code} on {url}", flush=True)
                 return []
-        except Exception:
+        except Exception as e:
             time.sleep(4 * (attempt + 1))
     return []
 
-# 1. Resolve exact partnerCodes Israel reports under in UN Comtrade v1
-print("=== 1. Resolving Israel's UN Comtrade partner codes (2024 TOTAL) ===", flush=True)
+print("=== 1. Resolving Israel's UN Comtrade partner codes ===", flush=True)
 probe_url = (
     "https://comtradeapi.un.org/public/v1/preview/C/A/HS?"
     "reporterCode=376&period=2024&partner2Code=0&motCode=0&customsCode=C00"
     "&flowCode=X,M&cmdCode=TOTAL&includeDesc=true"
 )
 probe_rows = fetch_comtrade(probe_url)
-iso_to_code = {}
-name_to_code = {}
+iso_to_code, name_to_code = {}, {}
 for r in probe_rows:
     pc = r.get('partnerCode')
     if not pc or pc == 0:
         continue
     iso = str(r.get('partnerISO') or '').strip().upper()
     desc = str(r.get('partnerDesc') or '').strip().lower()
-    if iso:
-        iso_to_code[iso] = int(pc)
-    if desc:
-        name_to_code[desc] = int(pc)
+    if iso: iso_to_code[iso] = int(pc)
+    if desc: name_to_code[desc] = int(pc)
 
 resolved = []
 for iso, fb_code, en_name, he_name, kws in TARGET_PARTNERS:
@@ -92,50 +88,41 @@ for iso, fb_code, en_name, he_name, kws in TARGET_PARTNERS:
             if any(kw in desc for kw in kws) and 'hong kong' not in desc and 'macao' not in desc and 'dem' not in desc:
                 code = pc
                 break
-    code = code or fb_code
-    resolved.append((code, en_name, he_name))
-    print(f"  {en_name:22s} -> partnerCode={code}", flush=True)
-time.sleep(2.5)
+    resolved.append((code or fb_code, en_name, he_name))
+time.sleep(1.5)
 
-# 2. Fetch HS-2 trade per partner across 2021-2025
-print("\n=== 2. Fetching bilateral HS-2 sector flows (2021–2025) ===", flush=True)
-# Key: (year, partner_en, partner_he, sector_en, sector_he) -> {'X': usd, 'M': usd}
+print("\n=== 2. Fetching bilateral HS-2 flows year-by-year (2021–2025) ===", flush=True)
 agg = defaultdict(lambda: {'X': 0.0, 'M': 0.0})
 partner_totals = defaultdict(float)
 years_seen = set()
 
 for pcode, p_en, p_he in resolved:
-    p_rows = 0
-    for batch in YEAR_BATCHES:
+    p_years = []
+    for yr in YEARS:
         url = (
             f"https://comtradeapi.un.org/public/v1/preview/C/A/HS?"
-            f"reporterCode=376&period={batch}&partnerCode={pcode}&partner2Code=0"
+            f"reporterCode=376&period={yr}&partnerCode={pcode}&partner2Code=0"
             f"&motCode=0&customsCode=C00&flowCode=X,M&cmdCode=AG2"
         )
         rows = fetch_comtrade(url)
-        # Safety fallback if a 2-year batch ever hits the 500-row preview cap
-        if len(rows) >= 500 and ',' in batch:
-            rows = []
-            for single_yr in batch.split(','):
-                time.sleep(2.5)
-                rows.extend(fetch_comtrade(url.replace(f"period={batch}", f"period={single_yr}")))
+        got = 0
         for r in rows:
-            yr = str(r.get('period') or '').strip()
             flow = str(r.get('flowCode') or '').strip()
             cmd = str(r.get('cmdCode') or '').strip()
             val = r.get('primaryValue')
-            if not (yr.isdigit() and flow in ('X', 'M') and cmd.isdigit() and len(cmd) == 2 and val and float(val) > 0):
+            if not (flow in ('X', 'M') and cmd.isdigit() and len(cmd) == 2 and val and float(val) > 0):
                 continue
             sec_en, sec_he = sector_for_hs2(int(cmd))
             v_m = float(val) / 1e6
             agg[(yr, p_en, p_he, sec_en, sec_he)][flow] += v_m
             partner_totals[p_en] += v_m
             years_seen.add(yr)
-            p_rows += 1
-        time.sleep(2.5)
-    print(f"  {p_en:22s}: {p_rows:4d} chapter-flow obs | total=${partner_totals[p_en]:,.0f}M", flush=True)
+            got += 1
+        if got:
+            p_years.append(yr)
+        time.sleep(1.4)
+    print(f"  {p_en:22s}: years={sorted(p_years)} | 5yr total=${partner_totals[p_en]:,.0f}M", flush=True)
 
-# 3. Write bilingual CSVs (ordered by Year desc, Partner volume desc, Trade volume desc)
 partner_order = {p: idx for idx, (p, _) in enumerate(sorted(partner_totals.items(), key=lambda x: -x[1]))}
 rows_en, rows_he = [], []
 
@@ -145,8 +132,7 @@ items_sorted = sorted(
 )
 
 for (yr, p_en, p_he, sec_en, sec_he), fm in items_sorted:
-    x_val = round(fm['X'], 2)
-    m_val = round(fm['M'], 2)
+    x_val, m_val = round(fm['X'], 2), round(fm['M'], 2)
     bal = round(x_val - m_val, 2)
     if x_val == 0 and m_val == 0:
         continue
@@ -163,7 +149,6 @@ with open(LAB_DIR / 'explore_trade_bilateral_he.csv', 'w', newline='', encoding=
     w.writerow(['שנה', 'מדינת שותפה', 'ענף מוצר', 'יצוא (מיליון $)', 'יבוא (מיליון $)', 'מאזן סחר (מיליון $)'])
     w.writerows(rows_he)
 
-# 4. Register in data/explore_catalog.json
 ecat_p = DATA / 'explore_catalog.json'
 ecat = json.loads(ecat_p.read_text(encoding='utf-8'))
 ecat['datasets'] = [d for d in ecat['datasets'] if d['id'] != 'explore_trade_bilateral']
@@ -173,8 +158,8 @@ ecat['datasets'].append({
     'id': 'explore_trade_bilateral',
     'title_en': 'Bilateral Trade: Partner × Product Matrix',
     'title_he': 'סחר דו-צדדי: מדינה × ענף מוצר',
-    'subtitle_en': 'Exports, imports, and net trade balance by HS product sector for Israel\'s major bilateral trade partners.',
-    'subtitle_he': 'יצוא, יבוא ומאזן סחר נטו לפי ענף HS מול שותפות הסחר המרכזיות של ישראל.',
+    'subtitle_en': 'Compare exports, imports, and trade balance by HS sector across one or multiple partner countries.',
+    'subtitle_he': 'השוואת יצוא, יבוא ומאזן סחר לפי ענף HS מול מדינה אחת או מספר מדינות במקביל.',
     'span': span,
     'source_en': 'UN Comtrade (HS-2 Bilateral)',
     'source_he': 'UN Comtrade (דו-צדדי HS-2)',
@@ -184,6 +169,7 @@ ecat['datasets'].append({
     'filter_col': 1,
     'category_col': 2,
     'value_cols': [3, 4, 5],
+    'multi_filter': True,
     'unit_prefix_en': '$',
     'unit_en': 'M',
     'unit_prefix_he': '$',
@@ -192,4 +178,4 @@ ecat['datasets'].append({
     'chronological_asc': False
 })
 ecat_p.write_text(json.dumps(ecat, ensure_ascii=False, indent=2), encoding='utf-8')
-print(f"\nDone: {len(rows_en)} rows | span={span} | partners={len(partner_order)} | catalog modules={len(ecat['datasets'])}")
+print(f"\nDone: {len(rows_en)} rows | span={span} | partners={len(partner_order)}")
