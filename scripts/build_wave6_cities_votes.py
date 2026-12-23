@@ -126,6 +126,8 @@ def main():
     for i, city_en in enumerate(ref_en_cities):
         city_he = ref_he_cities[i] if i < len(ref_he_cities) else city_en
         r = cec_by_city.get(norm_he(city_he))
+        if not r and "מודיעין" in city_he:
+            r = next((v for k, v in cec_by_city.items() if ("מודיעין" in k and "רעות" in k) or ("ןיעידומ" in k and "תוער" in k)), None)
         if not r:
             missing.append(city_he)
             continue
