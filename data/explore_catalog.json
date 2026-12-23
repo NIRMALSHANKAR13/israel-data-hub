@@ -412,6 +412,45 @@
       "unit_he": "מיליון",
       "default_top_n": 15,
       "chronological_asc": false
+    },
+    {
+      "id": "explore_knesset_localities",
+      "title_en": "Knesset Elections by Locality & Locality Type (K19–K25)",
+      "title_he": "בחירות לכנסת לפי רשות מקומית וסוג יישוב (כנסות 19–25)",
+      "subtitle_en": "Interactive geo-bubble map and rankings of voter turnout and 7 party blocs across 170 Israeli municipalities by election and locality type.",
+      "subtitle_he": "מפה גאוגרפית ודירוגים של אחוזי הצבעה ו-7 גושי מפלגות ב-170 רשויות מקומיות לפי מערכת בחירות וסוג יישוב.",
+      "span": "2013–2022 (K19–K25)",
+      "source_en": "Central Elections Committee (CEC, data.gov.il) & CBS Local Authorities",
+      "source_he": "ועדת הבחירות המרכזית (data.gov.il) והלמ\"ס",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_knesset_localities_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_knesset_localities_he.csv",
+      "time_col": 0,
+      "filter_col": 1,
+      "category_col": 2,
+      "value_cols": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        3
+      ],
+      "size_col": 3,
+      "detail_col": 12,
+      "unit_prefix_en": "",
+      "unit_en": "",
+      "unit_prefix_he": "",
+      "unit_he": "",
+      "default_top_n": 15,
+      "chronological_asc": false,
+      "map_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/israel_districts.geojson",
+      "map_name": "israel_districts",
+      "map_mode": "scatter",
+      "coords_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/localities_coords.json",
+      "default_view": "map"
     }
   ]
 }
