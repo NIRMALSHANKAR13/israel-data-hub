@@ -1,4 +1,338 @@
 Election,Locality Type,Local Authority,Valid Ballots,Voter Turnout (%),Yisrael Beiteinu (%),Likud (%),Secular Center (%),Haredi Bloc (%),Religious Zionism (%),Left Bloc (%),Arab Lists (%),Top Blocs & Locality Profile
+K26 (Oct 2026),All Localities,Abu Ghosh,4305,77.97,0.14,1.16,2.16,0.07,0.09,4.11,91.43,1st: Arab Lists (91.4%) · 2nd: Left Bloc (4.1%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Abu Ghosh,4305,77.97,0.14,1.16,2.16,0.07,0.09,4.11,91.43,1st: Arab Lists (91.4%) · 2nd: Left Bloc (4.1%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Abu Sinan,7912,73.22,7.14,6.4,9.49,0.1,1.57,2.24,71.65,1st: Arab Lists (71.7%) · 2nd: Secular Center (9.5%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Abu Sinan,7912,73.22,7.14,6.4,9.49,0.1,1.57,2.24,71.65,1st: Arab Lists (71.7%) · 2nd: Secular Center (9.5%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Afula,35586,70.85,10.01,37.89,17.66,14.01,12.05,1.72,0.6,1st: Likud (37.9%) · 2nd: Secular Center (17.7%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Afula,35586,70.85,10.01,37.89,17.66,14.01,12.05,1.72,0.6,1st: Likud (37.9%) · 2nd: Secular Center (17.7%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Akko,30540,67.42,7.37,30.34,10.29,5.35,8.4,1.67,33.44,1st: Arab Lists (33.4%) · 2nd: Likud (30.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Akko,30540,67.42,7.37,30.34,10.29,5.35,8.4,1.67,33.44,1st: Arab Lists (33.4%) · 2nd: Likud (30.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Alfe Menashe,4890,77.04,8.57,25.69,40.2,1.86,10.82,4.27,0.14,1st: Secular Center (40.2%) · 2nd: Likud (25.7%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Alfe Menashe,4890,77.04,8.57,25.69,40.2,1.86,10.82,4.27,0.14,1st: Secular Center (40.2%) · 2nd: Likud (25.7%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Ar'ara,12266,79.48,0.01,0.2,0.16,0.05,0.02,1.48,97.26,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.5%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Ar'ara,12266,79.48,0.01,0.2,0.16,0.05,0.02,1.48,97.26,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.5%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Arad,14806,65.85,15.91,14.03,19.16,33.79,7.13,2.94,2.76,1st: Haredi Bloc (33.8%) · 2nd: Secular Center (19.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Arad,14806,65.85,15.91,14.03,19.16,33.79,7.13,2.94,2.76,1st: Haredi Bloc (33.8%) · 2nd: Secular Center (19.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Ari'el,11510,67.76,14.47,34.11,18.47,1.59,21.75,1.34,0.15,1st: Likud (34.1%) · 2nd: Religious Zionism (21.8%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Ari'el,11510,67.76,14.47,34.11,18.47,1.59,21.75,1.34,0.15,1st: Likud (34.1%) · 2nd: Religious Zionism (21.8%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Arrabe,16137,80.23,0.02,0.1,0.16,0.07,0.01,0.87,98.07,1st: Arab Lists (98.1%) · 2nd: Left Bloc (0.9%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Arrabe,16137,80.23,0.02,0.1,0.16,0.07,0.01,0.87,98.07,1st: Arab Lists (98.1%) · 2nd: Left Bloc (0.9%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Ashdod,127122,68.48,12.41,30.2,18.34,22.53,10.09,1.17,0.08,1st: Likud (30.2%) · 2nd: Haredi Bloc (22.5%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Ashdod,127122,68.48,12.41,30.2,18.34,22.53,10.09,1.17,0.08,1st: Likud (30.2%) · 2nd: Haredi Bloc (22.5%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Ashqelon,94137,68.94,11.79,39.63,18.41,6.96,14.86,1.5,0.15,1st: Likud (39.6%) · 2nd: Secular Center (18.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Ashqelon,94137,68.94,11.79,39.63,18.41,6.96,14.86,1.5,0.15,1st: Likud (39.6%) · 2nd: Secular Center (18.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Azor,7301,73.04,5.47,33.12,31.41,9.23,10.42,3.55,0.26,1st: Likud (33.1%) · 2nd: Secular Center (31.4%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Azor,7301,73.04,5.47,33.12,31.41,9.23,10.42,3.55,0.26,1st: Likud (33.1%) · 2nd: Secular Center (31.4%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Basmat Tab'un,4635,77.36,1.81,0.32,1.25,0.11,0.02,2.85,92.3,1st: Arab Lists (92.3%) · 2nd: Left Bloc (2.9%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Basmat Tab'un,4635,77.36,1.81,0.32,1.25,0.11,0.02,2.85,92.3,1st: Arab Lists (92.3%) · 2nd: Left Bloc (2.9%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Bat Yam,71087,55.21,14.57,33.51,26.19,6.92,9.56,2.98,0.59,1st: Likud (33.5%) · 2nd: Secular Center (26.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Bat Yam,71087,55.21,14.57,33.51,26.19,6.92,9.56,2.98,0.59,1st: Likud (33.5%) · 2nd: Secular Center (26.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Be'er Sheva,113940,66.85,9.41,39.23,20.0,5.45,15.61,2.53,1.59,1st: Likud (39.2%) · 2nd: Secular Center (20.0%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Be'er Sheva,113940,66.85,9.41,39.23,20.0,5.45,15.61,2.53,1.59,1st: Likud (39.2%) · 2nd: Secular Center (20.0%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Be'er Toviyya,390,82.66,3.33,10.26,51.79,0.26,4.62,22.82,1.54,1st: Secular Center (51.8%) · 2nd: Left Bloc (22.8%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Be'er Toviyya,390,82.66,3.33,10.26,51.79,0.26,4.62,22.82,1.54,1st: Secular Center (51.8%) · 2nd: Left Bloc (22.8%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Be'er Ya'aqov,19829,82.1,5.76,32.35,33.2,5.65,12.01,2.52,0.15,1st: Secular Center (33.2%) · 2nd: Likud (32.4%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Be'er Ya'aqov,19829,82.1,5.76,32.35,33.2,5.65,12.01,2.52,0.15,1st: Secular Center (33.2%) · 2nd: Likud (32.4%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Bene Beraq,97462,77.67,0.4,3.41,1.28,85.52,4.88,0.2,0.03,1st: Haredi Bloc (85.5%) · 2nd: Religious Zionism (4.9%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Bene Beraq,97462,77.67,0.4,3.41,1.28,85.52,4.88,0.2,0.03,1st: Haredi Bloc (85.5%) · 2nd: Religious Zionism (4.9%) | Haredi Localities
+K26 (Oct 2026),All Localities,Bet Dagan,4508,78.8,4.06,38.89,27.28,4.95,15.13,2.46,0.07,1st: Likud (38.9%) · 2nd: Secular Center (27.3%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Bet Dagan,4508,78.8,4.06,38.89,27.28,4.95,15.13,2.46,0.07,1st: Likud (38.9%) · 2nd: Secular Center (27.3%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Bet El,3223,80.07,0.31,8.56,1.27,1.77,83.9,0.12,0.09,1st: Religious Zionism (83.9%) · 2nd: Likud (8.6%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Bet El,3223,80.07,0.31,8.56,1.27,1.77,83.9,0.12,0.09,1st: Religious Zionism (83.9%) · 2nd: Likud (8.6%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Bet She'an,11612,75.29,2.33,52.03,7.3,17.36,16.02,0.67,0.34,1st: Likud (52.0%) · 2nd: Haredi Bloc (17.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Bet She'an,11612,75.29,2.33,52.03,7.3,17.36,16.02,0.67,0.34,1st: Likud (52.0%) · 2nd: Haredi Bloc (17.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Bet Shemesh,65511,67.75,1.55,13.95,4.4,56.84,16.18,0.44,0.06,1st: Haredi Bloc (56.8%) · 2nd: Religious Zionism (16.2%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Bet Shemesh,65511,67.75,1.55,13.95,4.4,56.84,16.18,0.44,0.06,1st: Haredi Bloc (56.8%) · 2nd: Religious Zionism (16.2%) | Haredi Localities
+K26 (Oct 2026),All Localities,Betar Illit,28028,80.58,0.06,2.04,0.22,85.84,9.84,0.07,0.01,1st: Haredi Bloc (85.8%) · 2nd: Religious Zionism (9.8%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Betar Illit,28028,80.58,0.06,2.04,0.22,85.84,9.84,0.07,0.01,1st: Haredi Bloc (85.8%) · 2nd: Religious Zionism (9.8%) | Haredi Localities
+K26 (Oct 2026),All Localities,Bi'ne,5473,84.76,0.29,0.37,0.22,0.02,0.05,0.97,97.59,1st: Arab Lists (97.6%) · 2nd: Left Bloc (1.0%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Bi'ne,5473,84.76,0.29,0.37,0.22,0.02,0.05,0.97,97.59,1st: Arab Lists (97.6%) · 2nd: Left Bloc (1.0%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Buq'ata,1115,48.83,58.48,13.45,18.65,0.9,0.18,3.05,1.43,1st: Yisrael Beiteinu (58.5%) · 2nd: Secular Center (18.6%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Buq'ata,1115,48.83,58.48,13.45,18.65,0.9,0.18,3.05,1.43,1st: Yisrael Beiteinu (58.5%) · 2nd: Secular Center (18.6%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Deir Hanna,7165,85.23,0.39,0.5,1.07,0.14,0.07,2.4,94.67,1st: Arab Lists (94.7%) · 2nd: Left Bloc (2.4%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Deir Hanna,7165,85.23,0.39,0.5,1.07,0.14,0.07,2.4,94.67,1st: Arab Lists (94.7%) · 2nd: Left Bloc (2.4%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Dimona,20976,68.66,5.12,51.9,11.68,9.25,16.11,0.88,0.7,1st: Likud (51.9%) · 2nd: Religious Zionism (16.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Dimona,20976,68.66,5.12,51.9,11.68,9.25,16.11,0.88,0.7,1st: Likud (51.9%) · 2nd: Religious Zionism (16.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Efrat,6321,76.06,2.33,14.95,15.16,1.38,49.96,0.73,0.08,1st: Religious Zionism (50.0%) · 2nd: Secular Center (15.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Efrat,6321,76.06,2.33,14.95,15.16,1.38,49.96,0.73,0.08,1st: Religious Zionism (50.0%) · 2nd: Secular Center (15.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Eilabun,3555,80.09,2.05,2.05,7.26,0.03,0.37,22.48,64.7,1st: Arab Lists (64.7%) · 2nd: Left Bloc (22.5%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Eilabun,3555,80.09,2.05,2.05,7.26,0.03,0.37,22.48,64.7,1st: Arab Lists (64.7%) · 2nd: Left Bloc (22.5%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Ein Mahel,8760,83.98,0.0,0.16,0.07,0.05,0.03,0.45,98.8,1st: Arab Lists (98.8%) · 2nd: Left Bloc (0.5%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Ein Mahel,8760,83.98,0.0,0.16,0.07,0.05,0.03,0.45,98.8,1st: Arab Lists (98.8%) · 2nd: Left Bloc (0.5%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Ein Qiniyye,386,46.39,36.53,8.29,15.28,0.0,0.26,7.25,1.81,1st: Yisrael Beiteinu (36.5%) · 2nd: Secular Center (15.3%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Ein Qiniyye,386,46.39,36.53,8.29,15.28,0.0,0.26,7.25,1.81,1st: Yisrael Beiteinu (36.5%) · 2nd: Secular Center (15.3%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,El'ad,22902,84.64,0.1,4.67,0.53,76.94,14.98,0.11,0.01,1st: Haredi Bloc (76.9%) · 2nd: Religious Zionism (15.0%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,El'ad,22902,84.64,0.1,4.67,0.53,76.94,14.98,0.11,0.01,1st: Haredi Bloc (76.9%) · 2nd: Religious Zionism (15.0%) | Haredi Localities
+K26 (Oct 2026),All Localities,Elat,27546,51.29,6.66,42.19,26.9,3.46,10.9,2.67,1.69,1st: Likud (42.2%) · 2nd: Secular Center (26.9%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Elat,27546,51.29,6.66,42.19,26.9,3.46,10.9,2.67,1.69,1st: Likud (42.2%) · 2nd: Secular Center (26.9%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Elqana,2553,82.16,1.76,17.2,10.11,1.33,54.95,0.16,0.08,1st: Religious Zionism (55.0%) · 2nd: Likud (17.2%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Elqana,2553,82.16,1.76,17.2,10.11,1.33,54.95,0.16,0.08,1st: Religious Zionism (55.0%) · 2nd: Likud (17.2%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Elyakhin,2230,81.4,2.06,42.65,18.34,12.65,15.02,3.14,0.13,1st: Likud (42.6%) · 2nd: Secular Center (18.3%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Elyakhin,2230,81.4,2.06,42.65,18.34,12.65,15.02,3.14,0.13,1st: Likud (42.6%) · 2nd: Secular Center (18.3%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Even Yehuda,9160,77.86,4.92,16.45,53.08,0.85,5.03,14.77,0.29,1st: Secular Center (53.1%) · 2nd: Likud (16.4%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Even Yehuda,9160,77.86,4.92,16.45,53.08,0.85,5.03,14.77,0.29,1st: Secular Center (53.1%) · 2nd: Likud (16.4%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Fassuta,2029,72.64,11.29,1.68,4.44,0.05,0.39,18.14,62.49,1st: Arab Lists (62.5%) · 2nd: Left Bloc (18.1%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Fassuta,2029,72.64,11.29,1.68,4.44,0.05,0.39,18.14,62.49,1st: Arab Lists (62.5%) · 2nd: Left Bloc (18.1%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Fureidis,7723,78.35,0.01,0.27,0.49,0.05,0.01,1.74,96.28,1st: Arab Lists (96.3%) · 2nd: Left Bloc (1.7%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Fureidis,7723,78.35,0.01,0.27,0.49,0.05,0.01,1.74,96.28,1st: Arab Lists (96.3%) · 2nd: Left Bloc (1.7%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Gan Yavne,15610,78.95,5.85,32.9,32.89,3.33,13.8,3.17,0.15,1st: Likud (32.9%) · 2nd: Secular Center (32.9%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Gan Yavne,15610,78.95,5.85,32.9,32.89,3.33,13.8,3.17,0.15,1st: Likud (32.9%) · 2nd: Secular Center (32.9%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Ganne Tiqwa,14994,81.5,5.58,17.07,49.84,5.67,6.78,9.53,0.19,1st: Secular Center (49.8%) · 2nd: Likud (17.1%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Ganne Tiqwa,14994,81.5,5.58,17.07,49.84,5.67,6.78,9.53,0.19,1st: Secular Center (49.8%) · 2nd: Likud (17.1%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Gedera,17462,78.93,6.08,28.53,34.96,3.1,13.59,6.02,0.29,1st: Secular Center (35.0%) · 2nd: Likud (28.5%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Gedera,17462,78.93,6.08,28.53,34.96,3.1,13.59,6.02,0.29,1st: Secular Center (35.0%) · 2nd: Likud (28.5%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Giv'at Shemu'el,17944,79.38,4.25,19.79,29.29,5.29,24.06,4.54,0.31,1st: Secular Center (29.3%) · 2nd: Religious Zionism (24.1%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Giv'at Shemu'el,17944,79.38,4.25,19.79,29.29,5.29,24.06,4.54,0.31,1st: Secular Center (29.3%) · 2nd: Religious Zionism (24.1%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Giv'at Ze'ev,11446,79.75,1.45,20.12,6.84,45.31,21.0,0.65,0.05,1st: Haredi Bloc (45.3%) · 2nd: Religious Zionism (21.0%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Giv'at Ze'ev,11446,79.75,1.45,20.12,6.84,45.31,21.0,0.65,0.05,1st: Haredi Bloc (45.3%) · 2nd: Religious Zionism (21.0%) | Haredi Localities
+K26 (Oct 2026),All Localities,Giv'atayim,37579,73.98,5.55,11.56,53.5,0.99,3.98,19.39,0.59,1st: Secular Center (53.5%) · 2nd: Left Bloc (19.4%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Giv'atayim,37579,73.98,5.55,11.56,53.5,0.99,3.98,19.39,0.59,1st: Secular Center (53.5%) · 2nd: Left Bloc (19.4%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Hadera,58351,69.11,8.36,35.69,27.36,6.5,10.42,4.01,0.58,1st: Likud (35.7%) · 2nd: Secular Center (27.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Hadera,58351,69.11,8.36,35.69,27.36,6.5,10.42,4.01,0.58,1st: Likud (35.7%) · 2nd: Secular Center (27.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Haifa,164847,61.88,10.04,18.15,34.62,5.38,5.98,10.4,10.89,1st: Secular Center (34.6%) · 2nd: Likud (18.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Haifa,164847,61.88,10.04,18.15,34.62,5.38,5.98,10.4,10.89,1st: Secular Center (34.6%) · 2nd: Likud (18.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Har Adar,2584,78.33,5.96,17.45,46.17,0.7,6.54,15.67,0.27,1st: Secular Center (46.2%) · 2nd: Likud (17.4%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Har Adar,2584,78.33,5.96,17.45,46.17,0.7,6.54,15.67,0.27,1st: Secular Center (46.2%) · 2nd: Likud (17.4%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Harish,17310,76.7,5.47,22.26,20.59,14.25,24.29,3.44,1.5,1st: Religious Zionism (24.3%) · 2nd: Likud (22.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Harish,17310,76.7,5.47,22.26,20.59,14.25,24.29,3.44,1.5,1st: Religious Zionism (24.3%) · 2nd: Likud (22.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Hazor Hagelilit,5710,74.46,2.85,47.3,8.18,22.7,14.66,0.58,0.23,1st: Likud (47.3%) · 2nd: Haredi Bloc (22.7%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Hazor Hagelilit,5710,74.46,2.85,47.3,8.18,22.7,14.66,0.58,0.23,1st: Likud (47.3%) · 2nd: Haredi Bloc (22.7%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Herzliyya,68906,71.36,6.13,17.89,51.22,2.33,5.38,12.08,0.34,1st: Secular Center (51.2%) · 2nd: Likud (17.9%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Herzliyya,68906,71.36,6.13,17.89,51.22,2.33,5.38,12.08,0.34,1st: Secular Center (51.2%) · 2nd: Likud (17.9%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Hod Hasharon,41771,79.48,5.83,14.88,54.45,1.37,4.82,13.96,0.28,1st: Secular Center (54.5%) · 2nd: Likud (14.9%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Hod Hasharon,41771,79.48,5.83,14.88,54.45,1.37,4.82,13.96,0.28,1st: Secular Center (54.5%) · 2nd: Likud (14.9%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Holon,111064,68.97,7.74,32.73,31.72,7.78,9.9,3.78,0.17,1st: Likud (32.7%) · 2nd: Secular Center (31.7%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Holon,111064,68.97,7.74,32.73,31.72,7.78,9.9,3.78,0.17,1st: Likud (32.7%) · 2nd: Secular Center (31.7%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Hura,9165,80.59,0.01,0.21,0.31,0.05,0.01,1.08,97.35,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.1%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Hura,9165,80.59,0.01,0.21,0.31,0.05,0.01,1.08,97.35,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.1%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Hurfeish,3148,60.96,31.42,10.39,34.02,0.0,1.27,8.23,3.78,1st: Secular Center (34.0%) · 2nd: Yisrael Beiteinu (31.4%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Hurfeish,3148,60.96,31.42,10.39,34.02,0.0,1.27,8.23,3.78,1st: Secular Center (34.0%) · 2nd: Yisrael Beiteinu (31.4%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,I'billin,7982,77.52,6.78,1.04,1.52,0.06,0.05,5.11,84.29,1st: Arab Lists (84.3%) · 2nd: Yisrael Beiteinu (6.8%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,I'billin,7982,77.52,6.78,1.04,1.52,0.06,0.05,5.11,84.29,1st: Arab Lists (84.3%) · 2nd: Yisrael Beiteinu (6.8%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Iksal,9231,82.11,0.01,0.19,0.27,0.12,0.0,0.67,98.32,1st: Arab Lists (98.3%) · 2nd: Left Bloc (0.7%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Iksal,9231,82.11,0.01,0.19,0.27,0.12,0.0,0.67,98.32,1st: Arab Lists (98.3%) · 2nd: Left Bloc (0.7%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Ilut,4851,77.28,0.02,0.29,0.45,0.04,0.04,0.35,97.63,1st: Arab Lists (97.6%) · 2nd: Secular Center (0.5%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Ilut,4851,77.28,0.02,0.29,0.45,0.04,0.04,0.35,97.63,1st: Arab Lists (97.6%) · 2nd: Secular Center (0.5%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Immanu'el,2609,77.68,0.08,4.56,0.34,68.3,25.3,0.08,0.04,1st: Haredi Bloc (68.3%) · 2nd: Religious Zionism (25.3%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Immanu'el,2609,77.68,0.08,4.56,0.34,68.3,25.3,0.08,0.04,1st: Haredi Bloc (68.3%) · 2nd: Religious Zionism (25.3%) | Haredi Localities
+K26 (Oct 2026),All Localities,Isifya,7326,72.74,6.78,4.08,65.7,0.05,0.14,4.31,17.76,1st: Secular Center (65.7%) · 2nd: Arab Lists (17.8%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Isifya,7326,72.74,6.78,4.08,65.7,0.05,0.14,4.31,17.76,1st: Secular Center (65.7%) · 2nd: Arab Lists (17.8%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Jerusalem,299423,65.95,2.49,16.92,12.9,37.21,14.14,5.27,4.56,1st: Haredi Bloc (37.2%) · 2nd: Likud (16.9%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Jerusalem,299423,65.95,2.49,16.92,12.9,37.21,14.14,5.27,4.56,1st: Haredi Bloc (37.2%) · 2nd: Likud (16.9%) | Haredi Localities
+K26 (Oct 2026),All Localities,Kabul,8169,85.8,0.04,0.07,0.31,0.01,0.04,0.42,98.6,1st: Arab Lists (98.6%) · 2nd: Left Bloc (0.4%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kabul,8169,85.8,0.04,0.07,0.31,0.01,0.04,0.42,98.6,1st: Arab Lists (98.6%) · 2nd: Left Bloc (0.4%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Kafar Bara,2427,84.9,0.04,0.08,0.58,0.58,0.0,1.94,96.62,1st: Arab Lists (96.6%) · 2nd: Left Bloc (1.9%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kafar Bara,2427,84.9,0.04,0.08,0.58,0.58,0.0,1.94,96.62,1st: Arab Lists (96.6%) · 2nd: Left Bloc (1.9%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Kafar Kama,1656,60.22,3.68,0.6,41.55,0.12,0.06,24.52,25.79,1st: Secular Center (41.5%) · 2nd: Arab Lists (25.8%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kafar Kama,1656,60.22,3.68,0.6,41.55,0.12,0.06,24.52,25.79,1st: Secular Center (41.5%) · 2nd: Arab Lists (25.8%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Kafar Kanna,14012,80.61,0.36,0.39,0.3,0.07,0.01,1.8,96.62,1st: Arab Lists (96.6%) · 2nd: Left Bloc (1.8%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kafar Kanna,14012,80.61,0.36,0.39,0.3,0.07,0.01,1.8,96.62,1st: Arab Lists (96.6%) · 2nd: Left Bloc (1.8%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Kafar Manda,13031,86.41,0.71,0.14,0.05,0.05,0.03,1.03,97.33,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.0%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kafar Manda,13031,86.41,0.71,0.14,0.05,0.05,0.03,1.03,97.33,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.0%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Kafar Qara,12461,82.61,0.05,0.15,0.24,0.08,0.02,1.69,97.09,1st: Arab Lists (97.1%) · 2nd: Left Bloc (1.7%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kafar Qara,12461,82.61,0.05,0.15,0.24,0.08,0.02,1.69,97.09,1st: Arab Lists (97.1%) · 2nd: Left Bloc (1.7%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Kafar Qasem,15616,85.93,0.03,0.1,0.24,0.03,0.03,2.27,96.84,1st: Arab Lists (96.8%) · 2nd: Left Bloc (2.3%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kafar Qasem,15616,85.93,0.03,0.1,0.24,0.03,0.03,2.27,96.84,1st: Arab Lists (96.8%) · 2nd: Left Bloc (2.3%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Kafar Yasif,6563,78.01,1.66,1.4,2.85,0.05,0.03,6.26,87.23,1st: Arab Lists (87.2%) · 2nd: Left Bloc (6.3%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kafar Yasif,6563,78.01,1.66,1.4,2.85,0.05,0.03,6.26,87.23,1st: Arab Lists (87.2%) · 2nd: Left Bloc (6.3%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Karmi'el,27534,64.26,17.05,26.9,29.3,5.57,8.42,3.69,3.37,1st: Secular Center (29.3%) · 2nd: Likud (26.9%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Karmi'el,27534,64.26,17.05,26.9,29.3,5.57,8.42,3.69,3.37,1st: Secular Center (29.3%) · 2nd: Likud (26.9%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Kefar Sava,62920,74.84,6.76,18.53,47.31,2.2,6.58,13.06,0.39,1st: Secular Center (47.3%) · 2nd: Likud (18.5%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Kefar Sava,62920,74.84,6.76,18.53,47.31,2.2,6.58,13.06,0.39,1st: Secular Center (47.3%) · 2nd: Likud (18.5%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Kefar Shemaryahu,1405,70.99,5.12,9.61,63.06,0.5,2.06,15.37,1.14,1st: Secular Center (63.1%) · 2nd: Left Bloc (15.4%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Kefar Shemaryahu,1405,70.99,5.12,9.61,63.06,0.5,2.06,15.37,1.14,1st: Secular Center (63.1%) · 2nd: Left Bloc (15.4%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Kefar Tavor,2803,77.39,6.14,17.37,49.02,0.75,7.53,10.02,0.96,1st: Secular Center (49.0%) · 2nd: Likud (17.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Kefar Tavor,2803,77.39,6.14,17.37,49.02,0.75,7.53,10.02,0.96,1st: Secular Center (49.0%) · 2nd: Likud (17.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Kefar Weradim,3588,73.7,6.49,10.01,47.94,0.2,5.91,20.37,3.46,1st: Secular Center (47.9%) · 2nd: Left Bloc (20.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Kefar Weradim,3588,73.7,6.49,10.01,47.94,0.2,5.91,20.37,3.46,1st: Secular Center (47.9%) · 2nd: Left Bloc (20.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Kefar Yona,16662,78.57,6.03,29.13,38.45,2.95,10.46,5.32,0.14,1st: Secular Center (38.5%) · 2nd: Likud (29.1%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Kefar Yona,16662,78.57,6.03,29.13,38.45,2.95,10.46,5.32,0.14,1st: Secular Center (38.5%) · 2nd: Likud (29.1%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Kokhav Ya'ir,6160,79.3,5.44,12.03,53.75,0.34,5.86,16.22,0.24,1st: Secular Center (53.8%) · 2nd: Left Bloc (16.2%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Kokhav Ya'ir,6160,79.3,5.44,12.03,53.75,0.34,5.86,16.22,0.24,1st: Secular Center (53.8%) · 2nd: Left Bloc (16.2%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Kuseife,9926,85.84,0.03,0.26,0.59,0.12,0.01,1.11,96.99,1st: Arab Lists (97.0%) · 2nd: Left Bloc (1.1%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Kuseife,9926,85.84,0.03,0.26,0.59,0.12,0.01,1.11,96.99,1st: Arab Lists (97.0%) · 2nd: Left Bloc (1.1%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Laqye,8529,82.32,0.32,0.16,0.05,0.05,0.02,0.34,98.37,1st: Arab Lists (98.4%) · 2nd: Left Bloc (0.3%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Laqye,8529,82.32,0.32,0.16,0.05,0.05,0.02,0.34,98.37,1st: Arab Lists (98.4%) · 2nd: Left Bloc (0.3%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Lehavim,4341,74.76,5.53,16.56,46.39,0.39,8.09,13.25,4.05,1st: Secular Center (46.4%) · 2nd: Likud (16.6%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Lehavim,4341,74.76,5.53,16.56,46.39,0.39,8.09,13.25,4.05,1st: Secular Center (46.4%) · 2nd: Likud (16.6%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Lod,45317,71.07,6.85,24.86,9.89,12.02,14.5,1.28,25.19,1st: Arab Lists (25.2%) · 2nd: Likud (24.9%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Lod,45317,71.07,6.85,24.86,9.89,12.02,14.5,1.28,25.19,1st: Arab Lists (25.2%) · 2nd: Likud (24.9%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Ma'ale Adummim,21274,73.38,4.89,42.39,13.05,6.76,24.71,0.95,0.06,1st: Likud (42.4%) · 2nd: Religious Zionism (24.7%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Ma'ale Adummim,21274,73.38,4.89,42.39,13.05,6.76,24.71,0.95,0.06,1st: Likud (42.4%) · 2nd: Religious Zionism (24.7%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Ma'ale Efrayim,828,65.44,5.07,26.93,11.23,1.57,46.5,0.85,0.36,1st: Religious Zionism (46.5%) · 2nd: Likud (26.9%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Ma'ale Efrayim,828,65.44,5.07,26.93,11.23,1.57,46.5,0.85,0.36,1st: Religious Zionism (46.5%) · 2nd: Likud (26.9%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Ma'ale Iron,10297,85.37,0.08,0.18,0.11,0.0,0.02,0.9,98.18,1st: Arab Lists (98.2%) · 2nd: Left Bloc (0.9%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Ma'ale Iron,10297,85.37,0.08,0.18,0.11,0.0,0.02,0.9,98.18,1st: Arab Lists (98.2%) · 2nd: Left Bloc (0.9%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Mas'ade,578,44.82,53.46,11.76,23.53,0.0,0.17,5.19,3.11,1st: Yisrael Beiteinu (53.5%) · 2nd: Secular Center (23.5%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Mas'ade,578,44.82,53.46,11.76,23.53,0.0,0.17,5.19,3.11,1st: Yisrael Beiteinu (53.5%) · 2nd: Secular Center (23.5%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Mazkeret Batya,9835,80.38,4.69,21.27,45.2,1.42,10.06,8.92,0.17,1st: Secular Center (45.2%) · 2nd: Likud (21.3%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Mazkeret Batya,9835,80.38,4.69,21.27,45.2,1.42,10.06,8.92,0.17,1st: Secular Center (45.2%) · 2nd: Likud (21.3%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Mazra'a,2671,83.72,0.19,0.22,0.26,0.11,0.04,1.35,97.23,1st: Arab Lists (97.2%) · 2nd: Left Bloc (1.4%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Mazra'a,2671,83.72,0.19,0.22,0.26,0.11,0.04,1.35,97.23,1st: Arab Lists (97.2%) · 2nd: Left Bloc (1.4%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Megiddo,477,77.69,5.03,6.92,59.12,0.21,6.29,14.47,2.1,1st: Secular Center (59.1%) · 2nd: Left Bloc (14.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Megiddo,477,77.69,5.03,6.92,59.12,0.21,6.29,14.47,2.1,1st: Secular Center (59.1%) · 2nd: Left Bloc (14.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Meshhed,5221,81.31,0.15,0.23,0.25,0.46,0.0,0.59,97.72,1st: Arab Lists (97.7%) · 2nd: Left Bloc (0.6%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Meshhed,5221,81.31,0.15,0.23,0.25,0.46,0.0,0.59,97.72,1st: Arab Lists (97.7%) · 2nd: Left Bloc (0.6%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Metar,6590,77.15,4.43,22.15,38.97,0.52,17.37,6.74,1.61,1st: Secular Center (39.0%) · 2nd: Likud (22.1%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Metar,6590,77.15,4.43,22.15,38.97,0.52,17.37,6.74,1.61,1st: Secular Center (39.0%) · 2nd: Likud (22.1%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Metula,938,53.56,7.68,12.9,47.76,0.43,12.15,10.66,0.32,1st: Secular Center (47.8%) · 2nd: Likud (12.9%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Metula,938,53.56,7.68,12.9,47.76,0.43,12.15,10.66,0.32,1st: Secular Center (47.8%) · 2nd: Likud (12.9%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Mevasseret Ziyyon,16322,76.02,4.26,30.04,30.74,3.95,12.52,11.7,0.37,1st: Secular Center (30.7%) · 2nd: Likud (30.0%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Mevasseret Ziyyon,16322,76.02,4.26,30.04,30.74,3.95,12.52,11.7,0.37,1st: Secular Center (30.7%) · 2nd: Likud (30.0%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Mi'elya,2188,80.26,0.87,0.73,4.75,0.09,0.0,19.74,73.22,1st: Arab Lists (73.2%) · 2nd: Left Bloc (19.7%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Mi'elya,2188,80.26,0.87,0.73,4.75,0.09,0.0,19.74,73.22,1st: Arab Lists (73.2%) · 2nd: Left Bloc (19.7%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Migdal,1170,72.63,2.91,44.19,13.76,11.54,20.43,1.62,0.6,1st: Likud (44.2%) · 2nd: Religious Zionism (20.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Migdal,1170,72.63,2.91,44.19,13.76,11.54,20.43,1.62,0.6,1st: Likud (44.2%) · 2nd: Religious Zionism (20.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Migdal Haemeq,16173,69.55,13.6,39.11,15.2,12.33,13.41,1.6,0.09,1st: Likud (39.1%) · 2nd: Secular Center (15.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Migdal Haemeq,16173,69.55,13.6,39.11,15.2,12.33,13.41,1.6,0.09,1st: Likud (39.1%) · 2nd: Secular Center (15.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Mizpe Ramon,2447,61.08,4.82,22.07,19.25,1.1,17.94,15.94,4.41,1st: Likud (22.1%) · 2nd: Secular Center (19.2%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Mizpe Ramon,2447,61.08,4.82,22.07,19.25,1.1,17.94,15.94,4.41,1st: Likud (22.1%) · 2nd: Secular Center (19.2%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Modi'in Illit,32940,84.18,0.03,0.59,0.09,91.08,2.67,0.05,0.02,1st: Haredi Bloc (91.1%) · 2nd: Religious Zionism (2.7%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Modi'in Illit,32940,84.18,0.03,0.59,0.09,91.08,2.67,0.05,0.02,1st: Haredi Bloc (91.1%) · 2nd: Religious Zionism (2.7%) | Haredi Localities
+K26 (Oct 2026),All Localities,Modi'in-Makkabbim-Re'ut,63276,79.13,6.44,17.53,44.96,1.32,11.0,9.15,0.25,1st: Secular Center (45.0%) · 2nd: Likud (17.5%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Modi'in-Makkabbim-Re'ut,63276,79.13,6.44,17.53,44.96,1.32,11.0,9.15,0.25,1st: Secular Center (45.0%) · 2nd: Likud (17.5%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Mughar,11618,64.3,17.65,11.78,19.17,0.14,0.95,6.46,42.2,1st: Arab Lists (42.2%) · 2nd: Secular Center (19.2%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Mughar,11618,64.3,17.65,11.78,19.17,0.14,0.95,6.46,42.2,1st: Arab Lists (42.2%) · 2nd: Secular Center (19.2%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Nahariyya,41347,67.67,11.46,37.17,26.41,4.63,10.65,2.79,0.8,1st: Likud (37.2%) · 2nd: Secular Center (26.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Nahariyya,41347,67.67,11.46,37.17,26.41,4.63,10.65,2.79,0.8,1st: Likud (37.2%) · 2nd: Secular Center (26.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Nahef,8354,82.47,0.05,0.19,0.05,0.02,0.0,0.99,98.08,1st: Arab Lists (98.1%) · 2nd: Left Bloc (1.0%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Nahef,8354,82.47,0.05,0.19,0.05,0.02,0.0,0.99,98.08,1st: Arab Lists (98.1%) · 2nd: Left Bloc (1.0%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Nazareth,44260,73.47,0.52,0.61,0.94,0.19,0.05,3.12,94.14,1st: Arab Lists (94.1%) · 2nd: Left Bloc (3.1%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Nazareth,44260,73.47,0.52,0.61,0.94,0.19,0.05,3.12,94.14,1st: Arab Lists (94.1%) · 2nd: Left Bloc (3.1%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Nes Ziyyona,28814,78.94,5.94,20.63,48.01,2.32,6.93,9.89,0.21,1st: Secular Center (48.0%) · 2nd: Likud (20.6%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Nes Ziyyona,28814,78.94,5.94,20.63,48.01,2.32,6.93,9.89,0.21,1st: Secular Center (48.0%) · 2nd: Likud (20.6%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Nesher,13914,68.78,15.24,29.45,33.03,3.36,7.6,4.58,1.06,1st: Secular Center (33.0%) · 2nd: Likud (29.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Nesher,13914,68.78,15.24,29.45,33.03,3.36,7.6,4.58,1.06,1st: Secular Center (33.0%) · 2nd: Likud (29.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Netanya,129557,60.62,8.97,35.52,24.77,9.83,11.75,2.67,0.12,1st: Likud (35.5%) · 2nd: Secular Center (24.8%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Netanya,129557,60.62,8.97,35.52,24.77,9.83,11.75,2.67,0.12,1st: Likud (35.5%) · 2nd: Secular Center (24.8%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Netivot,28360,79.91,2.91,26.96,4.16,35.65,25.91,0.28,0.08,1st: Haredi Bloc (35.6%) · 2nd: Likud (27.0%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Netivot,28360,79.91,2.91,26.96,4.16,35.65,25.91,0.28,0.08,1st: Haredi Bloc (35.6%) · 2nd: Likud (27.0%) | Haredi Localities
+K26 (Oct 2026),All Localities,Nof Hagalil,25961,61.83,13.73,21.31,11.62,4.03,6.24,4.17,35.27,1st: Arab Lists (35.3%) · 2nd: Likud (21.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Nof Hagalil,25961,61.83,13.73,21.31,11.62,4.03,6.24,4.17,35.27,1st: Arab Lists (35.3%) · 2nd: Likud (21.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Ofaqim,20555,74.81,4.96,33.44,8.09,29.38,18.15,0.56,0.34,1st: Likud (33.4%) · 2nd: Haredi Bloc (29.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Ofaqim,20555,74.81,4.96,33.44,8.09,29.38,18.15,0.56,0.34,1st: Likud (33.4%) · 2nd: Haredi Bloc (29.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Omer,5071,74.56,4.95,22.76,42.93,0.34,8.99,11.54,1.74,1st: Secular Center (42.9%) · 2nd: Likud (22.8%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Omer,5071,74.56,4.95,22.76,42.93,0.34,8.99,11.54,1.74,1st: Secular Center (42.9%) · 2nd: Likud (22.8%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Or Aqiva,14442,71.0,8.09,43.1,21.24,6.28,12.55,2.21,0.22,1st: Likud (43.1%) · 2nd: Secular Center (21.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Or Aqiva,14442,71.0,8.09,43.1,21.24,6.28,12.55,2.21,0.22,1st: Likud (43.1%) · 2nd: Secular Center (21.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Or Yehuda,23733,77.36,3.27,45.39,20.52,11.92,10.88,2.3,0.11,1st: Likud (45.4%) · 2nd: Secular Center (20.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Or Yehuda,23733,77.36,3.27,45.39,20.52,11.92,10.88,2.3,0.11,1st: Likud (45.4%) · 2nd: Secular Center (20.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Oranit,5720,79.09,5.82,20.49,42.95,0.94,13.74,5.19,0.05,1st: Secular Center (43.0%) · 2nd: Likud (20.5%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Oranit,5720,79.09,5.82,20.49,42.95,0.94,13.74,5.19,0.05,1st: Secular Center (43.0%) · 2nd: Likud (20.5%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Peqi'in (buqei'a),3429,70.04,43.51,6.39,15.16,0.03,0.23,7.06,25.9,1st: Yisrael Beiteinu (43.5%) · 2nd: Arab Lists (25.9%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Peqi'in (buqei'a),3429,70.04,43.51,6.39,15.16,0.03,0.23,7.06,25.9,1st: Yisrael Beiteinu (43.5%) · 2nd: Arab Lists (25.9%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Petah Tiqwa,149996,72.98,8.8,25.43,31.1,9.91,13.33,3.78,0.15,1st: Secular Center (31.1%) · 2nd: Likud (25.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Petah Tiqwa,149996,72.98,8.8,25.43,31.1,9.91,13.33,3.78,0.15,1st: Secular Center (31.1%) · 2nd: Likud (25.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Qalansawe,13425,79.74,0.01,0.22,0.6,0.01,0.02,1.24,97.26,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.2%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Qalansawe,13425,79.74,0.01,0.22,0.6,0.01,0.02,1.24,97.26,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.2%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Qarne Shomeron,5440,77.67,3.16,22.81,7.08,2.17,58.18,0.42,0.02,1st: Religious Zionism (58.2%) · 2nd: Likud (22.8%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Qarne Shomeron,5440,77.67,3.16,22.81,7.08,2.17,58.18,0.42,0.02,1st: Religious Zionism (58.2%) · 2nd: Likud (22.8%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Qazrin,4436,63.25,12.67,30.64,21.39,2.48,23.13,2.48,0.29,1st: Likud (30.6%) · 2nd: Religious Zionism (23.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Qazrin,4436,63.25,12.67,30.64,21.39,2.48,23.13,2.48,0.29,1st: Likud (30.6%) · 2nd: Religious Zionism (23.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Qedumim,2297,78.91,0.83,13.5,3.0,1.35,74.49,0.22,0.09,1st: Religious Zionism (74.5%) · 2nd: Likud (13.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Qedumim,2297,78.91,0.83,13.5,3.0,1.35,74.49,0.22,0.09,1st: Religious Zionism (74.5%) · 2nd: Likud (13.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Qiryat Arba,3640,70.3,1.7,21.98,2.12,3.02,64.89,0.36,0.03,1st: Religious Zionism (64.9%) · 2nd: Likud (22.0%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Qiryat Arba,3640,70.3,1.7,21.98,2.12,3.02,64.89,0.36,0.03,1st: Religious Zionism (64.9%) · 2nd: Likud (22.0%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Qiryat Atta,36309,72.42,7.91,40.95,22.63,9.17,11.34,1.7,0.18,1st: Likud (41.0%) · 2nd: Secular Center (22.6%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Qiryat Atta,36309,72.42,7.91,40.95,22.63,9.17,11.34,1.7,0.18,1st: Likud (41.0%) · 2nd: Secular Center (22.6%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Qiryat Bialik,27393,69.95,10.54,31.37,36.74,2.8,7.93,3.85,0.16,1st: Secular Center (36.7%) · 2nd: Likud (31.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Qiryat Bialik,27393,69.95,10.54,31.37,36.74,2.8,7.93,3.85,0.16,1st: Secular Center (36.7%) · 2nd: Likud (31.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Qiryat Eqron,6301,76.87,3.21,48.25,14.9,7.28,18.3,1.33,0.38,1st: Likud (48.2%) · 2nd: Religious Zionism (18.3%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Qiryat Eqron,6301,76.87,3.21,48.25,14.9,7.28,18.3,1.33,0.38,1st: Likud (48.2%) · 2nd: Religious Zionism (18.3%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Qiryat Gat,37231,73.28,7.32,38.97,13.7,17.34,15.8,0.96,0.13,1st: Likud (39.0%) · 2nd: Haredi Bloc (17.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Qiryat Gat,37231,73.28,7.32,38.97,13.7,17.34,15.8,0.96,0.13,1st: Likud (39.0%) · 2nd: Haredi Bloc (17.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Qiryat Mal'akhi,14509,74.67,1.66,39.16,7.78,13.52,32.04,0.5,0.1,1st: Likud (39.2%) · 2nd: Religious Zionism (32.0%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Qiryat Mal'akhi,14509,74.67,1.66,39.16,7.78,13.52,32.04,0.5,0.1,1st: Likud (39.2%) · 2nd: Religious Zionism (32.0%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Qiryat Motzkin,30500,70.89,12.09,31.12,37.58,1.87,7.8,3.41,0.13,1st: Secular Center (37.6%) · 2nd: Likud (31.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Qiryat Motzkin,30500,70.89,12.09,31.12,37.58,1.87,7.8,3.41,0.13,1st: Secular Center (37.6%) · 2nd: Likud (31.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Qiryat Ono,28587,79.0,6.55,17.03,50.65,1.75,5.81,12.5,0.26,1st: Secular Center (50.6%) · 2nd: Likud (17.0%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Qiryat Ono,28587,79.0,6.55,17.03,50.65,1.75,5.81,12.5,0.26,1st: Secular Center (50.6%) · 2nd: Likud (17.0%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Qiryat Shemona,12259,62.13,6.66,48.02,15.44,6.23,14.54,2.22,1.05,1st: Likud (48.0%) · 2nd: Secular Center (15.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Qiryat Shemona,12259,62.13,6.66,48.02,15.44,6.23,14.54,2.22,1.05,1st: Likud (48.0%) · 2nd: Secular Center (15.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Qiryat Tiv'on,12041,75.15,4.35,10.71,47.92,0.87,4.43,25.84,1.26,1st: Secular Center (47.9%) · 2nd: Left Bloc (25.8%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Qiryat Tiv'on,12041,75.15,4.35,10.71,47.92,0.87,4.43,25.84,1.26,1st: Secular Center (47.9%) · 2nd: Left Bloc (25.8%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Qiryat Yam,24486,62.17,16.3,39.43,24.2,2.86,9.33,1.84,0.13,1st: Likud (39.4%) · 2nd: Secular Center (24.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Qiryat Yam,24486,62.17,16.3,39.43,24.2,2.86,9.33,1.84,0.13,1st: Likud (39.4%) · 2nd: Secular Center (24.2%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Qiryat Ye'arim,3110,79.1,0.13,3.18,1.06,80.64,8.78,0.23,0.1,1st: Haredi Bloc (80.6%) · 2nd: Religious Zionism (8.8%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Qiryat Ye'arim,3110,79.1,0.13,3.18,1.06,80.64,8.78,0.23,0.1,1st: Haredi Bloc (80.6%) · 2nd: Religious Zionism (8.8%) | Haredi Localities
+K26 (Oct 2026),All Localities,Ra'annana,53414,71.29,4.56,18.44,47.09,3.64,10.11,9.75,0.17,1st: Secular Center (47.1%) · 2nd: Likud (18.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Ra'annana,53414,71.29,4.56,18.44,47.09,3.64,10.11,9.75,0.17,1st: Secular Center (47.1%) · 2nd: Likud (18.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Rahat,37770,84.79,0.03,0.21,0.28,0.05,0.03,0.53,98.35,1st: Arab Lists (98.3%) · 2nd: Left Bloc (0.5%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Rahat,37770,84.79,0.03,0.21,0.28,0.05,0.03,0.53,98.35,1st: Arab Lists (98.3%) · 2nd: Left Bloc (0.5%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Ramat Gan,106321,71.24,6.75,17.93,46.97,2.74,6.54,12.81,0.56,1st: Secular Center (47.0%) · 2nd: Likud (17.9%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Ramat Gan,106321,71.24,6.75,17.93,46.97,2.74,6.54,12.81,0.56,1st: Secular Center (47.0%) · 2nd: Likud (17.9%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Ramat Hasharon,31011,76.59,4.82,13.04,54.4,2.75,3.58,17.68,0.47,1st: Secular Center (54.4%) · 2nd: Left Bloc (17.7%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Ramat Hasharon,31011,76.59,4.82,13.04,54.4,2.75,3.58,17.68,0.47,1st: Secular Center (54.4%) · 2nd: Left Bloc (17.7%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Ramat Yishay,5039,79.2,6.31,20.12,50.09,0.56,6.99,9.84,0.18,1st: Secular Center (50.1%) · 2nd: Likud (20.1%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Ramat Yishay,5039,79.2,6.31,20.12,50.09,0.56,6.99,9.84,0.18,1st: Secular Center (50.1%) · 2nd: Likud (20.1%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Rame,4730,71.71,8.22,6.26,11.97,0.06,0.13,8.01,64.27,1st: Arab Lists (64.3%) · 2nd: Secular Center (12.0%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Rame,4730,71.71,8.22,6.26,11.97,0.06,0.13,8.01,64.27,1st: Arab Lists (64.3%) · 2nd: Secular Center (12.0%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Ramla,44211,72.24,4.43,37.98,11.57,7.3,11.98,1.77,20.35,1st: Likud (38.0%) · 2nd: Arab Lists (20.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Ramla,44211,72.24,4.43,37.98,11.57,7.3,11.98,1.77,20.35,1st: Likud (38.0%) · 2nd: Arab Lists (20.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Rehovot,86319,73.41,7.53,24.39,32.77,8.37,12.74,7.51,0.37,1st: Secular Center (32.8%) · 2nd: Likud (24.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Rehovot,86319,73.41,7.53,24.39,32.77,8.37,12.74,7.51,0.37,1st: Secular Center (32.8%) · 2nd: Likud (24.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Reine,10057,79.17,0.39,0.6,0.53,0.05,0.05,1.39,96.24,1st: Arab Lists (96.2%) · 2nd: Left Bloc (1.4%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Reine,10057,79.17,0.39,0.6,0.53,0.05,0.05,1.39,96.24,1st: Arab Lists (96.2%) · 2nd: Left Bloc (1.4%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Rekhasim,6825,87.52,0.21,4.76,1.27,87.41,4.92,0.12,0.01,1st: Haredi Bloc (87.4%) · 2nd: Religious Zionism (4.9%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Rekhasim,6825,87.52,0.21,4.76,1.27,87.41,4.92,0.12,0.01,1st: Haredi Bloc (87.4%) · 2nd: Religious Zionism (4.9%) | Haredi Localities
+K26 (Oct 2026),All Localities,Rishon Leziyyon,159205,71.69,9.74,29.39,37.82,3.26,8.97,3.94,0.12,1st: Secular Center (37.8%) · 2nd: Likud (29.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Rishon Leziyyon,159205,71.69,9.74,29.39,37.82,3.26,8.97,3.94,0.12,1st: Secular Center (37.8%) · 2nd: Likud (29.4%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Rosh Haayin,44447,82.45,5.03,28.97,31.68,7.42,15.57,4.55,0.14,1st: Secular Center (31.7%) · 2nd: Likud (29.0%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Rosh Haayin,44447,82.45,5.03,28.97,31.68,7.42,15.57,4.55,0.14,1st: Secular Center (31.7%) · 2nd: Likud (29.0%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Rosh Pinna,1930,74.62,3.83,22.38,37.72,1.5,11.45,16.11,1.61,1st: Secular Center (37.7%) · 2nd: Likud (22.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Rosh Pinna,1930,74.62,3.83,22.38,37.72,1.5,11.45,16.11,1.61,1st: Secular Center (37.7%) · 2nd: Likud (22.4%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Savyon,3018,72.64,5.77,15.51,53.81,1.26,3.68,16.04,0.33,1st: Secular Center (53.8%) · 2nd: Left Bloc (16.0%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Savyon,3018,72.64,5.77,15.51,53.81,1.26,3.68,16.04,0.33,1st: Secular Center (53.8%) · 2nd: Left Bloc (16.0%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Sederot,20474,72.33,5.25,39.44,11.17,7.29,28.74,1.48,0.2,1st: Likud (39.4%) · 2nd: Religious Zionism (28.7%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Sederot,20474,72.33,5.25,39.44,11.17,7.29,28.74,1.48,0.2,1st: Likud (39.4%) · 2nd: Religious Zionism (28.7%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Sha'ab,4854,85.66,0.06,0.16,0.64,0.02,0.02,0.47,97.49,1st: Arab Lists (97.5%) · 2nd: Secular Center (0.6%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Sha'ab,4854,85.66,0.06,0.16,0.64,0.02,0.02,0.47,97.49,1st: Arab Lists (97.5%) · 2nd: Secular Center (0.6%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Shefar'am,25231,76.74,10.45,1.38,3.79,0.04,0.05,3.65,79.62,1st: Arab Lists (79.6%) · 2nd: Yisrael Beiteinu (10.4%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Shefar'am,25231,76.74,10.45,1.38,3.79,0.04,0.05,3.65,79.62,1st: Arab Lists (79.6%) · 2nd: Yisrael Beiteinu (10.4%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Shelomi,4591,71.07,7.23,45.5,17.71,5.82,15.16,1.87,0.28,1st: Likud (45.5%) · 2nd: Secular Center (17.7%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Shelomi,4591,71.07,7.23,45.5,17.71,5.82,15.16,1.87,0.28,1st: Likud (45.5%) · 2nd: Secular Center (17.7%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Shoham,15097,81.73,5.76,17.4,50.35,1.18,8.02,9.42,0.15,1st: Secular Center (50.4%) · 2nd: Likud (17.4%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Shoham,15097,81.73,5.76,17.4,50.35,1.18,8.02,9.42,0.15,1st: Secular Center (50.4%) · 2nd: Likud (17.4%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Tamra,22476,83.96,0.13,0.28,0.49,0.03,0.03,1.45,96.66,1st: Arab Lists (96.7%) · 2nd: Left Bloc (1.4%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Tamra,22476,83.96,0.13,0.28,0.49,0.03,0.03,1.45,96.66,1st: Arab Lists (96.7%) · 2nd: Left Bloc (1.4%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Tayibe,26942,80.66,0.01,0.15,0.13,0.05,0.02,1.59,97.62,1st: Arab Lists (97.6%) · 2nd: Left Bloc (1.6%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Tayibe,26942,80.66,0.01,0.15,0.13,0.05,0.02,1.59,97.62,1st: Arab Lists (97.6%) · 2nd: Left Bloc (1.6%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Tel Aviv - Yafo,309041,65.41,5.09,14.14,44.33,2.98,4.3,21.34,4.05,1st: Secular Center (44.3%) · 2nd: Left Bloc (21.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Tel Aviv - Yafo,309041,65.41,5.09,14.14,44.33,2.98,4.3,21.34,4.05,1st: Secular Center (44.3%) · 2nd: Left Bloc (21.3%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Tel Mond,9445,80.06,4.84,17.61,52.27,1.08,7.05,11.11,0.19,1st: Secular Center (52.3%) · 2nd: Likud (17.6%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Tel Mond,9445,80.06,4.84,17.61,52.27,1.08,7.05,11.11,0.19,1st: Secular Center (52.3%) · 2nd: Likud (17.6%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Tel Sheva,10265,81.21,0.03,0.1,0.08,0.08,0.04,0.33,98.87,1st: Arab Lists (98.9%) · 2nd: Left Bloc (0.3%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Tel Sheva,10265,81.21,0.03,0.1,0.08,0.08,0.04,0.33,98.87,1st: Arab Lists (98.9%) · 2nd: Left Bloc (0.3%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Tiberias,25323,66.71,4.45,40.96,11.69,24.57,12.77,0.78,0.42,1st: Likud (41.0%) · 2nd: Haredi Bloc (24.6%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Tiberias,25323,66.71,4.45,40.96,11.69,24.57,12.77,0.78,0.42,1st: Likud (41.0%) · 2nd: Haredi Bloc (24.6%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Tirat Karmel,18239,74.37,6.41,47.54,21.76,5.23,10.66,1.77,0.52,1st: Likud (47.5%) · 2nd: Secular Center (21.8%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Tirat Karmel,18239,74.37,6.41,47.54,21.76,5.23,10.66,1.77,0.52,1st: Likud (47.5%) · 2nd: Secular Center (21.8%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Tire,16912,81.46,0.05,0.18,0.35,0.01,0.02,3.09,95.71,1st: Arab Lists (95.7%) · 2nd: Left Bloc (3.1%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Tire,16912,81.46,0.05,0.18,0.35,0.01,0.02,3.09,95.71,1st: Arab Lists (95.7%) · 2nd: Left Bloc (3.1%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Tur'an,9100,82.73,0.62,0.19,0.63,0.01,0.1,2.29,95.52,1st: Arab Lists (95.5%) · 2nd: Left Bloc (2.3%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Tur'an,9100,82.73,0.62,0.19,0.63,0.01,0.1,2.29,95.52,1st: Arab Lists (95.5%) · 2nd: Left Bloc (2.3%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Yafi,11614,78.97,0.47,0.98,0.61,0.07,0.02,3.25,92.6,1st: Arab Lists (92.6%) · 2nd: Left Bloc (3.2%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Yafi,11614,78.97,0.47,0.98,0.61,0.07,0.02,3.25,92.6,1st: Arab Lists (92.6%) · 2nd: Left Bloc (3.2%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Yavne,31802,79.86,5.02,35.68,28.84,6.2,13.75,3.25,0.08,1st: Likud (35.7%) · 2nd: Secular Center (28.8%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Yavne,31802,79.86,5.02,35.68,28.84,6.2,13.75,3.25,0.08,1st: Likud (35.7%) · 2nd: Secular Center (28.8%) | Secular / Core Center
+K26 (Oct 2026),All Localities,Yavne'el,2160,75.19,1.34,17.55,13.7,44.26,15.23,3.19,0.37,1st: Haredi Bloc (44.3%) · 2nd: Likud (17.6%) | Haredi Localities
+K26 (Oct 2026),Haredi Localities,Yavne'el,2160,75.19,1.34,17.55,13.7,44.26,15.23,3.19,0.37,1st: Haredi Bloc (44.3%) · 2nd: Likud (17.6%) | Haredi Localities
+K26 (Oct 2026),All Localities,Yeroham,6054,72.0,5.05,35.13,13.1,13.4,19.54,2.05,3.3,1st: Likud (35.1%) · 2nd: Religious Zionism (19.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Yeroham,6054,72.0,5.05,35.13,13.1,13.4,19.54,2.05,3.3,1st: Likud (35.1%) · 2nd: Religious Zionism (19.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Yesud Hama'ala,1037,74.04,5.01,17.07,48.22,0.39,10.8,11.57,0.19,1st: Secular Center (48.2%) · 2nd: Likud (17.1%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Yesud Hama'ala,1037,74.04,5.01,17.07,48.22,0.39,10.8,11.57,0.19,1st: Secular Center (48.2%) · 2nd: Likud (17.1%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Yirka,7652,62.51,25.07,31.87,31.68,0.08,0.46,3.82,4.95,1st: Likud (31.9%) · 2nd: Secular Center (31.7%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Yirka,7652,62.51,25.07,31.87,31.68,0.08,0.46,3.82,4.95,1st: Likud (31.9%) · 2nd: Secular Center (31.7%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Yoqne'am Illit,15200,74.31,11.17,30.06,34.5,2.64,9.51,4.75,0.19,1st: Secular Center (34.5%) · 2nd: Likud (30.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),FSU Strongholds (≥15% 1990+ Imm.),Yoqne'am Illit,15200,74.31,11.17,30.06,34.5,2.64,9.51,4.75,0.19,1st: Secular Center (34.5%) · 2nd: Likud (30.1%) | FSU Strongholds (≥15% 1990+ Imm.)
+K26 (Oct 2026),All Localities,Zarzir,4915,78.38,0.33,0.69,2.34,0.12,0.04,3.64,92.0,1st: Arab Lists (92.0%) · 2nd: Left Bloc (3.6%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Zarzir,4915,78.38,0.33,0.69,2.34,0.12,0.04,3.64,92.0,1st: Arab Lists (92.0%) · 2nd: Left Bloc (3.6%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Zefat,16021,64.16,3.86,28.49,5.95,30.06,25.19,0.77,2.1,1st: Haredi Bloc (30.1%) · 2nd: Likud (28.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),Periphery (Jewish/Mixed),Zefat,16021,64.16,3.86,28.49,5.95,30.06,25.19,0.77,2.1,1st: Haredi Bloc (30.1%) · 2nd: Likud (28.5%) | Periphery (Jewish/Mixed)
+K26 (Oct 2026),All Localities,Zemer,4503,81.7,0.02,0.16,0.22,0.07,0.0,1.02,97.34,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.0%) | Arab & Druze Localities
+K26 (Oct 2026),Arab & Druze Localities,Zemer,4503,81.7,0.02,0.16,0.22,0.07,0.0,1.02,97.34,1st: Arab Lists (97.3%) · 2nd: Left Bloc (1.0%) | Arab & Druze Localities
+K26 (Oct 2026),All Localities,Zikhron Ya'aqov,14995,76.71,4.65,14.48,44.65,9.3,7.02,14.25,0.45,1st: Secular Center (44.6%) · 2nd: Likud (14.5%) | Secular / Core Center
+K26 (Oct 2026),Secular / Core Center,Zikhron Ya'aqov,14995,76.71,4.65,14.48,44.65,9.3,7.02,14.25,0.45,1st: Secular Center (44.6%) · 2nd: Likud (14.5%) | Secular / Core Center
 K25 (Nov 2022),All Localities,Abu Ghosh,2769,55.14,0.07,7.51,1.23,0.25,0.47,2.6,87.14,1st: Arab Lists (87.1%) · 2nd: Likud (7.5%) | Arab & Druze Localities
 K25 (Nov 2022),Arab & Druze Localities,Abu Ghosh,2769,55.14,0.07,7.51,1.23,0.25,0.47,2.6,87.14,1st: Arab Lists (87.1%) · 2nd: Likud (7.5%) | Arab & Druze Localities
 K25 (Nov 2022),All Localities,Abu Sinan,5382,54.51,6.6,7.53,10.48,0.22,0.11,2.16,71.85,1st: Arab Lists (71.8%) · 2nd: Secular Center (10.5%) | Arab & Druze Localities
