@@ -1,4 +1,4 @@
-/* Israel Data Hub: Quantitative Studio Companion UI (v2.4.2 — Cross-Module Nav, Reset, Cascading Selectors, Standard KPIs & Spacing) */
+/* Israel Data Hub: Quantitative Studio Companion UI (v2.5.0 — 2-Step Guided Starter Dropdowns + Cross-Module Nav, Reset, Cascading Selectors & Standard KPIs) */
 (function () {
   'use strict';
 
@@ -51,10 +51,15 @@
         fit: 'Actual vs. Fitted', coef: 'Std. Beta Plot', resid: 'Residuals vs. Fitted',
         lorenz: 'Lorenz Curve', hist: 'Frequency Histogram'
       },
-      presetsLabel: 'Presets:',
+      presetsLabel: 'Not sure where to start?',
+      guidedPickTheme: '— 1. Choose a Theme —',
+      guidedPickItem: n => `— 2. Pick an Analysis (${n}) —`,
+      guidedFeatured: '★ Featured Analyses',
+      guidedConcentration: 'Concentration & Inequality (Gini & HHI)',
+      guidedSpatial: 'Major Cities & Knesset Econometrics',
       btn: { cite: 'Cite', link: 'Copy Link', copy: 'Copy', png: 'PNG', csv: 'Download CSV', md: 'Copy Markdown', tex: 'Copy LaTeX', copied: 'Copied!', close: 'Close', pngHint: 'Long-press or tap image to save on mobile', citeTitle: 'Cite This Analysis' },
       msg: {
-        pick: 'Select a dataset and indicator above to run quantitative diagnostics.',
+        pick: 'Select a dataset and indicator above—or pick a Theme under "Not sure where to start?"—to run quantitative diagnostics.',
         pickPair: 'Select both X and Y indicators to compute OLS regression and lag correlation.',
         pickOls: 'Select Dependent Y and add at least 1 Predictor X (up to 5) on the same axis.',
         pickCs: 'Select any Explore dataset above to compute Gini, HHI, percentiles, and concentration.',
@@ -103,10 +108,15 @@
         fit: 'בפועל מול חזוי', coef: 'מקדמי בטא מתוקננים', resid: 'שאריות מול חזוי',
         lorenz: 'עקומת לורנץ', hist: 'היסטוגרמת שכיחויות'
       },
-      presetsLabel: 'דוגמאות מהירות:',
+      presetsLabel: 'לא יודעים מאיפה להתחיל?',
+      guidedPickTheme: '— 1. בחרו נושא —',
+      guidedPickItem: n => `— 2. בחרו ניתוח (${n}) —`,
+      guidedFeatured: '★ ניתוחים מובילים',
+      guidedConcentration: 'ריכוזיות ואי-שוויון (ג׳יני ו-HHI)',
+      guidedSpatial: 'אקונומטריקה של ערים וכנסות',
       btn: { cite: 'ציטוט', link: 'העתק קישור', copy: 'העתק', png: 'PNG', csv: 'הורדת CSV', md: 'העתק Markdown', tex: 'העתק LaTeX', copied: 'הועתק!', close: 'סגור', pngHint: 'לחיצה ארוכה על התמונה לשמירה בנייד', citeTitle: 'ציטוט הניתוח' },
       msg: {
-        pick: 'בחרו מערך נתונים ומדד למעלה להצגת ניתוח כמותי.',
+        pick: 'בחרו מערך נתונים ומדד למעלה — או בחרו נושא תחת "לא יודעים מאיפה להתחיל?" — להצגת ניתוח כמותי.',
         pickPair: 'בחרו משתנה X ומשתנה Y לחישוב רגרסיית OLS ומתאם פיגור.',
         pickOls: 'בחרו משתנה תלוי Y והוסיפו לפחות משתנה מסביר X אחד (עד 5).',
         pickCs: 'בחרו מערך נתונים לחישוב מדד ג׳יני, HHI, אחוזונים וריכוזיות.',
@@ -127,9 +137,11 @@
       .idh-pane-quant .idh-q-modebar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid var(--idh-border, rgba(128,128,128,0.22)); }
       .idh-pane-quant .idh-q-modebar .idh-q-mode-pill.is-active { background: var(--idh-accent, #7A1C2E) !important; color: #fff !important; border-color: var(--idh-accent, #7A1C2E) !important; }
       .idh-pane-quant .idh-q-subtabs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-bottom: 14px; margin-bottom: 16px; }
-      .idh-pane-quant .idh-q-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 18px; }
-      .idh-pane-quant .idh-q-preset-label { font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.72; margin-inline-end: 4px; }
-      .idh-pane-quant .idh-q-preset-btn { font-size: 12px; padding: 5px 12px; border-radius: 999px; }
+      .idh-pane-quant .idh-q-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 10px 14px; margin-bottom: 16px; border: 1px solid var(--idh-border, rgba(128,128,128,0.25)); border-inline-start: 3px solid var(--idh-accent, #7A1C2E); border-radius: 8px; background: var(--idh-surface-alt, rgba(127,127,127,0.06)); }
+      .idh-pane-quant .idh-q-preset-label { flex: 0 0 auto; white-space: nowrap; font-size: 12.5px; font-weight: 700; color: var(--idh-text, inherit); margin-inline-end: 2px; }
+      .idh-pane-quant .idh-q-guided-arrow { flex: 0 0 auto; font-size: 13px; font-weight: 700; color: var(--idh-muted, #64748b); }
+      .idh-pane-quant .idh-q-guided-sel { width: auto !important; min-width: 195px; flex: 1 1 215px; max-width: 320px; }
+      .idh-pane-quant .idh-q-guided-sel.is-combo { flex: 1.45 1 255px; max-width: 480px; }
       .idh-pane-quant .idh-q-actions-end { margin-inline-start: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
       .idh-pane-quant .idh-q-back-pill, .idh-pane-quant .idh-q-guide-btn, .idh-pane-quant .idh-q-reset-btn { white-space: nowrap; }
       .idh-pane-quant .idh-q-controls { display: flex !important; flex-direction: column; gap: 14px; padding: 18px 20px !important; margin-bottom: 18px !important; border-radius: 10px; }
@@ -176,6 +188,9 @@
       .idh-q-cite-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; font-size: 12px; font-weight: 600; opacity: 0.82; }
       .idh-q-cite-pre { margin: 0; padding: 10px 12px; border-radius: 6px; font-size: 12.5px; line-height: 1.48; white-space: pre-wrap; word-break: break-word; border: 1px solid rgba(128,128,128,0.22); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
       @media (max-width: 780px) {
+        .idh-pane-quant .idh-q-presets { flex-direction: column; align-items: stretch; gap: 7px; padding: 10px 12px; }
+        .idh-pane-quant .idh-q-guided-arrow { display: none; }
+        .idh-pane-quant .idh-q-guided-sel, .idh-pane-quant .idh-q-guided-sel.is-combo { width: 100% !important; min-width: 0; max-width: 100%; flex: 1 1 100%; }
         .idh-pane-quant .idh-q-controls { padding: 14px !important; }
         .idh-pane-quant .idh-q-row, .idh-pane-quant .idh-q-add-row { grid-template-columns: minmax(0, 1fr) !important; }
         .idh-pane-quant .idh-q-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
@@ -488,8 +503,9 @@
     return true;
   }
 
-  function resolvePresets(st) {
-    const out = [];
+  function buildGuidedThemes(st) {
+    const t = T[st.lang], isHe = st.lang === 'he';
+    const themes = [];
     const yr = (st.cmpCat?.datasets || []).filter(d => d.axis === 'YEAR' && d.series && d.series.length);
     const findYr = (re, excludeIds = []) => yr.find(d => !excludeIds.includes(d.id) && re.test(`${d.id} ${d.title_en || ''}`));
     const firstCol = (d, re) => {
@@ -500,7 +516,14 @@
       }
       return d.series[0].col;
     };
+    const dsTitle = d => (isHe ? (d.title_he || d.title_en) : (d.title_en || d.title_he));
+    const serLabel = (d, col) => {
+      const s = (d.series || []).find(x => x.col === col) || d.series?.[0];
+      return s ? (isHe ? (s.he || s.en) : (s.en || s.he)) : '';
+    };
 
+    // 1. Featured Analyses (smart defaults + curated catalog presets as OLS)
+    const featured = [];
     const aliyah = findYr(/aliyah|immigra/i);
     const fiscal = findYr(/fiscal|deficit|budget|debt/i, aliyah ? [aliyah.id] : []);
     const inflation = findYr(/inflation|cpi|consumer price/i, [aliyah?.id, fiscal?.id].filter(Boolean));
@@ -508,58 +531,255 @@
     const labor = findYr(/unemploy|labor|labour|wage|housing/i, [aliyah?.id, fiscal?.id, inflation?.id, gdp?.id].filter(Boolean));
 
     if (aliyah) {
-      out.push({
-        en: 'Aliyah Trend (TS)', he: 'מגמת עלייה (סדרה עתית)',
-        apply: () => { st.sub = 'ts'; st.axis = 'YEAR'; st.ts = { ds: aliyah.id, col: firstCol(aliyah), tr: 'raw' }; }
+      featured.push({
+        id: 'feat_aliyah_ts',
+        label: isHe ? '[סדרה עתית] מגמת עלייה ואבחון חריגים' : '[Time-Series] Aliyah Trend & Diagnostics',
+        apply: () => { st.sub = 'ts'; st.axis = 'YEAR'; st.ts = { dom: aliyah.domain || '', ds: aliyah.id, col: firstCol(aliyah), tr: 'raw' }; }
       });
     }
     if (fiscal && (inflation || gdp)) {
       const yDs = inflation || gdp;
-      out.push({
-        en: inflation ? 'Fiscal Balance vs. Inflation' : 'Fiscal Balance vs. GDP',
-        he: inflation ? 'מאזן פיסקלי מול אינפלציה' : 'מאזן פיסקלי מול תמ״ג',
-        apply: () => { st.sub = 'biv'; st.axis = 'YEAR'; st.biv = { dsX: fiscal.id, colX: firstCol(fiscal, /balance|deficit/i), dsY: yDs.id, colY: firstCol(yDs), view: 'scatter' }; }
+      featured.push({
+        id: 'feat_fiscal_biv',
+        label: isHe
+          ? (inflation ? '[רגרסיית OLS] מאזן פיסקלי מול אינפלציה' : '[רגרסיית OLS] מאזן פיסקלי מול תמ״ג')
+          : (inflation ? '[Bivariate OLS] Fiscal Balance vs. Inflation' : '[Bivariate OLS] Fiscal Balance vs. GDP'),
+        apply: () => { st.sub = 'biv'; st.axis = 'YEAR'; st.biv = { domX: fiscal.domain || '', dsX: fiscal.id, colX: firstCol(fiscal, /balance|deficit/i), domY: yDs.domain || '', dsY: yDs.id, colY: firstCol(yDs), view: 'scatter' }; }
       });
     }
     if (aliyah && (labor || gdp || inflation)) {
       const yDs = labor || gdp || inflation;
-      out.push({
-        en: 'Aliyah Lag Effect (CCF)', he: 'מתאם פיגור לעלייה (CCF)',
-        apply: () => { st.sub = 'biv'; st.axis = 'YEAR'; st.biv = { dsX: aliyah.id, colX: firstCol(aliyah), dsY: yDs.id, colY: firstCol(yDs), view: 'lag' }; }
+      featured.push({
+        id: 'feat_aliyah_ccf',
+        label: isHe ? '[מתאם פיגור CCF] השפעת עלייה בפיגור זמן' : '[Lag CCF] Aliyah Lead/Lag Cross-Correlation',
+        apply: () => { st.sub = 'biv'; st.axis = 'YEAR'; st.biv = { domX: aliyah.domain || '', dsX: aliyah.id, colX: firstCol(aliyah), domY: yDs.domain || '', dsY: yDs.id, colY: firstCol(yDs), view: 'lag' }; }
       });
     }
     const olsPool = [gdp, fiscal, inflation, labor, aliyah].filter(Boolean);
     if (olsPool.length >= 3) {
       const dep = olsPool[0], preds = olsPool.slice(1, 4);
-      out.push({
-        en: 'Macro Multiple OLS (VIF)', he: 'רגרסיית מאקרו מרובה (VIF)',
-        apply: () => { st.sub = 'ols'; st.axis = 'YEAR'; st.ols = { dsY: dep.id, colY: firstCol(dep), xs: preds.map(d => ({ ds: d.id, col: firstCol(d) })), view: 'fit' }; }
+      featured.push({
+        id: 'feat_macro_ols',
+        label: isHe ? '[רגרסיה מרובה VIF] מודל מאקרו-כלכלי משולב' : '[Multiple OLS & VIF] Multi-Factor Macro Regression',
+        apply: () => { st.sub = 'ols'; st.axis = 'YEAR'; st.ols = { domY: dep.domain || '', dsY: dep.id, colY: firstCol(dep), addDom: '', addDs: '', xs: preds.map(d => ({ ds: d.id, col: firstCol(d) })), view: 'fit' }; }
       });
     }
     const expList = st.expCat?.datasets || [];
     const csDs = expList.find(d => /localit|municipal|cit|trade|knesset|election|sector/i.test(`${d.id} ${d.title_en || ''}`)) || expList[0];
     if (csDs) {
-      out.push({
-        en: 'Concentration (Gini & HHI)', he: 'מדדי ריכוזיות (ג׳יני ו-HHI)',
+      featured.push({
+        id: 'feat_cs_gini',
+        label: isHe ? '[ריכוזיות ג׳יני ו-HHI] עקומת לורנץ ונתח מובילים' : '[Gini & HHI] Cross-Sectional Concentration & Lorenz Curve',
         apply: () => { st.sub = 'cs'; st.cs = { dsId: csDs.id, timeIdx: 0, filterIdx: 0, valIdx: 0, view: 'lorenz', csv: null, csvLang: null, periods: [], filters: [] }; }
       });
     }
-    return out;
+    // Add curated catalog presets as Bivariate OLS tests
+    const catPresets = (st.cmpCat?.presets || []).filter(p => getDs(st, p.dsA) && getDs(st, p.dsB));
+    catPresets.forEach((p, idx) => {
+      if (featured.length >= 12) return;
+      featured.push({
+        id: `feat_cat_${idx}`,
+        label: `${isHe ? '[OLS] ' + p.he : '[OLS] ' + p.en} (${t.axes[p.axis] || p.axis})`,
+        apply: () => {
+          const dA = getDs(st, p.dsA), dB = getDs(st, p.dsB);
+          st.sub = 'biv'; st.axis = p.axis;
+          st.biv = { domX: dA?.domain || '', dsX: p.dsA, colX: p.colA, domY: dB?.domain || '', dsY: p.dsB, colY: p.colB, view: 'scatter' };
+        }
+      });
+    });
+    if (featured.length) themes.push({ id: '__featured__', label: t.guidedFeatured, items: featured });
+
+    // 2. One broad theme per catalog domain (Time-Series + Bivariate OLS + Multiple OLS)
+    const domMap = st.cmpCat?.domains || {};
+    Object.keys(domMap).forEach(domKey => {
+      const domLabel = isHe ? (domMap[domKey].he || domKey) : (domMap[domKey].en || domKey);
+      const domDs = (st.cmpCat?.datasets || []).filter(d => d.domain === domKey && d.series?.length);
+      if (!domDs.length) return;
+      const items = [];
+      const seenPairs = new Set();
+
+      // A. Top Time-Series Diagnostics (up to 3 datasets in this domain)
+      domDs.slice(0, 3).forEach((d, idx) => {
+        const col = firstCol(d);
+        items.push({
+          id: `dom_${domKey}_ts_${idx}`,
+          label: `${isHe ? '[סדרה עתית] ' : '[Time-Series] '}${dsTitle(d)} (${t.axes[d.axis] || d.axis})`,
+          apply: () => { st.sub = 'ts'; st.axis = d.axis; st.ts = { dom: domKey, ds: d.id, col, tr: 'raw' }; }
+        });
+      });
+
+      // B. Curated presets linked to this domain -> Bivariate OLS
+      catPresets.forEach((p, idx) => {
+        const dA = getDs(st, p.dsA), dB = getDs(st, p.dsB);
+        if (dA?.domain === domKey || dB?.domain === domKey) {
+          const pk = `${p.axis}|${p.dsA}:${p.colA}|${p.dsB}:${p.colB}`;
+          if (!seenPairs.has(pk) && items.length < 10) {
+            seenPairs.add(pk);
+            items.push({
+              id: `dom_${domKey}_p_${idx}`,
+              label: `★ ${isHe ? '[OLS] ' + p.he : '[OLS] ' + p.en}`,
+              apply: () => {
+                st.sub = 'biv'; st.axis = p.axis;
+                st.biv = { domX: dA?.domain || '', dsX: p.dsA, colX: p.colA, domY: dB?.domain || '', dsY: p.dsB, colY: p.colB, view: 'scatter' };
+              }
+            });
+          }
+        }
+      });
+
+      // C. Auto-paired same-axis Bivariate OLS + Multiple OLS inside this domain
+      const byAxis = {};
+      domDs.forEach(d => { (byAxis[d.axis] = byAxis[d.axis] || []).push(d); });
+      ['YEAR', 'MONTH', 'CITY', 'KNESSET'].forEach(ax => {
+        const list = byAxis[ax] || [];
+        for (let i = 0; i < list.length && items.length < 10; i++) {
+          for (let j = i + 1; j < list.length && items.length < 10; j++) {
+            const dA = list[i], dB = list[j], cA = firstCol(dA), cB = firstCol(dB);
+            const pk = `${ax}|${dA.id}:${cA}|${dB.id}:${cB}`;
+            if (seenPairs.has(pk)) continue;
+            seenPairs.add(pk);
+            items.push({
+              id: `dom_${domKey}_biv_${ax}_${i}_${j}`,
+              label: `${isHe ? '[OLS] ' : '[OLS] '}${dsTitle(dA)} vs. ${dsTitle(dB)} (${t.axes[ax] || ax})`,
+              apply: () => {
+                st.sub = 'biv'; st.axis = ax;
+                st.biv = { domX: domKey, dsX: dA.id, colX: cA, domY: domKey, dsY: dB.id, colY: cB, view: 'scatter' };
+              }
+            });
+          }
+        }
+        // Multiple OLS (VIF) if >= 3 datasets share this axis
+        if (list.length >= 3 && items.length < 12) {
+          const dep = list[0], preds = list.slice(1, 4);
+          items.push({
+            id: `dom_${domKey}_mols_${ax}`,
+            label: `${isHe ? '[רגרסיה מרובה VIF] ' : '[Multiple OLS] '}${dsTitle(dep)} ~ ${preds.length} ${isHe ? 'מסבירים' : 'predictors'} (${t.axes[ax] || ax})`,
+            apply: () => {
+              st.sub = 'ols'; st.axis = ax;
+              st.ols = { domY: domKey, dsY: dep.id, colY: firstCol(dep), addDom: '', addDs: '', xs: preds.map(d => ({ ds: d.id, col: firstCol(d) })), view: 'coef' };
+            }
+          });
+        }
+        // Single dataset with >= 2 series -> internal indicator Bivariate OLS
+        if (list.length === 1 && list[0].series.length >= 2 && items.length < 10) {
+          const dA = list[0], cA = dA.series[0].col, cB = dA.series[1].col;
+          items.push({
+            id: `dom_${domKey}_self_${ax}`,
+            label: `${isHe ? '[OLS] ' : '[OLS] '}${dsTitle(dA)}: ${serLabel(dA, cA)} vs. ${serLabel(dA, cB)}`,
+            apply: () => {
+              st.sub = 'biv'; st.axis = ax;
+              st.biv = { domX: domKey, dsX: dA.id, colX: cA, domY: domKey, dsY: dA.id, colY: cB, view: 'scatter' };
+            }
+          });
+        }
+      });
+
+      if (items.length) themes.push({ id: `dom_${domKey}`, label: domLabel, items });
+    });
+
+    // 3. Concentration & Inequality (every Explore dataset for Gini / HHI / Lorenz)
+    if (expList.length) {
+      const csItems = expList.map(d => ({
+        id: `cs_${d.id}`,
+        label: `${isHe ? '[ג׳יני / לורנץ] ' : '[Gini & Lorenz] '}${dsTitle(d)} (${d.span})`,
+        apply: () => {
+          st.sub = 'cs';
+          st.cs = { dsId: d.id, timeIdx: 0, filterIdx: 0, valIdx: 0, view: 'lorenz', csv: null, csvLang: null, periods: [], filters: [] };
+        }
+      }));
+      themes.push({ id: '__concentration__', label: t.guidedConcentration, items: csItems });
+    }
+
+    // 4. Cross-Domain Major Cities & Knesset Econometrics
+    const spatialItems = [];
+    ['CITY', 'KNESSET'].forEach(ax => {
+      const list = getAxisDs(st, ax).filter(d => d.series?.length);
+      if (list.length >= 2) {
+        for (let i = 0; i < list.length && spatialItems.length < 8; i++) {
+          for (let j = i + 1; j < list.length && spatialItems.length < 8; j++) {
+            const dA = list[i], dB = list[j];
+            spatialItems.push({
+              id: `sp_${ax}_${i}_${j}`,
+              label: `[${t.axes[ax] || ax} OLS] ${dsTitle(dA)} vs. ${dsTitle(dB)}`,
+              apply: () => {
+                st.sub = 'biv'; st.axis = ax;
+                st.biv = { domX: dA.domain || '', dsX: dA.id, colX: firstCol(dA), domY: dB.domain || '', dsY: dB.id, colY: firstCol(dB), view: 'scatter' };
+              }
+            });
+          }
+        }
+      }
+      if (list.length >= 3 && spatialItems.length < 10) {
+        const dep = list[0], preds = list.slice(1, 4);
+        spatialItems.push({
+          id: `sp_mols_${ax}`,
+          label: `[${t.axes[ax] || ax} Multiple OLS] ${dsTitle(dep)} ~ ${preds.length} ${isHe ? 'מסבירים' : 'predictors'}`,
+          apply: () => {
+            st.sub = 'ols'; st.axis = ax;
+            st.ols = { domY: dep.domain || '', dsY: dep.id, colY: firstCol(dep), addDom: '', addDs: '', xs: preds.map(d => ({ ds: d.id, col: firstCol(d) })), view: 'coef' };
+          }
+        });
+      }
+    });
+    if (spatialItems.length) themes.push({ id: '__spatial__', label: t.guidedSpatial, items: spatialItems });
+
+    return themes;
   }
 
   function renderPresets(root) {
     const st = getState(root);
+    const t = T[st.lang], isHe = st.lang === 'he';
     const u = uiParts(ensurePane(root));
-    const presets = resolvePresets(st);
-    st.presets = presets;
-    if (!presets.length) {
+    const themes = buildGuidedThemes(st);
+    st.guidedThemes = themes;
+    if (!themes.length) {
       u.presetsEl.style.display = 'none';
       return;
     }
+    if (!st.guided) st.guided = { theme: '', item: '' };
+    if (st.guided.theme && !themes.some(th => th.id === st.guided.theme)) {
+      st.guided.theme = '';
+      st.guided.item = '';
+    }
+    const activeTheme = themes.find(th => th.id === st.guided.theme) || null;
+    const arrow = isHe ? '←' : '→';
+
     u.presetsEl.style.display = 'flex';
-    u.presetsEl.innerHTML =
-      `<span class="idh-q-preset-label">${esc(T[st.lang].presetsLabel)}</span>` +
-      presets.map((pr, i) => `<button type="button" class="idh-lab-btn idh-q-preset-btn" data-qpreset="${i}">${esc(st.lang === 'he' ? pr.he : pr.en)}</button>`).join('');
+    u.presetsEl.innerHTML = `
+      <span class="idh-q-preset-label">${esc(t.presetsLabel)}</span>
+      <select class="idh-lab-select idh-q-guided-sel idh-q-g-theme" aria-label="${esc(t.guidedPickTheme)}">
+        <option value="">${esc(t.guidedPickTheme)}</option>
+        ${themes.map(th => `<option value="${esc(th.id)}"${th.id === st.guided.theme ? ' selected' : ''}>${esc(th.label)} (${th.items.length})</option>`).join('')}
+      </select>
+      ${activeTheme ? `
+        <span class="idh-q-guided-arrow" aria-hidden="true">${arrow}</span>
+        <select class="idh-lab-select idh-q-guided-sel is-combo idh-q-g-item" aria-label="${esc(t.guidedPickItem(activeTheme.items.length))}">
+          <option value="">${esc(t.guidedPickItem(activeTheme.items.length))}</option>
+          ${activeTheme.items.map(it => `<option value="${esc(it.id)}"${it.id === st.guided.item ? ' selected' : ''}>${esc(it.label)}</option>`).join('')}
+        </select>
+      ` : ''}
+    `;
+
+    u.presetsEl.querySelector('.idh-q-g-theme').onchange = e => {
+      st.guided.theme = e.target.value;
+      st.guided.item = '';
+      renderPresets(root);
+    };
+
+    const itemSel = u.presetsEl.querySelector('.idh-q-g-item');
+    if (itemSel) {
+      itemSel.onchange = e => {
+        const pickedId = e.target.value;
+        st.guided.item = pickedId;
+        const found = activeTheme?.items.find(it => it.id === pickedId);
+        if (found) {
+          found.apply();
+          st.ts.dom = ''; st.biv.domX = ''; st.biv.domY = ''; st.ols.domY = ''; st.ols.addDom = ''; st.ols.addDs = '';
+          syncDomainsFromSelection(st);
+          openStudio(root, st.sub);
+        }
+      };
+    }
   }
 
   const GUIDE = {
@@ -665,6 +885,7 @@
     return {
       sub: 'ts',
       axis: 'YEAR',
+      guided: { theme: '', item: '' },
       ts: { dom: '', ds: '', col: 1, tr: 'raw' },
       biv: { domX: '', dsX: '', colX: 1, domY: '', dsY: '', colY: 1, view: 'scatter' },
       ols: { domY: '', dsY: '', colY: 1, addDom: '', addDs: '', xs: [], view: 'fit' },
@@ -1559,22 +1780,6 @@
         e.preventDefault();
         const mode = navPill.dataset.qnav;
         if (mode !== 'quant') jumpToHostMode(root, mode);
-      }
-      return;
-    }
-    const presetBtn = e.target.closest('.idh-pane-quant [data-qpreset]');
-    if (presetBtn) {
-      const root = presetBtn.closest('.idh-lab');
-      if (root) {
-        e.preventDefault();
-        const st = getState(root);
-        const pr = st.presets?.[Number(presetBtn.dataset.qpreset)];
-        if (pr) {
-          pr.apply();
-          st.ts.dom = ''; st.biv.domX = ''; st.biv.domY = ''; st.ols.domY = ''; st.ols.addDom = ''; st.ols.addDs = '';
-          syncDomainsFromSelection(st);
-          openStudio(root, st.sub);
-        }
       }
       return;
     }
