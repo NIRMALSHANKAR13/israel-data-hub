@@ -1,4 +1,4 @@
-/* Israel Data Hub: Quantitative Studio Companion UI (v2.4.0 — Cross-Module Nav, Reset, Cascading Selectors, Standard KPIs & Spacing) */
+/* Israel Data Hub: Quantitative Studio Companion UI (v2.4.2 — Cross-Module Nav, Reset, Cascading Selectors, Standard KPIs & Spacing) */
 (function () {
   'use strict';
 
@@ -147,7 +147,10 @@
       .idh-pane-quant .idh-q-kpi-sub { margin-top: 4px !important; }
       .idh-pane-quant .idh-q-kpi-label > span:first-child { min-width: 0; }
       .idh-pane-quant .idh-q-kpi-tip { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%; border: 1px solid currentColor; font-size: 10px; line-height: 1; opacity: 0.55; cursor: help; flex-shrink: 0; }
-      .idh-pane-quant .idh-q-kpi-tip:hover { opacity: 1; }
+      .idh-pane-quant .idh-q-kpi-tip { padding: 0; background: transparent !important; color: inherit !important; transition: opacity 0.12s ease, border-color 0.12s ease, background-color 0.12s ease; }
+      .idh-pane-quant .idh-q-kpi-tip:hover, .idh-pane-quant .idh-q-kpi-tip:focus-visible { opacity: 1; border-color: var(--idh-accent, #7A1C2E); background: rgba(122, 28, 46, 0.08) !important; outline: none; }
+      .idh-q-tooltip { position: fixed; z-index: 100000; max-width: 270px; padding: 8px 11px; border-radius: 7px; background: #1e293b; color: #f8fafc; font-size: 12px; line-height: 1.45; font-weight: 400; box-shadow: 0 10px 26px rgba(15, 23, 42, 0.28); border: 1px solid rgba(255, 255, 255, 0.12); pointer-events: none; opacity: 0; transform: translateY(3px); transition: opacity 0.08s ease, transform 0.08s ease; }
+      .idh-q-tooltip.is-visible { opacity: 1; transform: translateY(0); }
       .idh-pane-quant .idh-q-equation { padding: 13px 16px !important; margin-bottom: 20px !important; border-radius: 8px !important; }
       .idh-q-guide-card { max-width: 760px; max-height: 84vh; overflow-y: auto; }
       .idh-q-guide-sec { margin-bottom: 16px; }
@@ -698,10 +701,17 @@
     if (st.ols.dsY && !st.ols.domY) st.ols.domY = getDs(st, st.ols.dsY)?.domain || '';
   }
 
+  function hostBarHasOwnButtons(bar) {
+    if (!bar || bar.closest('.idh-pane-quant')) return false;
+    return Array.from(bar.querySelectorAll('button:not(.is-quant-tab)'))
+      .filter(btn => btn.offsetParent !== null).length >= 2;
+  }
+
   function ensureModeTab(root) {
     const lang = isRtl(root) ? 'he' : 'en';
     const label = T[lang].navQuant;
     root.querySelectorAll('.idh-lab-mode-tabs').forEach(bar => {
+      if (bar.closest('.idh-pane-quant')) return;
       let btn = bar.querySelector('.idh-lab-mode-btn.is-quant-tab');
       if (!btn) {
         btn = document.createElement('button');
@@ -710,7 +720,9 @@
         btn.dataset.qmode = 'quant';
         bar.appendChild(btn);
       }
-      btn.textContent = label;
+      if (btn.textContent !== label) btn.textContent = label;
+      const nextDisp = hostBarHasOwnButtons(bar) ? '' : 'none';
+      if (btn.style.display !== nextDisp) btn.style.display = nextDisp;
     });
   }
 
@@ -920,8 +932,76 @@
     u.statusEl.style.display = 'block';
   }
 
+  let _tipEl = null;
+  let _tipAnchor = null;
+
+  function getTipEl() {
+    if (!_tipEl) {
+      _tipEl = document.createElement('div');
+      _tipEl.className = 'idh-q-tooltip';
+      _tipEl.setAttribute('role', 'tooltip');
+      document.body.appendChild(_tipEl);
+    }
+    return _tipEl;
+  }
+
+  function showTip(anchor) {
+    const txt = anchor?.getAttribute('data-tip');
+    if (!txt) return;
+    const el = getTipEl();
+    _tipAnchor = anchor;
+    el.textContent = txt;
+    el.setAttribute('dir', anchor.closest('[dir="rtl"]') ? 'rtl' : 'ltr');
+    el.style.left = '-9999px';
+    el.style.top = '-9999px';
+    el.classList.add('is-visible');
+    const r = anchor.getBoundingClientRect();
+    const tw = el.offsetWidth;
+    const th = el.offsetHeight;
+    const pad = 10;
+    let left = r.left + r.width / 2 - tw / 2;
+    left = Math.max(pad, Math.min(window.innerWidth - tw - pad, left));
+    let top = r.top - th - 8;
+    if (top < pad) top = r.bottom + 8;
+    el.style.left = `${Math.round(left)}px`;
+    el.style.top = `${Math.round(top)}px`;
+  }
+
+  function hideTip() {
+    _tipAnchor = null;
+    if (_tipEl) _tipEl.classList.remove('is-visible');
+  }
+
+  document.addEventListener('mouseover', (e) => {
+    const btn = e.target.closest('.idh-q-kpi-tip[data-tip]');
+    if (btn) showTip(btn);
+  });
+  document.addEventListener('mouseout', (e) => {
+    const btn = e.target.closest('.idh-q-kpi-tip[data-tip]');
+    if (btn && (!e.relatedTarget || !btn.contains(e.relatedTarget))) hideTip();
+  });
+  document.addEventListener('focusin', (e) => {
+    const btn = e.target.closest('.idh-q-kpi-tip[data-tip]');
+    if (btn) showTip(btn);
+  });
+  document.addEventListener('focusout', (e) => {
+    if (e.target.closest('.idh-q-kpi-tip[data-tip]')) hideTip();
+  });
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.idh-q-kpi-tip[data-tip]');
+    if (btn) {
+      e.preventDefault();
+      if (_tipAnchor === btn && _tipEl?.classList.contains('is-visible')) hideTip();
+      else showTip(btn);
+    } else if (_tipAnchor) {
+      hideTip();
+    }
+  });
+  window.addEventListener('scroll', hideTip, true);
+
   function setKPIs(u, items) {
-    u.kpiEl.innerHTML = items.map(it => `<div class="idh-q-kpi"${it.tip ? ` title="${esc(it.tip)}"` : ''}><div class="idh-q-kpi-label"><span>${esc(it.label)}</span>${it.tip ? `<span class="idh-q-kpi-tip" title="${esc(it.tip)}" aria-label="${esc(it.tip)}">?</span>` : ''}</div><div class="idh-q-kpi-val">${esc(it.val)}</div>${it.sub ? `<div class="idh-q-kpi-sub">${esc(it.sub)}</div>` : ''}</div>`).join('');
+    hideTip();
+    u.kpiEl.innerHTML = items.map(it => `<div class="idh-q-kpi"><div class="idh-q-kpi-label"><span>${esc(it.label)}</span>${it.tip ? `<button type="button" class="idh-q-kpi-tip" data-tip="${esc(it.tip)}" aria-label="${esc(it.tip)}">?</button>` : ''}</div><div class="idh-q-kpi-val">${esc(it.val)}</div>${it.sub ? `<div class="idh-q-kpi-sub">${esc(it.sub)}</div>` : ''}</div>`).join('');
   }
 
   function setTable(st, u, title, headers, rows) {
@@ -944,21 +1024,26 @@
     const u = uiParts(pane);
     ensureModeTab(root);
 
-    const hostBars = Array.from(root.querySelectorAll('.idh-lab-mode-tabs'));
-    const visibleHostBar = hostBars.find(el => !el.closest('.idh-pane-quant') && el.offsetParent !== null);
+    const hostBars = Array.from(root.querySelectorAll('.idh-lab-mode-tabs'))
+      .filter(el => !el.closest('.idh-pane-quant'));
+    const hasVisibleHostBar = hostBars.some(hostBarHasOwnButtons);
 
     hostBars.forEach(bar => {
-      if (st.active) {
-        bar.querySelectorAll('.idh-lab-mode-btn').forEach(btn => {
+      const ownVis = hostBarHasOwnButtons(bar);
+      const qTab = bar.querySelector('.idh-lab-mode-btn.is-quant-tab');
+      const nextDisp = ownVis ? '' : 'none';
+      if (qTab && qTab.style.display !== nextDisp) qTab.style.display = nextDisp;
+      if (st.active && ownVis) {
+        bar.querySelectorAll('button').forEach(btn => {
           btn.classList.toggle('is-active', btn.classList.contains('is-quant-tab'));
         });
-      } else {
-        bar.querySelectorAll('.idh-lab-mode-btn.is-quant-tab').forEach(btn => btn.classList.remove('is-active'));
+      } else if (qTab) {
+        qTab.classList.remove('is-active');
       }
     });
 
     if (u.modebarEl) {
-      if (visibleHostBar) {
+      if (hasVisibleHostBar) {
         u.modebarEl.style.display = 'none';
       } else {
         u.modebarEl.style.display = 'flex';
@@ -1536,7 +1621,7 @@
         if (!isSwitch) {
           const isCmp = dm === 'compare' || /compare|השווא/.test(txt);
           const paneSel = isCmp ? '.idh-pane-compare' : '.idh-pane-explore';
-          modeBtn.classList.add('is-active');
+          modeBtn.closest('.idh-lab-mode-tabs')?.querySelectorAll('button').forEach(b => b.classList.toggle('is-active', b === modeBtn));
           root.querySelector(paneSel)?.classList.remove('idh-pane-hidden');
           requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
         }
@@ -1605,6 +1690,11 @@
     mo.observe(root, { attributes: true, attributeFilter: ['dir'], childList: true });
     root.querySelectorAll('.idh-pane-chooser, .idh-pane-compare, .idh-pane-explore').forEach(p => {
       mo.observe(p, { attributes: true, attributeFilter: ['class'] });
+    });
+    root.querySelectorAll('.idh-lab-mode-tabs').forEach(bar => {
+      if (!bar.closest('.idh-pane-quant')) {
+        mo.observe(bar, { attributes: true, attributeFilter: ['class', 'style'], childList: true, subtree: true });
+      }
     });
 
     if (window.ResizeObserver) {
