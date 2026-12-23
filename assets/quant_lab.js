@@ -1,4 +1,4 @@
-/* Israel Data Hub: Quantitative Studio Companion UI (v2.3.0 — Plain KPI Labels, Glossary Guide & Axis Polish) */
+/* Israel Data Hub: Quantitative Studio Companion UI (v2.4.0 — Cross-Module Nav, Reset, Cascading Selectors, Standard KPIs & Spacing) */
 (function () {
   'use strict';
 
@@ -19,7 +19,11 @@
       cardDesc: 'Run descriptive diagnostics, series transforms, bivariate & lag OLS, multiple regression with VIF, and cross-sectional Gini/HHI concentration across every hub dataset.',
       cardTags: ['OLS & VIF', 'Lag CCF', 'Gini & HHI', 'LaTeX / CSV'],
       cardCta: 'Open Quant Studio →',
-      back: '← Back to Chooser',
+      back: '← Switch Mode',
+      reset: 'Reset',
+      navCompare: 'Compare Indicators',
+      navExplore: 'Explore & Slice',
+      navQuant: 'Quantitative Studio',
       guide: '? Guide & Glossary',
       guideTitle: 'Quantitative Studio Guide & Metric Dictionary',
       subtabs: {
@@ -35,9 +39,11 @@
         ma12: '12-Period Moving Avg', zscore: 'Z-Score (Std)', index100: 'Indexed (Base = 100)', log: 'Natural Log (ln)'
       },
       lbl: {
-        axis: 'Axis', dataset: 'Dataset', series: 'Indicator', transform: 'Transform',
-        xDs: 'X Dataset (Predictor)', xCol: 'X Indicator', yDs: 'Y Dataset (Outcome)', yCol: 'Y Indicator',
-        depDs: 'Dependent Y Dataset', depCol: 'Dependent Y Indicator', addX: '+ Add Predictor X (max 5)…',
+        axis: 'Axis', topic: 'Topic', dataset: 'Dataset', series: 'Indicator', transform: 'Transform',
+        xGroup: 'Predictor Variable (X)', yGroup: 'Outcome Variable (Y)', depGroup: 'Dependent Variable (Y)',
+        xDs: 'X Dataset', xCol: 'X Indicator', yDs: 'Y Dataset', yCol: 'Y Indicator',
+        depDs: 'Y Dataset', depCol: 'Y Indicator', addX: 'Add Predictor X (max 5):',
+        pickTopic: '— Select Topic —', pickDs: '— Select Dataset —', pickInd: '— Select Indicator —',
         predictors: 'Predictors (X):', view: 'Chart View', period: 'Period', filter: 'Category / Flow', metric: 'Metric'
       },
       views: {
@@ -65,7 +71,11 @@
       cardDesc: 'הריצו סטטיסטיקה תיאורית, טרנספורמציות, רגרסיית OLS דו-משתנית ורב-משתנית עם VIF, מתאמי פיגור ומדדי ריכוזיות (ג׳יני ו-HHI) על כל מערכי הנתונים.',
       cardTags: ['OLS ו-VIF', 'מתאם פיגור', 'ג׳יני ו-HHI', 'LaTeX / CSV'],
       cardCta: '← כניסה למעבדה הכמותית',
-      back: 'חזרה לבחירה →',
+      back: 'החלפת מצב →',
+      reset: 'איפוס',
+      navCompare: 'השוואת מדדים',
+      navExplore: 'חקירה ופילוח',
+      navQuant: 'ניתוח כמותי',
       guide: '? מדריך ומילון מונחים',
       guideTitle: 'מדריך הסטודיו הכמותי ומילון מדדים',
       subtabs: {
@@ -81,9 +91,11 @@
         ma12: 'ממוצע נע 12', zscore: 'ציון תקן (Z)', index100: 'מדד (בסיס 100)', log: 'לוגריתם טבעי (ln)'
       },
       lbl: {
-        axis: 'ציר', dataset: 'מערך נתונים', series: 'מדד', transform: 'טרנספורמציה',
-        xDs: 'מערך X (מסביר)', xCol: 'מדד X', yDs: 'מערך Y (מוסבר)', yCol: 'מדד Y',
-        depDs: 'מערך Y תלוי', depCol: 'מדד Y תלוי', addX: '+ הוסף משתנה מסביר X (עד 5)…',
+        axis: 'ציר', topic: 'נושא', dataset: 'מערך נתונים', series: 'מדד', transform: 'טרנספורמציה',
+        xGroup: 'משתנה מסביר (X)', yGroup: 'משתנה מוסבר (Y)', depGroup: 'משתנה תלוי (Y)',
+        xDs: 'מערך X', xCol: 'מדד X', yDs: 'מערך Y', yCol: 'מדד Y',
+        depDs: 'מערך Y', depCol: 'מדד Y', addX: 'הוספת משתנה מסביר X (עד 5):',
+        pickTopic: '— בחרו נושא —', pickDs: '— בחרו מערך נתונים —', pickInd: '— בחרו מדד —',
         predictors: 'משתנים מסבירים (X):', view: 'תצוגת גרף', period: 'תקופה', filter: 'קטגוריה / זרם', metric: 'מדד'
       },
       views: {
@@ -112,17 +124,31 @@
     const style = document.createElement('style');
     style.id = 'idh-quant-v2-style';
     style.textContent = `
-      .idh-pane-quant .idh-q-subtabs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
-      .idh-pane-quant .idh-q-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 14px; }
+      .idh-pane-quant .idh-q-modebar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px solid var(--idh-border, rgba(128,128,128,0.22)); }
+      .idh-pane-quant .idh-q-modebar .idh-q-mode-pill.is-active { background: var(--idh-accent, #7A1C2E) !important; color: #fff !important; border-color: var(--idh-accent, #7A1C2E) !important; }
+      .idh-pane-quant .idh-q-subtabs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-bottom: 14px; margin-bottom: 16px; }
+      .idh-pane-quant .idh-q-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 18px; }
       .idh-pane-quant .idh-q-preset-label { font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.72; margin-inline-end: 4px; }
-      .idh-pane-quant .idh-q-preset-btn { font-size: 12px; padding: 4px 10px; border-radius: 999px; }
+      .idh-pane-quant .idh-q-preset-btn { font-size: 12px; padding: 5px 12px; border-radius: 999px; }
       .idh-pane-quant .idh-q-actions-end { margin-inline-start: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-      .idh-pane-quant .idh-q-back-pill, .idh-pane-quant .idh-q-guide-btn { white-space: nowrap; }
-      .idh-pane-quant .idh-q-kpi { overflow: visible; }
-      .idh-pane-quant .idh-q-kpi-label { text-transform: none !important; letter-spacing: 0.01em; white-space: normal !important; overflow: visible !important; line-height: 1.28; display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; }
+      .idh-pane-quant .idh-q-back-pill, .idh-pane-quant .idh-q-guide-btn, .idh-pane-quant .idh-q-reset-btn { white-space: nowrap; }
+      .idh-pane-quant .idh-q-controls { display: flex !important; flex-direction: column; gap: 14px; padding: 18px 20px !important; margin-bottom: 18px !important; border-radius: 10px; }
+      .idh-pane-quant .idh-q-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+      .idh-pane-quant .idh-q-group { padding: 13px 15px; border-radius: 8px; border: 1px solid var(--idh-border, rgba(128,128,128,0.22)); border-inline-start: 3px solid var(--idh-navy, #1F3A52); background: var(--idh-surface, transparent); }
+      .idh-pane-quant .idh-q-group.is-y { border-inline-start-color: var(--idh-accent, #7A1C2E); }
+      .idh-pane-quant .idh-q-group-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--idh-muted, #64748b); margin-bottom: 10px; }
+      .idh-pane-quant .idh-q-inline-bar { flex-direction: column; align-items: stretch !important; gap: 12px !important; padding: 14px 16px !important; margin-bottom: 18px !important; border-radius: 10px; }
+      .idh-pane-quant .idh-q-chips-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+      .idh-pane-quant .idh-q-add-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; align-items: end; padding-top: 10px; border-top: 1px dashed var(--idh-border, rgba(128,128,128,0.25)); }
+      .idh-pane-quant .idh-q-kpi-grid { gap: 12px !important; margin-bottom: 20px !important; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)) !important; }
+      .idh-pane-quant .idh-q-kpi { overflow: visible; padding: 13px 15px !important; border-radius: 9px !important; }
+      .idh-pane-quant .idh-q-kpi-label { text-transform: none !important; letter-spacing: 0.01em; white-space: normal !important; overflow: visible !important; line-height: 1.3; display: flex; align-items: flex-start; justify-content: space-between; gap: 6px; margin-bottom: 6px !important; }
+      .idh-pane-quant .idh-q-kpi-val { font-size: 17px !important; }
+      .idh-pane-quant .idh-q-kpi-sub { margin-top: 4px !important; }
       .idh-pane-quant .idh-q-kpi-label > span:first-child { min-width: 0; }
       .idh-pane-quant .idh-q-kpi-tip { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%; border: 1px solid currentColor; font-size: 10px; line-height: 1; opacity: 0.55; cursor: help; flex-shrink: 0; }
       .idh-pane-quant .idh-q-kpi-tip:hover { opacity: 1; }
+      .idh-pane-quant .idh-q-equation { padding: 13px 16px !important; margin-bottom: 20px !important; border-radius: 8px !important; }
       .idh-q-guide-card { max-width: 760px; max-height: 84vh; overflow-y: auto; }
       .idh-q-guide-sec { margin-bottom: 16px; }
       .idh-q-guide-sec h4 { margin: 0 0 8px 0; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; opacity: 0.78; }
@@ -133,8 +159,11 @@
       .idh-q-gloss-item { padding: 9px 11px; border-radius: 7px; border: 1px solid rgba(128,128,128,0.2); font-size: 12.5px; line-height: 1.46; }
       .idh-q-gloss-item b { display: block; margin-bottom: 2px; font-size: 12.8px; }
       .idh-q-gloss-rule { display: block; margin-top: 4px; opacity: 0.82; font-size: 11.8px; }
-      .idh-pane-quant .idh-q-chart { width: 100%; height: 390px; display: none; }
+      .idh-pane-quant .idh-q-chart { width: 100%; height: 410px; margin: 6px 0 22px; display: none; }
       .idh-pane-quant .idh-q-chart.is-ready { display: block; }
+      .idh-pane-quant .idh-q-table-block { margin: 18px 0 20px !important; }
+      .idh-pane-quant .idh-q-table-title { margin-bottom: 10px !important; }
+      .idh-pane-quant .idh-lab-footer { margin-top: 16px; padding-top: 14px; gap: 10px; }
       .idh-pane-quant .idh-lab-footer.is-empty { display: none; }
       .idh-q-cite-modal { position: fixed; inset: 0; z-index: 99999; background: rgba(15,23,32,0.55); display: flex; align-items: center; justify-content: center; padding: 16px; }
       .idh-q-cite-card { width: 100%; max-width: 640px; border-radius: 10px; padding: 18px 20px; box-shadow: 0 18px 48px rgba(0,0,0,0.28); border: 1px solid rgba(128,128,128,0.25); }
@@ -143,7 +172,10 @@
       .idh-q-cite-item:last-child { margin-bottom: 0; }
       .idh-q-cite-bar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; font-size: 12px; font-weight: 600; opacity: 0.82; }
       .idh-q-cite-pre { margin: 0; padding: 10px 12px; border-radius: 6px; font-size: 12.5px; line-height: 1.48; white-space: pre-wrap; word-break: break-word; border: 1px solid rgba(128,128,128,0.22); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-      @media (max-width: 680px) {
+      @media (max-width: 780px) {
+        .idh-pane-quant .idh-q-controls { padding: 14px !important; }
+        .idh-pane-quant .idh-q-row, .idh-pane-quant .idh-q-add-row { grid-template-columns: minmax(0, 1fr) !important; }
+        .idh-pane-quant .idh-q-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
         .idh-pane-quant .idh-q-actions-end { margin-inline-start: 0; }
         .idh-pane-quant .idh-q-chart { height: 320px; }
       }
@@ -539,18 +571,18 @@
         { k: 'cs', title: '4. Cross-Section & Concentration', body: 'Measure how evenly or unevenly a quantity is distributed across entities (localities, sectors, trade partners, or Knesset lists) in a single snapshot using Gini, HHI, Top-3/Top-5 shares, Lorenz curves, and histograms.' }
       ],
       gloss: [
-        { term: 'Observations (n / df)', def: 'Number of complete data points analyzed (n) and degrees of freedom (df) left after estimating model parameters.', rule: 'Rule: Very small samples (n < 15) have wide confidence intervals.' },
-        { term: 'Linear Correlation (r)', def: 'Pearson correlation measuring the strength and direction of a straight-line relationship between −1 and +1.', rule: 'Rule: |r| < 0.3 weak, 0.3–0.6 moderate, > 0.6 strong. Always check p-value.' },
-        { term: 'Rank Correlation (ρ)', def: 'Spearman rank-order correlation. Captures monotonic relationships even if curved or skewed by extreme outliers.', rule: 'Rule: If r and ρ diverge sharply, a few extreme observations are driving r.' },
-        { term: 'Variance Explained (R² / Adj. R²)', def: 'Share of Y’s variation explained by the model (0 to 1). Adjusted R² penalizes adding extra predictors that do not improve fit.', rule: 'Rule: Use Adjusted R² when comparing Multiple OLS models with different predictor counts.' },
+        { term: 'Observations (n / df)', def: 'Number of complete data points analyzed (n) and degrees of freedom (df) left after estimating parameters.', rule: 'Rule: Very small samples (n < 15) have wide confidence intervals.' },
+        { term: 'Pearson r', def: 'Linear correlation measuring the strength and direction of a straight-line relationship between −1 and +1.', rule: 'Rule: |r| < 0.3 weak, 0.3–0.6 moderate, > 0.6 strong. Always check p-value.' },
+        { term: 'Spearman ρ', def: 'Rank-order correlation. Captures monotonic relationships even if curved or skewed by extreme outliers.', rule: 'Rule: If Pearson r and Spearman ρ diverge sharply, a few extreme observations are driving r.' },
+        { term: 'R² / Adj. R²', def: 'Coefficient of determination: share of Y’s variation explained by the model (0 to 1). Adjusted R² penalizes weak predictors.', rule: 'Rule: Use Adjusted R² when comparing Multiple OLS models with different predictor counts.' },
         { term: 'p-value & Stars (*, **, ***)', def: 'Probability of seeing an effect this large by chance if the true effect were zero.', rule: 'Rule: * p < 0.05, ** p < 0.01, *** p < 0.001. Statistical significance ≠ causation.' },
-        { term: 'Avg. Error (RMSE)', def: 'Root Mean Squared Error—typical size of the model’s prediction error in the original units of Y.', rule: 'Rule: Lower RMSE means tighter predictions; compare across models of the same Y.' },
-        { term: 'Autocorrelation (Durbin-Watson)', def: 'Tests whether consecutive regression residuals correlate with each other over time (0 to 4 scale).', rule: 'Rule: ≈ 2.0 is ideal; < 1.5 suggests positive serial correlation (try First Difference or YoY %).' },
-        { term: 'Overall Model Test (F-stat)', def: 'Tests whether all predictors in Multiple OLS jointly explain Y better than a flat average.', rule: 'Rule: A significant F-stat (p < 0.05) indicates the overall model has explanatory power.' },
-        { term: 'Model Fit Penalty (AIC / BIC)', def: 'Akaike and Bayesian Information Criteria balancing goodness-of-fit against model complexity.', rule: 'Rule: Lower is better when comparing competing models estimated on the exact same n.' },
-        { term: 'Multicollinearity (VIF)', def: 'Variance Inflation Factor measuring how strongly a predictor X is already explained by the other X variables.', rule: 'Rule: VIF = 1 none; 1–5 acceptable; > 5 (highlighted) signals overlapping predictors.' },
-        { term: 'Inequality (Gini, 0–1)', def: 'Summary of the Lorenz curve showing how unequally a total is shared across entities.', rule: 'Rule: 0 = perfect equality across all entities; 1 = one entity holds 100%.' },
-        { term: 'Concentration (HHI, 0–10,000)', def: 'Herfindahl-Hirschman Index: sum of squared percentage shares, plus Effective N (1 / HHI share).', rule: 'Rule: < 1,500 unconcentrated; 1,500–2,500 moderate; > 2,500 highly concentrated.' }
+        { term: 'RMSE', def: 'Root Mean Squared Error—typical size of the model’s prediction error in the original units of Y.', rule: 'Rule: Lower RMSE means tighter predictions; compare across models of the same Y.' },
+        { term: 'Durbin–Watson (DW)', def: 'Tests whether consecutive regression residuals correlate over time (0 to 4 scale). Marked N/A on unordered cross-sections such as cities.', rule: 'Rule: ≈ 2.0 is ideal; < 1.5 suggests positive serial correlation (try First Difference or YoY %).' },
+        { term: 'F-statistic', def: 'Joint significance test checking whether all predictors in Multiple OLS together explain Y better than a flat mean.', rule: 'Rule: A significant F-statistic (p < 0.05) indicates joint explanatory power.' },
+        { term: 'AIC / BIC', def: 'Akaike and Bayesian Information Criteria balancing goodness-of-fit against parameter count.', rule: 'Rule: Lower is better when comparing competing models estimated on the exact same n.' },
+        { term: 'VIF (Multicollinearity)', def: 'Variance Inflation Factor measuring how strongly a predictor X is already explained by the other X variables.', rule: 'Rule: VIF = 1 none; 1–5 acceptable; > 5 (highlighted) signals overlapping predictors.' },
+        { term: 'Gini Coefficient (0–1)', def: 'Summary of the Lorenz curve showing how unequally a total is shared across entities.', rule: 'Rule: 0 = perfect equality across all entities; 1 = one entity holds 100%.' },
+        { term: 'HHI (0–10,000)', def: 'Herfindahl–Hirschman Index: sum of squared percentage shares, plus Effective N (1 / HHI share).', rule: 'Rule: < 1,500 unconcentrated; 1,500–2,500 moderate; > 2,500 highly concentrated.' }
       ]
     },
     he: {
@@ -626,27 +658,60 @@
     document.body.appendChild(modal);
   }
 
+  function freshModelState() {
+    return {
+      sub: 'ts',
+      axis: 'YEAR',
+      ts: { dom: '', ds: '', col: 1, tr: 'raw' },
+      biv: { domX: '', dsX: '', colX: 1, domY: '', dsY: '', colY: 1, view: 'scatter' },
+      ols: { domY: '', dsY: '', colY: 1, addDom: '', addDs: '', xs: [], view: 'fit' },
+      cs: { dsId: '', timeIdx: 0, filterIdx: 0, valIdx: 0, view: 'lorenz', csv: null, csvLang: null, periods: [], filters: [] },
+      lastTable: { headers: [], rows: [], title: 'quant-export' }
+    };
+  }
+
   function getState(root) {
     let st = stateByRoot.get(root);
     if (!st) {
-      st = {
+      st = Object.assign({
         active: false,
         lang: isRtl(root) ? 'he' : 'en',
-        sub: 'ts',
-        axis: 'YEAR',
         cmpCat: null,
         expCat: null,
         catPromise: null,
-        chart: null,
-        ts: { ds: '', col: 1, tr: 'raw' },
-        biv: { dsX: '', colX: 1, dsY: '', colY: 1, view: 'scatter' },
-        ols: { dsY: '', colY: 1, xs: [], view: 'fit' },
-        cs: { dsId: '', timeIdx: 0, filterIdx: 0, valIdx: 0, view: 'lorenz', csv: null, csvLang: null, periods: [], filters: [] },
-        lastTable: { headers: [], rows: [], title: 'quant-export' }
-      };
+        chart: null
+      }, freshModelState());
       stateByRoot.set(root, st);
     }
     return st;
+  }
+
+  function resetState(root) {
+    const st = getState(root);
+    Object.assign(st, freshModelState());
+  }
+
+  function syncDomainsFromSelection(st) {
+    if (st.ts.ds && !st.ts.dom) st.ts.dom = getDs(st, st.ts.ds)?.domain || '';
+    if (st.biv.dsX && !st.biv.domX) st.biv.domX = getDs(st, st.biv.dsX)?.domain || '';
+    if (st.biv.dsY && !st.biv.domY) st.biv.domY = getDs(st, st.biv.dsY)?.domain || '';
+    if (st.ols.dsY && !st.ols.domY) st.ols.domY = getDs(st, st.ols.dsY)?.domain || '';
+  }
+
+  function ensureModeTab(root) {
+    const lang = isRtl(root) ? 'he' : 'en';
+    const label = T[lang].navQuant;
+    root.querySelectorAll('.idh-lab-mode-tabs').forEach(bar => {
+      let btn = bar.querySelector('.idh-lab-mode-btn.is-quant-tab');
+      if (!btn) {
+        btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'idh-lab-mode-btn is-quant-tab';
+        btn.dataset.qmode = 'quant';
+        bar.appendChild(btn);
+      }
+      btn.textContent = label;
+    });
   }
 
   function ensureCard(root) {
@@ -676,6 +741,7 @@
       pane = document.createElement('div');
       pane.className = 'idh-pane-quant idh-pane-hidden';
       pane.innerHTML = `
+        <div class="idh-q-modebar"></div>
         <div class="idh-q-subtabs"></div>
         <div class="idh-q-presets" style="display:none"></div>
         <div class="idh-q-controls"></div>
@@ -753,18 +819,36 @@
   function getAxisDs(st, axis) { return (st.cmpCat?.datasets || []).filter(d => d.axis === axis); }
   function getDs(st, id) { return (st.cmpCat?.datasets || []).find(d => d.id === id) || null; }
 
-  function dsOptionsHTML(st, axis, selId) {
-    const isHe = st.lang === 'he', list = getAxisDs(st, axis);
-    const grouped = {};
-    list.forEach(d => { (grouped[d.domain] = grouped[d.domain] || []).push(d); });
-    let html = `<option value="">— ${esc(T[st.lang].lbl.dataset)} —</option>`;
-    Object.keys(st.cmpCat?.domains || {}).forEach(dk => {
-      if (!grouped[dk]) return;
-      html += `<optgroup label="${esc(isHe ? st.cmpCat.domains[dk].he : st.cmpCat.domains[dk].en)}">`;
-      grouped[dk].forEach(d => {
-        html += `<option value="${esc(d.id)}"${d.id === selId ? ' selected' : ''}>${esc(isHe ? d.title_he : d.title_en)} (${esc(d.span)})</option>`;
-      });
-      html += '</optgroup>';
+  function getAxisDomains(st, axis) {
+    const list = getAxisDs(st, axis);
+    const counts = {};
+    list.forEach(d => { counts[d.domain] = (counts[d.domain] || 0) + 1; });
+    const domMap = st.cmpCat?.domains || {};
+    const ordered = Object.keys(domMap).filter(dk => counts[dk]);
+    Object.keys(counts).forEach(dk => { if (!ordered.includes(dk)) ordered.push(dk); });
+    return ordered.map(dk => ({
+      key: dk,
+      count: counts[dk],
+      label: st.lang === 'he' ? (domMap[dk]?.he || dk) : (domMap[dk]?.en || dk)
+    }));
+  }
+
+  function domOptionsHTML(st, axis, selDom) {
+    const L = T[st.lang].lbl;
+    const doms = getAxisDomains(st, axis);
+    let html = `<option value="">${esc(L.pickTopic)}</option>`;
+    doms.forEach(d => {
+      html += `<option value="${esc(d.key)}"${d.key === selDom ? ' selected' : ''}>${esc(d.label)} (${d.count})</option>`;
+    });
+    return html;
+  }
+
+  function dsOptionsHTML(st, axis, dom, selId) {
+    const isHe = st.lang === 'he', L = T[st.lang].lbl;
+    const list = getAxisDs(st, axis).filter(d => !dom || d.domain === dom);
+    let html = `<option value="">${esc(L.pickDs)}</option>`;
+    list.forEach(d => {
+      html += `<option value="${esc(d.id)}"${d.id === selId ? ' selected' : ''}>${esc(isHe ? d.title_he : d.title_en)} (${esc(d.span)})</option>`;
     });
     return html;
   }
@@ -799,6 +883,7 @@
 
   function uiParts(pane) {
     return {
+      modebarEl: pane.querySelector('.idh-q-modebar'),
       subtabsEl: pane.querySelector('.idh-q-subtabs'),
       presetsEl: pane.querySelector('.idh-q-presets'),
       controlsEl: pane.querySelector('.idh-q-controls'),
@@ -852,13 +937,49 @@
     u.tblBody.innerHTML = rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('');
   }
 
+  function syncHeaderTabs(root) {
+    const st = getState(root);
+    const t = T[st.lang];
+    const pane = ensurePane(root);
+    const u = uiParts(pane);
+    ensureModeTab(root);
+
+    const hostBars = Array.from(root.querySelectorAll('.idh-lab-mode-tabs'));
+    const visibleHostBar = hostBars.find(el => !el.closest('.idh-pane-quant') && el.offsetParent !== null);
+
+    hostBars.forEach(bar => {
+      if (st.active) {
+        bar.querySelectorAll('.idh-lab-mode-btn').forEach(btn => {
+          btn.classList.toggle('is-active', btn.classList.contains('is-quant-tab'));
+        });
+      } else {
+        bar.querySelectorAll('.idh-lab-mode-btn.is-quant-tab').forEach(btn => btn.classList.remove('is-active'));
+      }
+    });
+
+    if (u.modebarEl) {
+      if (visibleHostBar) {
+        u.modebarEl.style.display = 'none';
+      } else {
+        u.modebarEl.style.display = 'flex';
+        u.modebarEl.innerHTML = `
+          <button type="button" class="idh-lab-btn idh-q-back-pill">${esc(t.back)}</button>
+          <button type="button" class="idh-lab-btn idh-q-mode-pill" data-qnav="compare">${esc(t.navCompare)}</button>
+          <button type="button" class="idh-lab-btn idh-q-mode-pill" data-qnav="explore">${esc(t.navExplore)}</button>
+          <button type="button" class="idh-lab-btn idh-q-mode-pill is-active" data-qnav="quant">${esc(t.navQuant)}</button>
+        `;
+      }
+    }
+  }
+
   function renderSubtabs(root) {
     const st = getState(root);
     const t = T[st.lang];
     const u = uiParts(ensurePane(root));
+    syncHeaderTabs(root);
     u.subtabsEl.innerHTML =
       ['ts', 'biv', 'ols', 'cs'].map(k => `<button type="button" class="idh-lab-btn${st.sub === k ? ' is-active' : ''}" data-qsub="${k}">${esc(t.subtabs[k])}</button>`).join('') +
-      `<span class="idh-q-actions-end"><button type="button" class="idh-lab-btn idh-q-guide-btn">${esc(t.guide)}</button><button type="button" class="idh-lab-btn idh-q-back-pill">${esc(t.back)}</button></span>`;
+      `<span class="idh-q-actions-end"><button type="button" class="idh-lab-btn idh-q-reset-btn">${esc(t.reset)}</button><button type="button" class="idh-lab-btn idh-q-guide-btn">${esc(t.guide)}</button></span>`;
     const b = t.btn;
     u.citeBtn.textContent = b.cite;
     u.linkBtn.textContent = b.link;
@@ -881,65 +1002,131 @@
       return;
     }
 
+    syncDomainsFromSelection(st);
     const axisField = `<div class="idh-q-field"><label class="idh-q-label">${esc(L.axis)}</label><select class="idh-lab-select idh-q-axis">${['YEAR', 'MONTH', 'KNESSET', 'CITY'].map(ax => `<option value="${ax}"${st.axis === ax ? ' selected' : ''}>${esc(t.axes[ax])}</option>`).join('')}</select></div>`;
 
     if (st.sub === 'ts') {
-      u.controlsEl.innerHTML = `${axisField}<div class="idh-q-field"><label class="idh-q-label">${esc(L.dataset)}</label><select class="idh-lab-select idh-q-ts-ds">${dsOptionsHTML(st, st.axis, st.ts.ds)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.series)}</label><select class="idh-lab-select idh-q-ts-col">${colOptionsHTML(st, st.ts.ds, st.ts.col)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.transform)}</label><select class="idh-lab-select idh-q-ts-tr">${Object.entries(t.transforms).map(([k, v]) => `<option value="${k}"${st.ts.tr === k ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select></div>`;
-      u.controlsEl.querySelector('.idh-q-axis').onchange = e => { st.axis = e.target.value; st.ts.ds = ''; renderAll(root); };
-      u.controlsEl.querySelector('.idh-q-ts-ds').onchange = e => { st.ts.ds = e.target.value; const d = getDs(st, st.ts.ds); st.ts.col = d?.series?.[0]?.col ?? 1; renderAll(root); };
-      u.controlsEl.querySelector('.idh-q-ts-col').onchange = e => { st.ts.col = Number(e.target.value); runCurrent(root); };
-      u.controlsEl.querySelector('.idh-q-ts-tr').onchange = e => { st.ts.tr = e.target.value; runCurrent(root); };
+      const hasDom = !!st.ts.dom;
+      const hasDs = !!st.ts.ds;
+      u.controlsEl.innerHTML = `
+        <div class="idh-q-row">
+          ${axisField}
+          <div class="idh-q-field"><label class="idh-q-label">${esc(L.topic)}</label><select class="idh-lab-select idh-q-ts-dom">${domOptionsHTML(st, st.axis, st.ts.dom)}</select></div>
+          ${hasDom ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.dataset)}</label><select class="idh-lab-select idh-q-ts-ds">${dsOptionsHTML(st, st.axis, st.ts.dom, st.ts.ds)}</select></div>` : ''}
+        </div>
+        ${hasDs ? `<div class="idh-q-row">
+          <div class="idh-q-field"><label class="idh-q-label">${esc(L.series)}</label><select class="idh-lab-select idh-q-ts-col">${colOptionsHTML(st, st.ts.ds, st.ts.col)}</select></div>
+          <div class="idh-q-field"><label class="idh-q-label">${esc(L.transform)}</label><select class="idh-lab-select idh-q-ts-tr">${Object.entries(t.transforms).map(([k, v]) => `<option value="${k}"${st.ts.tr === k ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select></div>
+        </div>` : ''}
+      `;
+      u.controlsEl.querySelector('.idh-q-axis').onchange = e => { st.axis = e.target.value; st.ts.dom = ''; st.ts.ds = ''; renderAll(root); };
+      u.controlsEl.querySelector('.idh-q-ts-dom').onchange = e => { st.ts.dom = e.target.value; st.ts.ds = ''; renderAll(root); };
+      const dsEl = u.controlsEl.querySelector('.idh-q-ts-ds');
+      if (dsEl) dsEl.onchange = e => { st.ts.ds = e.target.value; const d = getDs(st, st.ts.ds); st.ts.col = d?.series?.[0]?.col ?? 1; renderAll(root); };
+      const colEl = u.controlsEl.querySelector('.idh-q-ts-col');
+      if (colEl) colEl.onchange = e => { st.ts.col = Number(e.target.value); runCurrent(root); };
+      const trEl = u.controlsEl.querySelector('.idh-q-ts-tr');
+      if (trEl) trEl.onchange = e => { st.ts.tr = e.target.value; runCurrent(root); };
       return;
     }
 
     if (st.sub === 'biv') {
-      u.controlsEl.innerHTML = `${axisField}<div class="idh-q-field"><label class="idh-q-label">${esc(L.xDs)}</label><select class="idh-lab-select idh-q-bx-ds">${dsOptionsHTML(st, st.axis, st.biv.dsX)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.xCol)}</label><select class="idh-lab-select idh-q-bx-col">${colOptionsHTML(st, st.biv.dsX, st.biv.colX)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.yDs)}</label><select class="idh-lab-select idh-q-by-ds">${dsOptionsHTML(st, st.axis, st.biv.dsY)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.yCol)}</label><select class="idh-lab-select idh-q-by-col">${colOptionsHTML(st, st.biv.dsY, st.biv.colY)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.view)}</label><select class="idh-lab-select idh-q-b-view"><option value="scatter"${st.biv.view === 'scatter' ? ' selected' : ''}>${esc(t.views.scatter)}</option><option value="lag"${st.biv.view === 'lag' ? ' selected' : ''}>${esc(t.views.lag)}</option></select></div>`;
-      u.controlsEl.querySelector('.idh-q-axis').onchange = e => { st.axis = e.target.value; st.biv.dsX = ''; st.biv.dsY = ''; renderAll(root); };
-      u.controlsEl.querySelector('.idh-q-bx-ds').onchange = e => { st.biv.dsX = e.target.value; const d = getDs(st, st.biv.dsX); st.biv.colX = d?.series?.[0]?.col ?? 1; renderAll(root); };
-      u.controlsEl.querySelector('.idh-q-bx-col').onchange = e => { st.biv.colX = Number(e.target.value); runCurrent(root); };
-      u.controlsEl.querySelector('.idh-q-by-ds').onchange = e => { st.biv.dsY = e.target.value; const d = getDs(st, st.biv.dsY); st.biv.colY = d?.series?.[0]?.col ?? 1; renderAll(root); };
-      u.controlsEl.querySelector('.idh-q-by-col').onchange = e => { st.biv.colY = Number(e.target.value); runCurrent(root); };
+      u.controlsEl.innerHTML = `
+        <div class="idh-q-row">
+          ${axisField}
+          <div class="idh-q-field"><label class="idh-q-label">${esc(L.view)}</label><select class="idh-lab-select idh-q-b-view"><option value="scatter"${st.biv.view === 'scatter' ? ' selected' : ''}>${esc(t.views.scatter)}</option><option value="lag"${st.biv.view === 'lag' ? ' selected' : ''}>${esc(t.views.lag)}</option></select></div>
+        </div>
+        <div class="idh-q-group">
+          <div class="idh-q-group-title">${esc(L.xGroup)}</div>
+          <div class="idh-q-row">
+            <div class="idh-q-field"><label class="idh-q-label">${esc(L.topic)}</label><select class="idh-lab-select idh-q-bx-dom">${domOptionsHTML(st, st.axis, st.biv.domX)}</select></div>
+            ${st.biv.domX ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.xDs)}</label><select class="idh-lab-select idh-q-bx-ds">${dsOptionsHTML(st, st.axis, st.biv.domX, st.biv.dsX)}</select></div>` : ''}
+            ${st.biv.dsX ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.xCol)}</label><select class="idh-lab-select idh-q-bx-col">${colOptionsHTML(st, st.biv.dsX, st.biv.colX)}</select></div>` : ''}
+          </div>
+        </div>
+        <div class="idh-q-group is-y">
+          <div class="idh-q-group-title">${esc(L.yGroup)}</div>
+          <div class="idh-q-row">
+            <div class="idh-q-field"><label class="idh-q-label">${esc(L.topic)}</label><select class="idh-lab-select idh-q-by-dom">${domOptionsHTML(st, st.axis, st.biv.domY)}</select></div>
+            ${st.biv.domY ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.yDs)}</label><select class="idh-lab-select idh-q-by-ds">${dsOptionsHTML(st, st.axis, st.biv.domY, st.biv.dsY)}</select></div>` : ''}
+            ${st.biv.dsY ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.yCol)}</label><select class="idh-lab-select idh-q-by-col">${colOptionsHTML(st, st.biv.dsY, st.biv.colY)}</select></div>` : ''}
+          </div>
+        </div>
+      `;
+      u.controlsEl.querySelector('.idh-q-axis').onchange = e => { st.axis = e.target.value; st.biv.domX = ''; st.biv.dsX = ''; st.biv.domY = ''; st.biv.dsY = ''; renderAll(root); };
       u.controlsEl.querySelector('.idh-q-b-view').onchange = e => { st.biv.view = e.target.value; runCurrent(root); };
+      u.controlsEl.querySelector('.idh-q-bx-dom').onchange = e => { st.biv.domX = e.target.value; st.biv.dsX = ''; renderAll(root); };
+      const bxDs = u.controlsEl.querySelector('.idh-q-bx-ds');
+      if (bxDs) bxDs.onchange = e => { st.biv.dsX = e.target.value; const d = getDs(st, st.biv.dsX); st.biv.colX = d?.series?.[0]?.col ?? 1; renderAll(root); };
+      const bxCol = u.controlsEl.querySelector('.idh-q-bx-col');
+      if (bxCol) bxCol.onchange = e => { st.biv.colX = Number(e.target.value); runCurrent(root); };
+      u.controlsEl.querySelector('.idh-q-by-dom').onchange = e => { st.biv.domY = e.target.value; st.biv.dsY = ''; renderAll(root); };
+      const byDs = u.controlsEl.querySelector('.idh-q-by-ds');
+      if (byDs) byDs.onchange = e => { st.biv.dsY = e.target.value; const d = getDs(st, st.biv.dsY); st.biv.colY = d?.series?.[0]?.col ?? 1; renderAll(root); };
+      const byCol = u.controlsEl.querySelector('.idh-q-by-col');
+      if (byCol) byCol.onchange = e => { st.biv.colY = Number(e.target.value); runCurrent(root); };
       return;
     }
 
     if (st.sub === 'ols') {
-      u.controlsEl.innerHTML = `${axisField}<div class="idh-q-field"><label class="idh-q-label">${esc(L.depDs)}</label><select class="idh-lab-select idh-q-oy-ds">${dsOptionsHTML(st, st.axis, st.ols.dsY)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.depCol)}</label><select class="idh-lab-select idh-q-oy-col">${colOptionsHTML(st, st.ols.dsY, st.ols.colY)}</select></div><div class="idh-q-field"><label class="idh-q-label">${esc(L.view)}</label><select class="idh-lab-select idh-q-o-view"><option value="fit"${st.ols.view === 'fit' ? ' selected' : ''}>${esc(t.views.fit)}</option><option value="coef"${st.ols.view === 'coef' ? ' selected' : ''}>${esc(t.views.coef)}</option><option value="resid"${st.ols.view === 'resid' ? ' selected' : ''}>${esc(t.views.resid)}</option></select></div>`;
-      u.controlsEl.querySelector('.idh-q-axis').onchange = e => { st.axis = e.target.value; st.ols.dsY = ''; st.ols.xs = []; renderAll(root); };
-      u.controlsEl.querySelector('.idh-q-oy-ds').onchange = e => { st.ols.dsY = e.target.value; const d = getDs(st, st.ols.dsY); st.ols.colY = d?.series?.[0]?.col ?? 1; renderAll(root); };
-      u.controlsEl.querySelector('.idh-q-oy-col').onchange = e => { st.ols.colY = Number(e.target.value); runCurrent(root); };
+      u.controlsEl.innerHTML = `
+        <div class="idh-q-row">
+          ${axisField}
+          <div class="idh-q-field"><label class="idh-q-label">${esc(L.view)}</label><select class="idh-lab-select idh-q-o-view"><option value="fit"${st.ols.view === 'fit' ? ' selected' : ''}>${esc(t.views.fit)}</option><option value="coef"${st.ols.view === 'coef' ? ' selected' : ''}>${esc(t.views.coef)}</option><option value="resid"${st.ols.view === 'resid' ? ' selected' : ''}>${esc(t.views.resid)}</option></select></div>
+        </div>
+        <div class="idh-q-group is-y">
+          <div class="idh-q-group-title">${esc(L.depGroup)}</div>
+          <div class="idh-q-row">
+            <div class="idh-q-field"><label class="idh-q-label">${esc(L.topic)}</label><select class="idh-lab-select idh-q-oy-dom">${domOptionsHTML(st, st.axis, st.ols.domY)}</select></div>
+            ${st.ols.domY ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.depDs)}</label><select class="idh-lab-select idh-q-oy-ds">${dsOptionsHTML(st, st.axis, st.ols.domY, st.ols.dsY)}</select></div>` : ''}
+            ${st.ols.dsY ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.depCol)}</label><select class="idh-lab-select idh-q-oy-col">${colOptionsHTML(st, st.ols.dsY, st.ols.colY)}</select></div>` : ''}
+          </div>
+        </div>
+      `;
+      u.controlsEl.querySelector('.idh-q-axis').onchange = e => { st.axis = e.target.value; st.ols.domY = ''; st.ols.dsY = ''; st.ols.addDom = ''; st.ols.addDs = ''; st.ols.xs = []; renderAll(root); };
       u.controlsEl.querySelector('.idh-q-o-view').onchange = e => { st.ols.view = e.target.value; runCurrent(root); };
+      u.controlsEl.querySelector('.idh-q-oy-dom').onchange = e => { st.ols.domY = e.target.value; st.ols.dsY = ''; renderAll(root); };
+      const oyDs = u.controlsEl.querySelector('.idh-q-oy-ds');
+      if (oyDs) oyDs.onchange = e => { st.ols.dsY = e.target.value; const d = getDs(st, st.ols.dsY); st.ols.colY = d?.series?.[0]?.col ?? 1; renderAll(root); };
+      const oyCol = u.controlsEl.querySelector('.idh-q-oy-col');
+      if (oyCol) oyCol.onchange = e => { st.ols.colY = Number(e.target.value); runCurrent(root); };
 
       u.inlineBar.style.display = 'flex';
-      u.inlineBar.innerHTML = `<span class="idh-lab-presets-label">${esc(L.predictors)}</span>`;
+      const chipsRow = document.createElement('div');
+      chipsRow.className = 'idh-q-chips-row';
+      chipsRow.innerHTML = `<span class="idh-lab-presets-label">${esc(L.predictors)}</span>`;
       st.ols.xs.forEach((x, idx) => {
         const chip = document.createElement('button');
         chip.type = 'button';
         chip.className = 'idh-q-chip';
         chip.innerHTML = `<span class="idh-lab-dot" style="background:${PALETTE[idx % PALETTE.length]}"></span><span>${esc(seriesLabel(st, x.ds, x.col))}</span><span>×</span>`;
         chip.onclick = () => { st.ols.xs.splice(idx, 1); renderAll(root); };
-        u.inlineBar.appendChild(chip);
+        chipsRow.appendChild(chip);
       });
+      u.inlineBar.appendChild(chipsRow);
+
       if (st.ols.xs.length < 5) {
-        const addSel = document.createElement('select');
-        addSel.className = 'idh-lab-select idh-exp-add-select';
+        const addRow = document.createElement('div');
+        addRow.className = 'idh-q-add-row';
         const isHe = st.lang === 'he';
-        let opts = `<option value="">${esc(L.addX)}</option>`;
-        getAxisDs(st, st.axis).forEach(d => {
-          (d.series || []).forEach(s => {
-            if (!st.ols.xs.some(x => x.ds === d.id && x.col === s.col)) {
-              opts += `<option value="${esc(d.id)}:::${s.col}">${esc(isHe ? d.title_he : d.title_en)} — ${esc(isHe ? s.he : s.en)}</option>`;
-            }
-          });
-        });
-        addSel.innerHTML = opts;
-        addSel.onchange = () => {
-          if (!addSel.value) return;
-          const [ds, col] = addSel.value.split(':::');
-          st.ols.xs.push({ ds, col: Number(col) });
+        const addDsObj = st.ols.addDs ? getDs(st, st.ols.addDs) : null;
+        const availInds = (addDsObj?.series || []).filter(s => !st.ols.xs.some(x => x.ds === addDsObj.id && x.col === s.col));
+        addRow.innerHTML = `
+          <div class="idh-q-field"><label class="idh-q-label">${esc(L.addX)} ${esc(L.topic)}</label><select class="idh-lab-select idh-q-ox-dom">${domOptionsHTML(st, st.axis, st.ols.addDom)}</select></div>
+          ${st.ols.addDom ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.dataset)}</label><select class="idh-lab-select idh-q-ox-ds">${dsOptionsHTML(st, st.axis, st.ols.addDom, st.ols.addDs)}</select></div>` : ''}
+          ${st.ols.addDs ? `<div class="idh-q-field"><label class="idh-q-label">${esc(L.series)}</label><select class="idh-lab-select idh-q-ox-col"><option value="">${esc(L.pickInd)}</option>${availInds.map(s => `<option value="${s.col}">${esc(isHe ? s.he : s.en)}</option>`).join('')}</select></div>` : ''}
+        `;
+        addRow.querySelector('.idh-q-ox-dom').onchange = e => { st.ols.addDom = e.target.value; st.ols.addDs = ''; renderControls(root); };
+        const oxDs = addRow.querySelector('.idh-q-ox-ds');
+        if (oxDs) oxDs.onchange = e => { st.ols.addDs = e.target.value; renderControls(root); };
+        const oxCol = addRow.querySelector('.idh-q-ox-col');
+        if (oxCol) oxCol.onchange = e => {
+          if (!e.target.value) return;
+          st.ols.xs.push({ ds: st.ols.addDs, col: Number(e.target.value) });
+          st.ols.addDs = '';
           renderAll(root);
         };
-        u.inlineBar.appendChild(addSel);
+        u.inlineBar.appendChild(addRow);
       }
       return;
     }
@@ -948,13 +1135,13 @@
     const expList = st.expCat?.datasets || [];
     const curDs = expList.find(d => d.id === st.cs.dsId) || null;
     const hasMetrics = curDs && Array.isArray(curDs.value_cols) && curDs.value_cols.length > 1 && st.cs.csv;
-    u.controlsEl.innerHTML = `
-      <div class="idh-q-field"><label class="idh-q-label">${esc(L.dataset)}</label><select class="idh-lab-select idh-q-cs-ds"><option value="">— ${esc(L.dataset)} —</option>${expList.map(d => `<option value="${esc(d.id)}"${d.id === st.cs.dsId ? ' selected' : ''}>${esc(isHe ? d.title_he : d.title_en)} (${esc(d.span)})</option>`).join('')}</select></div>
+    u.controlsEl.innerHTML = `<div class="idh-q-row">
+      <div class="idh-q-field"><label class="idh-q-label">${esc(L.dataset)}</label><select class="idh-lab-select idh-q-cs-ds"><option value="">${esc(L.pickDs)}</option>${expList.map(d => `<option value="${esc(d.id)}"${d.id === st.cs.dsId ? ' selected' : ''}>${esc(isHe ? d.title_he : d.title_en)} (${esc(d.span)})</option>`).join('')}</select></div>
       <div class="idh-q-field" style="${st.cs.periods.length > 1 ? '' : 'display:none'}"><label class="idh-q-label">${esc(L.period)}</label><select class="idh-lab-select idh-q-cs-per">${st.cs.periods.map((p, i) => `<option value="${i}"${i === st.cs.timeIdx ? ' selected' : ''}>${esc(p)}</option>`).join('')}</select></div>
       <div class="idh-q-field" style="${st.cs.filters.length > 1 ? '' : 'display:none'}"><label class="idh-q-label">${esc(L.filter)}</label><select class="idh-lab-select idh-q-cs-flt">${st.cs.filters.map((f, i) => `<option value="${i}"${i === st.cs.filterIdx ? ' selected' : ''}>${esc(f)}</option>`).join('')}</select></div>
       <div class="idh-q-field" style="${hasMetrics ? '' : 'display:none'}"><label class="idh-q-label">${esc(L.metric)}</label><select class="idh-lab-select idh-q-cs-met">${hasMetrics ? curDs.value_cols.map((c, i) => `<option value="${i}"${i === st.cs.valIdx ? ' selected' : ''}>${esc(st.cs.csv.headers[c] || '')}</option>`).join('') : ''}</select></div>
       <div class="idh-q-field"><label class="idh-q-label">${esc(L.view)}</label><select class="idh-lab-select idh-q-cs-view"><option value="lorenz"${st.cs.view === 'lorenz' ? ' selected' : ''}>${esc(t.views.lorenz)}</option><option value="hist"${st.cs.view === 'hist' ? ' selected' : ''}>${esc(t.views.hist)}</option></select></div>
-    `;
+    </div>`;
     u.controlsEl.querySelector('.idh-q-cs-ds').onchange = e => { st.cs.dsId = e.target.value; st.cs.timeIdx = 0; st.cs.filterIdx = 0; st.cs.valIdx = 0; st.cs.csv = null; runCurrent(root); };
     u.controlsEl.querySelector('.idh-q-cs-per').onchange = e => { st.cs.timeIdx = Number(e.target.value); runCurrent(root); };
     u.controlsEl.querySelector('.idh-q-cs-flt').onchange = e => { st.cs.filterIdx = Number(e.target.value); runCurrent(root); };
@@ -976,12 +1163,12 @@
     const trSlope = d.trend && !d.trend.error ? `${d.trend.slope >= 0 ? '+' : ''}${fmt(d.trend.slope, 3)}/per (p=${fmtP(d.trend.pSlope)})` : '—';
     const isHe = st.lang === 'he';
     setKPIs(u, [
-      { label: isHe ? 'תצפיות (n)' : 'Observations (n)', val: String(d.n), sub: `${d.first.label} → ${d.last.label}`, tip: isHe ? 'מספר התקופות המלאות בטווח' : 'Total non-missing periods in the series' },
+      { label: isHe ? 'תצפיות (n)' : 'Observations (n)', val: String(d.n), sub: `${d.first.label} → ${d.last.label}`, tip: isHe ? 'מספר התקופות המלאות בטווח' : 'Total non-missing observations in the series' },
       { label: isHe ? 'ממוצע / חציון' : 'Mean / Median', val: `${fmt(d.mean)} / ${fmt(d.median)}`, tip: isHe ? 'ממוצע אריתמטי לעומת הערך האמצעי' : 'Arithmetic average vs. middle value (50th percentile)' },
-      { label: isHe ? 'פיזור (SD / IQR)' : 'Spread (SD / IQR)', val: `${fmt(d.sd)} / ${fmt(d.iqr)}`, tip: isHe ? 'סטיית תקן וטווח בין-רבעוני' : 'Standard deviation and interquartile range (Q3 − Q1)' },
-      { label: isHe ? 'טווח (מינ׳ / מקס׳)' : 'Range (Min / Max)', val: `${fmt(d.min)} / ${fmt(d.max)}`, sub: `${d.minLabel} | ${d.maxLabel}`, tip: isHe ? 'הערכים הנמוך והגבוה ביותר והתקופות שלהם' : 'Lowest and highest observed values with their periods' },
-      { label: isHe ? 'צידוד (Skewness)' : 'Asymmetry (Skew)', val: fmt(d.skewness, 2), sub: d.outliers.length ? `|Z|≥2: ${d.outliers.length}` : (isHe ? 'ללא חריגי |Z|≥2' : 'No |Z|≥2 outliers'), tip: isHe ? '0 = סימטרי; חיובי = זנב ימני ארוך' : '0 = symmetric; positive = right tail; negative = left tail' },
-      { label: isHe ? 'מגמה ליניארית (OLS)' : 'Linear Trend (OLS)', val: trSlope, tip: isHe ? 'שינוי ממוצע לתקופה ורמת מובהקות p' : 'Average change per period from a linear trend fit and its p-value' }
+      { label: isHe ? 'סטיית תקן / IQR' : 'SD / IQR', val: `${fmt(d.sd)} / ${fmt(d.iqr)}`, tip: isHe ? 'סטיית תקן וטווח בין-רבעוני' : 'Standard deviation and interquartile range (Q3 − Q1)' },
+      { label: isHe ? 'מינימום / מקסימום' : 'Min / Max', val: `${fmt(d.min)} / ${fmt(d.max)}`, sub: `${d.minLabel} | ${d.maxLabel}`, tip: isHe ? 'הערכים הנמוך והגבוה ביותר והתקופות שלהם' : 'Lowest and highest observed values with their periods' },
+      { label: isHe ? 'צידוד (Skewness)' : 'Skewness', val: fmt(d.skewness, 2), sub: d.outliers.length ? `|Z|≥2: ${d.outliers.length}` : (isHe ? 'ללא חריגי |Z|≥2' : 'No |Z|≥2 outliers'), tip: isHe ? '0 = סימטרי; חיובי = זנב ימני ארוך' : '0 = symmetric; positive = right tail; negative = left tail' },
+      { label: isHe ? 'מגמת OLS' : 'OLS Trend', val: trSlope, tip: isHe ? 'שינוי ממוצע לתקופה ורמת מובהקות p' : 'Average change per period from a linear OLS trend fit and its p-value' }
     ]);
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
     if (ch) {
@@ -1020,13 +1207,14 @@
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Sources: ') + srcs.join(' · ');
     u.eqEl.innerHTML = `<strong>OLS:</strong> Y = ${fmt(res.intercept, 3)} ${res.slope >= 0 ? '+' : '−'} ${fmt(Math.abs(res.slope), 4)}·X &nbsp;|&nbsp; 95% CI: [${fmt(res.ciLo, 4)}, ${fmt(res.ciHi, 4)}] &nbsp;|&nbsp; <strong>t</strong> = ${fmt(res.tSlope, 2)}, <strong>p</strong> = ${fmtP(res.pSlope)} <span class="idh-q-sig">${M.sigStars(res.pSlope)}</span>`;
     const isHe = st.lang === 'he';
+    const isCross = st.axis === 'CITY';
     setKPIs(u, [
       { label: isHe ? 'תצפיות (n / df)' : 'Observations (n / df)', val: `${res.n} (${res.df})`, tip: isHe ? 'מספר התצפיות החופפות ודרגות החופש' : 'Overlapping observations (n) and residual degrees of freedom (df)' },
-      { label: isHe ? 'מתאם ליניארי (r)' : 'Linear Correlation (r)', val: `${res.r >= 0 ? '+' : ''}${fmt(res.r, 3)}`, sub: `p = ${fmtP(res.pSlope)} ${M.sigStars(res.pSlope)}`, tip: isHe ? 'מתאם פירסון (‎−1 עד ‎+1) ומובהקות p' : 'Pearson r (−1 to +1): strength and direction of a linear relationship' },
-      { label: isHe ? 'מתאם דרגות (ρ)' : 'Rank Correlation (ρ)', val: `${res.spearmanRho >= 0 ? '+' : ''}${fmt(res.spearmanRho, 3)}`, sub: `p = ${fmtP(res.pSpear)}`, tip: isHe ? 'מתאם ספירמן לפי דירוג — עמיד לחריגים' : 'Spearman ρ: rank-based correlation robust to outliers and curves' },
-      { label: isHe ? 'שונות מוסברת (R²)' : 'Model Fit (R² / Adj.)', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות ב-Y שמוסבר על ידי X (0 עד 1)' : 'Share of Y variance explained by X (0 to 1); Adjusted R² penalizes complexity' },
-      { label: isHe ? 'שגיאת חיזוי (RMSE)' : 'Avg. Error (RMSE)', val: fmt(res.rmse, 3), tip: isHe ? 'שגיאת חיזוי אופיינית ביחידות Y' : 'Root Mean Squared Error: typical prediction error in units of Y' },
-      { label: isHe ? 'מתאם עצמי (DW)' : 'Autocorrelation (DW)', val: fmt(res.durbinWatson, 2), tip: isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Tests residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation' }
+      { label: isHe ? 'מתאם פירסון (r)' : 'Pearson r', val: `${res.r >= 0 ? '+' : ''}${fmt(res.r, 3)}`, sub: `p = ${fmtP(res.pSlope)} ${M.sigStars(res.pSlope)}`, tip: isHe ? 'מתאם ליניארי (−1 עד +1) ומובהקות p' : 'Linear correlation (−1 to +1): strength and direction of a linear relationship' },
+      { label: isHe ? 'מתאם ספירמן (ρ)' : 'Spearman ρ', val: `${res.spearmanRho >= 0 ? '+' : ''}${fmt(res.spearmanRho, 3)}`, sub: `p = ${fmtP(res.pSpear)}`, tip: isHe ? 'מתאם דרגות — עמיד לחריגים' : 'Rank-order correlation robust to outliers and non-linear curves' },
+      { label: isHe ? 'R² / R² מתואם' : 'R² / Adj. R²', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות ב-Y שמוסבר על ידי X (0 עד 1)' : 'Share of Y variance explained by X (0 to 1); Adjusted R² penalizes complexity' },
+      { label: 'RMSE', val: fmt(res.rmse, 3), tip: isHe ? 'שורש ממוצע ריבועי השגיאות ביחידות Y' : 'Root Mean Squared Error: typical prediction error in units of Y' },
+      { label: isHe ? 'דרבין–ווטסון (DW)' : 'Durbin–Watson (DW)', val: isCross ? 'N/A' : fmt(res.durbinWatson, 2), sub: isCross ? (isHe ? 'חתך רוחב' : 'Cross-section') : '', tip: isCross ? (isHe ? 'אינו רלוונטי לנתוני חתך רוחב (ערים ללא סדר זמן)' : 'Not applicable to unordered cross-sectional data (cities)') : (isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Tests residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation') }
     ]);
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
     if (ch) {
@@ -1065,12 +1253,13 @@
     const srcs = [...new Set(allIds.map(id => { const d = getDs(st, id); return st.lang === 'he' ? d?.source_he : d?.source_en; }).filter(Boolean))];
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Sources: ') + srcs.join(' · ');
     const isHe = st.lang === 'he';
+    const isCross = st.axis === 'CITY';
     setKPIs(u, [
-      { label: isHe ? 'תצפיות / מסבירים (n / k)' : 'Sample / Predictors (n / k)', val: `${res.n} / ${res.k}`, sub: `df = ${res.dfResid}`, tip: isHe ? 'מספר תצפיות מלאות (n), משתנים מסבירים (k) ודרגות חופש' : 'Complete observations (n), number of predictors (k), and residual df' },
-      { label: isHe ? 'שונות מוסברת (R² / Adj.)' : 'Model Fit (R² / Adj.)', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות המוסברת; העדיפו R² מתואם להשוואת מודלים' : 'Share of Y variance explained; prefer Adjusted R² when adding predictors' },
-      { label: isHe ? 'מבחן מודל כולל (F-stat)' : 'Overall Model Test (F-stat)', val: fmt(res.fStat, 2), sub: `p = ${fmtP(res.fP)} ${M.sigStars(res.fP)}`, tip: isHe ? 'בודק אם כל המסבירים יחד מובהקים' : 'Tests whether all predictors jointly explain Y better than a flat mean' },
-      { label: isHe ? 'איזון התאמה (AIC / BIC)' : 'Model Fit Penalty (AIC / BIC)', val: `${fmt(res.aic, 1)} / ${fmt(res.bic, 1)}`, tip: isHe ? 'נמוך יותר עדיף בהשוואת מודלים על אותו מדגם' : 'Information criteria penalizing complexity; lower is better on the same n' },
-      { label: isHe ? 'מתאם עצמי (DW)' : 'Autocorrelation (DW)', val: fmt(res.durbinWatson, 2), tip: isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Checks residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation' }
+      { label: isHe ? 'תצפיות / מסבירים (n / k)' : 'Observations (n / k)', val: `${res.n} / ${res.k}`, sub: `df = ${res.dfResid}`, tip: isHe ? 'מספר תצפיות מלאות (n), משתנים מסבירים (k) ודרגות חופש' : 'Complete observations (n), number of predictors (k), and residual df' },
+      { label: isHe ? 'R² / R² מתואם' : 'R² / Adj. R²', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות המוסברת; העדיפו R² מתואם להשוואת מודלים' : 'Share of Y variance explained; prefer Adjusted R² when comparing predictor counts' },
+      { label: isHe ? 'מבחן F (F-statistic)' : 'F-statistic', val: fmt(res.fStat, 2), sub: `p = ${fmtP(res.fP)} ${M.sigStars(res.fP)}`, tip: isHe ? 'בודק אם כל המסבירים יחד מובהקים' : 'Joint significance test of whether all predictors together explain Y' },
+      { label: 'AIC / BIC', val: `${fmt(res.aic, 1)} / ${fmt(res.bic, 1)}`, tip: isHe ? 'קריטריוני מידע — נמוך יותר עדיף בהשוואת מודלים על אותו מדגם' : 'Akaike & Bayesian Information Criteria; lower is better on the same n' },
+      { label: isHe ? 'דרבין–ווטסון (DW)' : 'Durbin–Watson (DW)', val: isCross ? 'N/A' : fmt(res.durbinWatson, 2), sub: isCross ? (isHe ? 'חתך רוחב' : 'Cross-section') : '', tip: isCross ? (isHe ? 'אינו רלוונטי לנתוני חתך רוחב (ערים ללא סדר זמן)' : 'Not applicable to unordered cross-sectional data (cities)') : (isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Checks residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation') }
     ]);
     const xLabels = st.ols.xs.map(x => seriesLabel(st, x.ds, x.col));
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
@@ -1156,10 +1345,10 @@
     setKPIs(u, [
       { label: isHe ? 'ישויות (n)' : 'Entities (n)', val: String(cs.n), tip: isHe ? 'מספר הישויות בחתך הנוכחי' : 'Total entities included in this cross-sectional slice' },
       { label: isHe ? 'ממוצע / חציון' : 'Mean / Median', val: `${fmt(cs.desc.mean)} / ${fmt(cs.desc.median)}`, tip: isHe ? 'פער גדול ביניהם מעיד על פיזור מוטה' : 'Large gap between mean and median signals a skewed distribution' },
-      { label: isHe ? 'אי-שוויון (Gini)' : 'Inequality (Gini, 0–1)', val: fmt(cs.gini, 3), tip: isHe ? '0 = שוויון מלא; 1 = ריכוז מלא בישות אחת' : '0 = perfect equality across entities; 1 = one entity holds 100%' },
-      { label: isHe ? 'ריכוזיות (HHI)' : 'Concentration (HHI)', val: fmt(cs.hhi10k, 0), sub: cs.effectiveN ? `Eff. N = ${fmt(cs.effectiveN, 2)}` : '', tip: isHe ? 'מתחת ל-1,500 מבוזר; מעל 2,500 ריכוזי מאוד' : 'Herfindahl-Hirschman Index (0–10,000): <1,500 low, >2,500 highly concentrated' },
-      { label: isHe ? 'נתח מובילים (Top-3 / 5)' : 'Top-3 / Top-5 Share', val: cs.cr3 !== null ? `${fmt(cs.cr3, 1)}% / ${fmt(cs.cr5, 1)}%` : '—', tip: isHe ? 'הנתח המצטבר של 3 ו-5 הישויות הגדולות ביותר' : 'Combined percentage share held by the largest 3 and 5 entities' },
-      { label: isHe ? 'ישויות ל-80% (פארטו)' : '80% Share Count (Pareto)', val: cs.pareto80 !== null ? `${cs.pareto80} of ${cs.n}` : '—', tip: isHe ? 'כמה ישויות מובילות מרכיבות יחד 80% מהסך' : 'How many top-ranked entities account for 80% of the total' }
+      { label: isHe ? 'מדד ג׳יני (Gini)' : 'Gini Coefficient', val: fmt(cs.gini, 3), tip: isHe ? '0 = שוויון מלא; 1 = ריכוז מלא בישות אחת' : '0 = perfect equality across entities; 1 = one entity holds 100%' },
+      { label: isHe ? 'מדד HHI' : 'HHI (0–10,000)', val: fmt(cs.hhi10k, 0), sub: cs.effectiveN ? `Eff. N = ${fmt(cs.effectiveN, 2)}` : '', tip: isHe ? 'מתחת ל-1,500 מבוזר; מעל 2,500 ריכוזי מאוד' : 'Herfindahl–Hirschman Index (0–10,000): <1,500 low, >2,500 highly concentrated' },
+      { label: isHe ? 'נתח Top-3 / Top-5' : 'Top-3 / Top-5 Share', val: cs.cr3 !== null ? `${fmt(cs.cr3, 1)}% / ${fmt(cs.cr5, 1)}%` : '—', tip: isHe ? 'הנתח המצטבר של 3 ו-5 הישויות הגדולות ביותר' : 'Combined percentage share held by the largest 3 and 5 entities' },
+      { label: isHe ? 'כלל פארטו (80%)' : 'Pareto 80% Count', val: cs.pareto80 !== null ? `${cs.pareto80} of ${cs.n}` : '—', tip: isHe ? 'כמה ישויות מובילות מרכיבות יחד 80% מהסך' : 'How many top-ranked entities account for 80% of the total' }
     ]);
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
     if (ch) {
@@ -1227,12 +1416,42 @@
     requestAnimationFrame(() => resizeChart(root));
   }
 
-  function closeStudio(root) {
+  function closeStudio(root, showChooser = true) {
     const st = getState(root);
     st.active = false;
+    resetState(root);
     syncUrl(st);
     root.querySelector('.idh-pane-quant')?.classList.add('idh-pane-hidden');
-    root.querySelector('.idh-pane-chooser')?.classList.remove('idh-pane-hidden');
+    root.querySelectorAll('.idh-lab-mode-btn.is-quant-tab').forEach(btn => btn.classList.remove('is-active'));
+    if (showChooser) {
+      root.querySelector('.idh-pane-chooser')?.classList.remove('idh-pane-hidden');
+    }
+  }
+
+  function jumpToHostMode(root, targetMode) {
+    closeStudio(root, false);
+    const hostBtn = Array.from(root.querySelectorAll('.idh-lab-mode-tabs button:not(.is-quant-tab)')).find(btn => {
+      const dm = (btn.dataset.mode || '').toLowerCase();
+      const txt = (btn.textContent || '').toLowerCase();
+      if (targetMode === 'compare') return dm === 'compare' || /compare|השווא/.test(txt);
+      if (targetMode === 'explore') return dm === 'explore' || /explore|חקיר|פילוח|חיתוך/.test(txt);
+      return dm === 'chooser' || /switch|back|החלפ|חזרה/.test(txt);
+    });
+    if (hostBtn && hostBtn.offsetParent !== null) {
+      hostBtn.click();
+    } else {
+      const cards = Array.from(root.querySelectorAll('.idh-choice-card:not(.is-quant)'));
+      const targetCard = targetMode === 'compare' ? cards[0] : (targetMode === 'explore' ? cards[1] : null);
+      if (targetCard) {
+        root.querySelector('.idh-pane-chooser')?.classList.remove('idh-pane-hidden');
+        targetCard.click();
+      } else {
+        root.querySelector('.idh-pane-chooser')?.classList.remove('idh-pane-hidden');
+      }
+    }
+    const paneSel = targetMode === 'compare' ? '.idh-pane-compare' : (targetMode === 'explore' ? '.idh-pane-explore' : '.idh-pane-chooser');
+    root.querySelector(paneSel)?.classList.remove('idh-pane-hidden');
+    requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
   }
 
   document.addEventListener('click', (e) => {
@@ -1242,6 +1461,22 @@
       if (root) { e.preventDefault(); e.stopPropagation(); openStudio(root); }
       return;
     }
+    const quantTab = e.target.closest('.idh-lab-mode-tabs .idh-lab-mode-btn.is-quant-tab');
+    if (quantTab) {
+      const root = quantTab.closest('.idh-lab');
+      if (root) { e.preventDefault(); e.stopPropagation(); openStudio(root); }
+      return;
+    }
+    const navPill = e.target.closest('.idh-pane-quant [data-qnav]');
+    if (navPill) {
+      const root = navPill.closest('.idh-lab');
+      if (root) {
+        e.preventDefault();
+        const mode = navPill.dataset.qnav;
+        if (mode !== 'quant') jumpToHostMode(root, mode);
+      }
+      return;
+    }
     const presetBtn = e.target.closest('.idh-pane-quant [data-qpreset]');
     if (presetBtn) {
       const root = presetBtn.closest('.idh-lab');
@@ -1249,7 +1484,12 @@
         e.preventDefault();
         const st = getState(root);
         const pr = st.presets?.[Number(presetBtn.dataset.qpreset)];
-        if (pr) { pr.apply(); openStudio(root, st.sub); }
+        if (pr) {
+          pr.apply();
+          st.ts.dom = ''; st.biv.domX = ''; st.biv.domY = ''; st.ols.domY = ''; st.ols.addDom = ''; st.ols.addDs = '';
+          syncDomainsFromSelection(st);
+          openStudio(root, st.sub);
+        }
       }
       return;
     }
@@ -1257,6 +1497,20 @@
     if (subBtn) {
       const root = subBtn.closest('.idh-lab');
       if (root) { e.preventDefault(); openStudio(root, subBtn.dataset.qsub); }
+      return;
+    }
+    const resetBtn = e.target.closest('.idh-q-reset-btn');
+    if (resetBtn) {
+      const root = resetBtn.closest('.idh-lab');
+      if (root) {
+        e.preventDefault();
+        const st = getState(root);
+        const curSub = st.sub;
+        resetState(root);
+        st.sub = curSub;
+        syncUrl(st);
+        renderAll(root);
+      }
       return;
     }
     const guideBtn = e.target.closest('.idh-q-guide-btn');
@@ -1268,16 +1522,24 @@
     const backBtn = e.target.closest('.idh-q-back-pill');
     if (backBtn) {
       const root = backBtn.closest('.idh-lab');
-      if (root) { e.preventDefault(); closeStudio(root); }
+      if (root) { e.preventDefault(); closeStudio(root, true); }
       return;
     }
-    const modeBtn = e.target.closest('.idh-lab-mode-tabs .idh-lab-mode-btn');
+    const modeBtn = e.target.closest('.idh-lab-mode-tabs button:not(.is-quant-tab)');
     if (modeBtn) {
       const root = modeBtn.closest('.idh-lab');
-      if (root) {
-        const st = getState(root);
-        st.active = false;
-        root.querySelector('.idh-pane-quant')?.classList.add('idh-pane-hidden');
+      if (root && getState(root).active) {
+        const txt = (modeBtn.textContent || '').toLowerCase();
+        const dm = (modeBtn.dataset.mode || '').toLowerCase();
+        const isSwitch = dm === 'chooser' || /switch|back|החלפ|חזרה/.test(txt);
+        closeStudio(root, isSwitch);
+        if (!isSwitch) {
+          const isCmp = dm === 'compare' || /compare|השווא/.test(txt);
+          const paneSel = isCmp ? '.idh-pane-compare' : '.idh-pane-explore';
+          modeBtn.classList.add('is-active');
+          root.querySelector(paneSel)?.classList.remove('idh-pane-hidden');
+          requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
+        }
       }
       return;
     }
@@ -1309,6 +1571,7 @@
     if (root.dataset.quantV2Watched) return;
     root.dataset.quantV2Watched = '1';
     ensureCard(root);
+    ensureModeTab(root);
     loadCatalogs(root).then(() => {
       const st = getState(root);
       if (applyUrlParams(st)) openStudio(root, st.sub);
@@ -1320,11 +1583,18 @@
       raf = requestAnimationFrame(() => {
         raf = 0;
         ensureCard(root);
+        ensureModeTab(root);
         const st = getState(root);
         const nextLang = isRtl(root) ? 'he' : 'en';
         const langChanged = nextLang !== st.lang;
         if (langChanged) st.lang = nextLang;
         if (st.active) {
+          const hostRevealed = Array.from(root.querySelectorAll('.idh-pane-chooser, .idh-pane-compare, .idh-pane-explore'))
+            .some(el => !el.classList.contains('idh-pane-hidden'));
+          if (hostRevealed) {
+            closeStudio(root, false);
+            return;
+          }
           const hadPane = !!root.querySelector('.idh-pane-quant');
           if (!hadPane || langChanged) {
             openStudio(root);
@@ -1333,6 +1603,9 @@
       });
     });
     mo.observe(root, { attributes: true, attributeFilter: ['dir'], childList: true });
+    root.querySelectorAll('.idh-pane-chooser, .idh-pane-compare, .idh-pane-explore').forEach(p => {
+      mo.observe(p, { attributes: true, attributeFilter: ['class'] });
+    });
 
     if (window.ResizeObserver) {
       new ResizeObserver(() => {
