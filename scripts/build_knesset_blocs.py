@@ -147,7 +147,10 @@ INAUGURAL_COALITION = {
     1: 73, 2: 65, 3: 80, 4: 86, 5: 68, 6: 75, 7: 102, 8: 68,
     9: 62, 10: 61, 11: 97, 12: 97, 13: 62, 14: 66, 15: 75, 16: 68,
     17: 67, 18: 74, 19: 68, 20: 61, 21: None, 22: None, 23: 73,
-    24: 61, 25: 64, 26: 58
+    24: 61, 25: 64,
+    # K26: Yashar 27 (21 + 6 who left Bennett's faction), Yesh Atid 5, Democrats 8, Yisrael Beiteinu 7, UTJ 7.
+    # The confidence vote was 58-50; votes in favour are not coalition seats.
+    26: 54
 }
 
 rows_en = list(csv.reader(open(SRC_EN, encoding='utf-8-sig')))

@@ -1,6 +1,10 @@
 from pathlib import Path
+from datetime import datetime
 import csv, io, json, re, urllib.request
 import openpyxl
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from official_overrides import ALIYAH_BY_CONTINENT
 
 DATA = Path('data')
 LAB_DIR = DATA / 'lab'
@@ -28,10 +32,12 @@ def parse_year_label(val):
     s = str(val).strip()
     if '15.5' in s and '31.12.1948' in s:
         return 1948
-    m = re.match(r'^((?:19|20)\d{2})(?:\s*[\(\*\-–—].*)?$', s)
-    if m:
-        y = int(m.group(1))
-        return y if 1948 <= y <= 2026 else None
+    # Footnote marks may sit before or after the year: "(5)2020", "2020 (5)", "2020*".
+    # Multi-year rows such as "2020-2024" are period totals and must never be read as one year.
+    s = re.sub(r'\(\d+\)|\*', '', s).strip()
+    if re.fullmatch(r'(?:19|20)\d{2}', s):
+        y = int(s)
+        return y if 1948 <= y <= datetime.now().year else None
     return None
 
 req = urllib.request.Request(URL, headers=HEADERS)
@@ -82,9 +88,19 @@ for sheet_name in wb.sheetnames:
             'pct_as_af': pct_as_af,
         }
 
+for yr, rec in ALIYAH_BY_CONTINENT.items():
+    if yr not in records:
+        records[yr] = dict(rec)
+        print(f"NOTE {yr}: not found in the current table; used the 2023 Statistical Abstract")
+
 years = sorted(records.keys())
-if len(years) < 70:
-    raise SystemExit(f"Expected >=70 annual rows (1948-2025), got {len(years)}: {years[:5]}..{years[-5:]}")
+missing = sorted(set(range(1948, years[-1] + 1)) - set(years))
+if missing:
+    raise SystemExit(f"Missing years in the CBS table: {missing}")
+for yr, rec in records.items():
+    parts = sum(rec[k] for k in ('europe', 'asia', 'africa', 'amer_oc', 'not_known'))
+    if abs(parts - rec['total']) > 5:
+        print(f"WARN {yr}: continents add to {parts}, total is {rec['total']}")
 
 span = f"{years[0]}–{years[-1]}"
 

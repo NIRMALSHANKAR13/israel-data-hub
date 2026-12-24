@@ -141,7 +141,7 @@ print(f"  Sanity check Knesset 26: opening total={len(by_k_open_all[26])}, openi
 w_en, w_he = [], []
 for k in sorted(by_k_all):
     if 1 <= k <= 26:
-        yr = by_k_min_date.get(k, '')[:4]
+        yr = '1973' if k == 8 else by_k_min_date.get(k, '')[:4]  # label by election year
         tot_served = len(by_k_all[k])
         fem_served = len(by_k_fem[k])
         fem_open = len(by_k_open_fem[k])

@@ -156,8 +156,8 @@ def main():
     en_headers = [
         "City",
         "Voter Turnout (%)",
-        "Right-Religious Bloc (%)",
-        "Center-Left Bloc (%)",
+        "Netanyahu Bloc: Likud, RZP, Shas, UTJ (%)",
+        "Anti-Netanyahu Bloc incl. Yisrael Beiteinu (%)",
         "Arab Parties Bloc (%)",
         "Likud Share (%)",
         "Yesh Atid Share (%)",
@@ -166,8 +166,8 @@ def main():
     he_headers = [
         "עיר",
         "שיעור הצבעה (%)",
-        "גוש ימין-דתי (%)",
-        "גוש מרכז-שמאל (%)",
+        "גוש נתניהו: הליכוד, הציונות הדתית, ש״ס, יהדות התורה (%)",
+        "גוש המתנגדים לנתניהו, כולל ישראל ביתנו (%)",
         "מפלגות ערביות (%)",
         "הליכוד (%)",
         "יש עתיד (%)",

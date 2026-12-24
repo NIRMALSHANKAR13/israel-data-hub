@@ -105,6 +105,10 @@ def build_lang(lang):
         reverse=True
     )
 
+    # Keep an empty list for every year when HS-4 is withdrawn, so the front end has something to read
+    if not hs4_rows:
+        hs4 = {f: {yr: [] for yr in years_all} for f in ('X', 'M', 'B')}
+
     return {
         'flows': flow_labels,
         'years': years_all,
@@ -124,12 +128,12 @@ out_p = LAB / 'explore_trade_hs_tree.json'
 out_p.write_text(json.dumps(tree_payload, ensure_ascii=False), encoding='utf-8')
 print(f"Wrote {out_p} ({out_p.stat().st_size // 1024} KB)")
 
-# Remove standalone HS2/HS4 clutter from explore_catalog.json
+# The HS-4 table is withdrawn (see CORRECTIONS.md); keep it out of the catalogue
 ecat_p = DATA / 'explore_catalog.json'
 if ecat_p.exists():
     ecat = json.loads(ecat_p.read_text(encoding='utf-8'))
     before = len(ecat['datasets'])
-    ecat['datasets'] = [d for d in ecat['datasets'] if d['id'] not in ('explore_trade_hs2', 'explore_trade_hs4')]
+    ecat['datasets'] = [d for d in ecat['datasets'] if d['id'] != 'explore_trade_hs4']
     for d in ecat['datasets']:
         if d['id'] == 'explore_trade_sectors':
             d['hs_tree_url'] = 'https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/explore_trade_hs_tree.json'

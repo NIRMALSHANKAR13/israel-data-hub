@@ -35,6 +35,8 @@ def fetch_cbs_series(series_id, key_len=7):
         if page >= last_page or not obs:
             break
         page += 1
+    if not data_map:
+        raise SystemExit(f'CBS returned no values for series {series_id}; existing files left unchanged')
     return data_map
 
 def yoy_pct(annual_map):

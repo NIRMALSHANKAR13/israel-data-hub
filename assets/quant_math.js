@@ -160,37 +160,61 @@
     };
   }
 
+  // Position of a period on the calendar: 2024 -> 2024, 2024-03 -> 24291, K07 -> 7. Null if unknown.
+  function periodIndex(key) {
+    const s = String(key || '');
+    let m = s.match(/^((?:19|20)\d{2})-(\d{2})$/);
+    if (m) return Number(m[1]) * 12 + Number(m[2]);
+    m = s.match(/^K?(\d{1,4})$/);
+    return m ? Number(m[1]) : null;
+  }
+
+  // Calendar positions of all rows plus the normal distance between two of them (1 for monthly or
+  // yearly data, 3 for quarterly data stored by month). Falls back to row numbers for unknown keys.
+  function calendar(rows) {
+    let pos = rows.map(r => periodIndex(r.key));
+    if (pos.some(p => p === null)) pos = rows.map((_, i) => i);
+    const count = new Map();
+    for (let i = 1; i < pos.length; i++) {
+      const g = pos[i] - pos[i - 1];
+      count.set(g, (count.get(g) || 0) + 1);
+    }
+    let step = 1, best = 0;
+    count.forEach((c, g) => { if (g > 0 && c > best) { best = c; step = g; } });
+    return { pos, step, at: new Map(pos.map((p, i) => [p, i])) };
+  }
+
+  // Change against the period exactly `back` calendar units earlier; skipped where that period is missing.
+  function changeFrom(rows, back, fn) {
+    const cal = calendar(rows), gap = back || cal.step, out = [];
+    rows.forEach((r, i) => {
+      const j = cal.at.get(cal.pos[i] - gap);
+      if (j === undefined) return;
+      const val = fn(r.val, rows[j].val);
+      if (val !== null) out.push({ ...r, val });
+    });
+    return out;
+  }
+
   function transformSeries(rows, mode, axis) {
-    // rows: [{ key, label, val }]
+    // rows: [{ key, label, val }], in time order
+    const pctChange = (a, b) => (b !== 0 ? ((a - b) / Math.abs(b)) * 100 : null);
     if (!rows.length || mode === 'raw') return rows.map(r => ({ ...r }));
     if (mode === 'diff') {
-      const out = [];
-      for (let i = 1; i < rows.length; i++) {
-        out.push({ ...rows[i], val: rows[i].val - rows[i - 1].val });
-      }
-      return out;
+      return changeFrom(rows, 0, (a, b) => a - b);
     }
     if (mode === 'pct') {
-      const out = [];
-      for (let i = 1; i < rows.length; i++) {
-        const prev = rows[i - 1].val;
-        if (prev !== 0) out.push({ ...rows[i], val: ((rows[i].val - prev) / Math.abs(prev)) * 100 });
-      }
-      return out;
+      return changeFrom(rows, 0, pctChange);
     }
     if (mode === 'yoy') {
-      const lag = axis === 'MONTH' ? 12 : 1;
-      const out = [];
-      for (let i = lag; i < rows.length; i++) {
-        const prev = rows[i - lag].val;
-        if (prev !== 0) out.push({ ...rows[i], val: ((rows[i].val - prev) / Math.abs(prev)) * 100 });
-      }
-      return out;
+      return changeFrom(rows, axis === 'MONTH' ? 12 : 1, pctChange);
     }
     if (mode === 'ma3' || mode === 'ma6' || mode === 'ma12') {
       const w = Number(mode.slice(2));
+      const cal = calendar(rows);
       const out = [];
       for (let i = w - 1; i < rows.length; i++) {
+        if (cal.pos[i] - cal.pos[i - w + 1] !== (w - 1) * cal.step) continue; // gap inside the window
         let s = 0;
         for (let j = i - w + 1; j <= i; j++) s += rows[j].val;
         out.push({ ...rows[i], val: s / w });
@@ -271,6 +295,21 @@
     const ciHi = slope + tc * seSlope;
     const durbinWatson = sse > 0 ? dwNum / sse : null;
 
+    // Newey-West (HAC) standard error of the slope: valid when residuals are correlated over time
+    const hacLags = Math.min(n - 2, Math.floor(4 * Math.pow(n / 100, 2 / 9)));
+    const score = residuals.map(q => (q.x - mx) * q.resid);
+    let meat = score.reduce((a, s) => a + s * s, 0);
+    for (let l = 1; l <= hacLags; l++) {
+      let g = 0;
+      for (let i = l; i < n; i++) g += score[i] * score[i - l];
+      meat += 2 * (1 - l / (hacLags + 1)) * g;
+    }
+    const seSlopeHac = Math.sqrt(Math.max(0, meat) * (n / df)) / sxx;
+    const tSlopeHac = seSlopeHac > 0 ? slope / seSlopeHac : null;
+    const pSlopeHac = tSlopeHac !== null ? tPValue(tSlopeHac, df) : null;
+    const ciLoHac = slope - tc * seSlopeHac;
+    const ciHiHac = slope + tc * seSlopeHac;
+
     // Spearman rank correlation
     const rx = rankArray(clean.map(p => p.x));
     const ry = rankArray(clean.map(p => p.y));
@@ -303,20 +342,23 @@
     return {
       n, df, mx, my, slope, intercept, r, r2, adjR2,
       seSlope, seIntercept, tSlope, pSlope, ciLo, ciHi,
+      seSlopeHac, tSlopeHac, pSlopeHac, ciLoHac, ciHiHac, hacLags,
       seResid, rmse, durbinWatson, spearmanRho, pSpear,
       residuals, band
     };
   }
 
   function crossCorrelation(pairs, maxLag) {
-    // pairs ordered chronologically: [{ label, x, y }]
+    // pairs ordered chronologically: [{ key, label, x, y }]. Lags follow the calendar, so a missing
+    // year is never treated as if the years around it were neighbours.
+    const cal = calendar(pairs);
     // lag k > 0 => X(t - k) vs Y(t) (X leads Y by k periods)
     const out = [];
     for (let k = -maxLag; k <= maxLag; k++) {
       const shifted = [];
       for (let t = 0; t < pairs.length; t++) {
-        const tx = t - k;
-        if (tx >= 0 && tx < pairs.length) {
+        const tx = cal.at.get(cal.pos[t] - k * cal.step);
+        if (tx !== undefined) {
           shifted.push({ label: pairs[t].label, x: pairs[tx].x, y: pairs[t].y });
         }
       }
@@ -325,10 +367,18 @@
         lag: k,
         n: shifted.length,
         r: res && !res.error ? res.r : null,
-        p: res && !res.error ? res.pSlope : null
+        p: res && !res.error ? res.pSlopeHac : null
       });
     }
     return out;
+  }
+
+  // The same regression on period-to-period changes. Two series that merely trend together
+  // usually lose their correlation here.
+  function changesOLS(pairs) {
+    const dx = changeFrom(pairs.map(p => ({ ...p, val: p.x })), 0, (a, b) => a - b);
+    const dy = new Map(changeFrom(pairs.map(p => ({ ...p, val: p.y })), 0, (a, b) => a - b).map(r => [r.key, r.val]));
+    return bivariateOLS(dx.filter(r => dy.has(r.key)).map(r => ({ key: r.key, label: r.label, x: r.val, y: dy.get(r.key) })));
   }
 
   function invertMatrix(mat) {
@@ -560,7 +610,7 @@
 
   global.IDHQuantMath = {
     tPValue, fPValue, tCrit95, sigStars, quantile,
-    describe, transformSeries, bivariateOLS, crossCorrelation,
+    periodIndex, describe, transformSeries, bivariateOLS, changesOLS, crossCorrelation,
     multipleOLS, buildHistogram, analyzeCrossSection
   };
 })(window);

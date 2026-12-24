@@ -342,7 +342,7 @@
     const title = (st.lastTable && st.lastTable.title) ? st.lastTable.title : 'Quantitative Analysis Studio';
     const rawSrc = (root.querySelector('.idh-pane-quant .idh-q-sources')?.textContent || '').replace(/^(Sources?|מקור):\s*/i, '').trim();
     const now = new Date();
-    const year = now.getFullYear();
+    const year = 2026; // year of the current release (CITATION.cff), not the year of the visit
     const accessDate = now.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
     const pageUrl = window.location.origin + window.location.pathname + window.location.search;
     const srcClause = rawSrc ? ` (compiled from ${rawSrc})` : '';
@@ -798,14 +798,14 @@
         { term: 'Pearson r', def: 'Linear correlation measuring the strength and direction of a straight-line relationship between −1 and +1.', rule: 'Rule: |r| < 0.3 weak, 0.3–0.6 moderate, > 0.6 strong. Always check p-value.' },
         { term: 'Spearman ρ', def: 'Rank-order correlation. Captures monotonic relationships even if curved or skewed by extreme outliers.', rule: 'Rule: If Pearson r and Spearman ρ diverge sharply, a few extreme observations are driving r.' },
         { term: 'R² / Adj. R²', def: 'Coefficient of determination: share of Y’s variation explained by the model (0 to 1). Adjusted R² penalizes weak predictors.', rule: 'Rule: Use Adjusted R² when comparing Multiple OLS models with different predictor counts.' },
-        { term: 'p-value & Stars (*, **, ***)', def: 'Probability of seeing an effect this large by chance if the true effect were zero.', rule: 'Rule: * p < 0.05, ** p < 0.01, *** p < 0.001. Statistical significance ≠ causation.' },
+        { term: 'p-value & Stars (*, **, ***)', def: 'Probability of seeing an effect this large by chance if the true effect were zero.', rule: 'Rule: * p < 0.05, ** p < 0.01, *** p < 0.001. In time series, p-values use Newey–West errors and stars are hidden when Durbin–Watson is below 1.5. Statistical significance ≠ causation.' },
         { term: 'RMSE', def: 'Root Mean Squared Error—typical size of the model’s prediction error in the original units of Y.', rule: 'Rule: Lower RMSE means tighter predictions; compare across models of the same Y.' },
         { term: 'Durbin–Watson (DW)', def: 'Tests whether consecutive regression residuals correlate over time (0 to 4 scale). Marked N/A on unordered cross-sections such as cities.', rule: 'Rule: ≈ 2.0 is ideal; < 1.5 suggests positive serial correlation (try First Difference or YoY %).' },
         { term: 'F-statistic', def: 'Joint significance test checking whether all predictors in Multiple OLS together explain Y better than a flat mean.', rule: 'Rule: A significant F-statistic (p < 0.05) indicates joint explanatory power.' },
         { term: 'AIC / BIC', def: 'Akaike and Bayesian Information Criteria balancing goodness-of-fit against parameter count.', rule: 'Rule: Lower is better when comparing competing models estimated on the exact same n.' },
         { term: 'VIF (Multicollinearity)', def: 'Variance Inflation Factor measuring how strongly a predictor X is already explained by the other X variables.', rule: 'Rule: VIF = 1 none; 1–5 acceptable; > 5 (highlighted) signals overlapping predictors.' },
         { term: 'Gini Coefficient (0–1)', def: 'Summary of the Lorenz curve showing how unequally a total is shared across entities.', rule: 'Rule: 0 = perfect equality across all entities; 1 = one entity holds 100%.' },
-        { term: 'HHI (0–10,000)', def: 'Herfindahl–Hirschman Index: sum of squared percentage shares, plus Effective N (1 / HHI share).', rule: 'Rule: < 1,500 unconcentrated; 1,500–2,500 moderate; > 2,500 highly concentrated.' }
+        { term: 'HHI (0–10,000)', def: 'Herfindahl–Hirschman Index: sum of squared percentage shares, plus Effective N (1 / HHI share).', rule: 'Rule (2010 US merger guidelines): < 1,500 unconcentrated; 1,500–2,500 moderate; > 2,500 highly concentrated. The 2023 guidelines use 1,000 and 1,800.' }
       ]
     },
     he: {
@@ -1466,7 +1466,7 @@
     const ds = getDs(st, st.ts.ds), lbl = seriesLabel(st, st.ts.ds, st.ts.col);
     u.statusEl.style.display = 'none';
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Source: ') + (st.lang === 'he' ? ds.source_he : ds.source_en);
-    const trSlope = d.trend && !d.trend.error ? `${d.trend.slope >= 0 ? '+' : ''}${fmt(d.trend.slope, 3)}/per (p=${fmtP(d.trend.pSlope)})` : '—';
+    const trSlope = d.trend && !d.trend.error ? `${d.trend.slope >= 0 ? '+' : ''}${fmt(d.trend.slope, 3)}/per (p=${fmtP(d.trend.pSlopeHac)})` : '—';
     const isHe = st.lang === 'he';
     setKPIs(u, [
       { label: isHe ? 'תצפיות (n)' : 'Observations (n)', val: String(d.n), sub: `${d.first.label} → ${d.last.label}`, tip: isHe ? 'מספר התקופות המלאות בטווח' : 'Total non-missing observations in the series' },
@@ -1474,7 +1474,7 @@
       { label: isHe ? 'סטיית תקן / IQR' : 'SD / IQR', val: `${fmt(d.sd)} / ${fmt(d.iqr)}`, tip: isHe ? 'סטיית תקן וטווח בין-רבעוני' : 'Standard deviation and interquartile range (Q3 − Q1)' },
       { label: isHe ? 'מינימום / מקסימום' : 'Min / Max', val: `${fmt(d.min)} / ${fmt(d.max)}`, sub: `${d.minLabel} | ${d.maxLabel}`, tip: isHe ? 'הערכים הנמוך והגבוה ביותר והתקופות שלהם' : 'Lowest and highest observed values with their periods' },
       { label: isHe ? 'צידוד (Skewness)' : 'Skewness', val: fmt(d.skewness, 2), sub: d.outliers.length ? `|Z|≥2: ${d.outliers.length}` : (isHe ? 'ללא חריגי |Z|≥2' : 'No |Z|≥2 outliers'), tip: isHe ? '0 = סימטרי; חיובי = זנב ימני ארוך' : '0 = symmetric; positive = right tail; negative = left tail' },
-      { label: isHe ? 'מגמת OLS' : 'OLS Trend', val: trSlope, tip: isHe ? 'שינוי ממוצע לתקופה ורמת מובהקות p' : 'Average change per period from a linear OLS trend fit and its p-value' }
+      { label: isHe ? 'מגמת OLS' : 'OLS Trend', val: trSlope, tip: isHe ? 'שינוי ממוצע לתקופה לפי מגמה ליניארית. ערך p מבוסס על טעויות תקן ניואי–וסט' : 'Average change per period from a linear trend. The p-value uses Newey–West errors, which allow for correlation over time' }
     ]);
     const th = getTheme(root), ch = ensureChart(root, u.chartEl);
     if (ch) {
@@ -1502,21 +1502,31 @@
     clearStage(root, t.msg.loading);
     const [rx, ry] = await Promise.all([loadSeriesRows(st, st.biv.dsX, st.biv.colX), loadSeriesRows(st, st.biv.dsY, st.biv.colY)]);
     const mapY = new Map(ry.map(r => [r.key, r.val]));
-    const pairs = rx.filter(r => mapY.has(r.key)).map(r => ({ label: r.label, x: r.val, y: mapY.get(r.key) }));
+    const pairs = rx.filter(r => mapY.has(r.key)).map(r => ({ key: r.key, label: r.label, x: r.val, y: mapY.get(r.key) }));
     const res = M.bivariateOLS(pairs);
     if (res.error) return clearStage(root, t.msg.noOverlap);
+    // Time series: robust errors, no stars when residuals are correlated, and a check on changes.
+    const isTime = st.axis !== 'CITY';
+    const serial = isTime && res.durbinWatson !== null && res.durbinWatson < 1.5;
+    const pUse = isTime ? res.pSlopeHac : res.pSlope, seUse = isTime ? res.seSlopeHac : res.seSlope;
+    const tUse = isTime ? res.tSlopeHac : res.tSlope;
+    const loUse = isTime ? res.ciLoHac : res.ciLo, hiUse = isTime ? res.ciHiHac : res.ciHi;
+    const stars = serial ? '' : M.sigStars(pUse);
+    const chg = isTime ? M.changesOLS(pairs) : null;
     const dsX = getDs(st, st.biv.dsX), dsY = getDs(st, st.biv.dsY);
     const lblX = seriesLabel(st, st.biv.dsX, st.biv.colX), lblY = seriesLabel(st, st.biv.dsY, st.biv.colY);
     u.statusEl.style.display = 'none';
     u.eqEl.style.display = 'block';
     const srcs = [...new Set([st.lang === 'he' ? dsX?.source_he : dsX?.source_en, st.lang === 'he' ? dsY?.source_he : dsY?.source_en].filter(Boolean))];
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Sources: ') + srcs.join(' · ');
-    u.eqEl.innerHTML = `<strong>OLS:</strong> Y = ${fmt(res.intercept, 3)} ${res.slope >= 0 ? '+' : '−'} ${fmt(Math.abs(res.slope), 4)}·X &nbsp;|&nbsp; 95% CI: [${fmt(res.ciLo, 4)}, ${fmt(res.ciHi, 4)}] &nbsp;|&nbsp; <strong>t</strong> = ${fmt(res.tSlope, 2)}, <strong>p</strong> = ${fmtP(res.pSlope)} <span class="idh-q-sig">${M.sigStars(res.pSlope)}</span>`;
+    u.eqEl.innerHTML = `<strong>OLS:</strong> Y = ${fmt(res.intercept, 3)} ${res.slope >= 0 ? '+' : '−'} ${fmt(Math.abs(res.slope), 4)}·X &nbsp;|&nbsp; 95% CI: [${fmt(loUse, 4)}, ${fmt(hiUse, 4)}] &nbsp;|&nbsp; <strong>t</strong> = ${fmt(tUse, 2)}, <strong>p</strong> = ${fmtP(pUse)} <span class="idh-q-sig">${stars}</span>`;
     const isHe = st.lang === 'he';
+    if (serial) u.eqEl.innerHTML += `<div class="idh-q-warn">${isHe ? 'אזהרה: השאריות מתואמות לאורך זמן (דרבין–ווטסון נמוך מ-1.5). ייתכן ששתי הסדרות רק עולות או יורדות יחד. בדקו את המתאם בין השינויים.' : 'Warning: residuals are correlated over time (Durbin–Watson below 1.5). The two series may only be trending together. Check the correlation of changes.'}</div>`;
     const isCross = st.axis === 'CITY';
     setKPIs(u, [
       { label: isHe ? 'תצפיות (n / df)' : 'Observations (n / df)', val: `${res.n} (${res.df})`, tip: isHe ? 'מספר התצפיות החופפות ודרגות החופש' : 'Overlapping observations (n) and residual degrees of freedom (df)' },
-      { label: isHe ? 'מתאם פירסון (r)' : 'Pearson r', val: `${res.r >= 0 ? '+' : ''}${fmt(res.r, 3)}`, sub: `p = ${fmtP(res.pSlope)} ${M.sigStars(res.pSlope)}`, tip: isHe ? 'מתאם ליניארי (−1 עד +1) ומובהקות p' : 'Linear correlation (−1 to +1): strength and direction of a linear relationship' },
+      { label: isHe ? 'מתאם פירסון (r)' : 'Pearson r', val: `${res.r >= 0 ? '+' : ''}${fmt(res.r, 3)}`, sub: `p = ${fmtP(pUse)} ${stars}`, tip: isHe ? 'מתאם ליניארי (−1 עד +1) ומובהקות p' : 'Linear correlation (−1 to +1): strength and direction of a linear relationship' },
+      ...(isTime ? [{ label: isHe ? 'מתאם בין השינויים (Δ)' : 'r of changes (Δ)', val: chg && !chg.error ? `${chg.r >= 0 ? '+' : ''}${fmt(chg.r, 3)}` : '—', sub: chg && !chg.error ? `p = ${fmtP(chg.pSlopeHac)}, n = ${chg.n}` : '', tip: isHe ? 'המתאם בין השינוי מתקופה לתקופה בשתי הסדרות. אם הוא קרוב ל-0, המתאם ברמות נובע ככל הנראה ממגמה משותפת' : 'Correlation of period-to-period changes. If it is near 0, the correlation in levels probably reflects a shared trend' }] : []),
       { label: isHe ? 'מתאם ספירמן (ρ)' : 'Spearman ρ', val: `${res.spearmanRho >= 0 ? '+' : ''}${fmt(res.spearmanRho, 3)}`, sub: `p = ${fmtP(res.pSpear)}`, tip: isHe ? 'מתאם דרגות — עמיד לחריגים' : 'Rank-order correlation robust to outliers and non-linear curves' },
       { label: isHe ? 'R² / R² מתואם' : 'R² / Adj. R²', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות ב-Y שמוסבר על ידי X (0 עד 1)' : 'Share of Y variance explained by X (0 to 1); Adjusted R² penalizes complexity' },
       { label: 'RMSE', val: fmt(res.rmse, 3), tip: isHe ? 'שורש ממוצע ריבועי השגיאות ביחידות Y' : 'Root Mean Squared Error: typical prediction error in units of Y' },
@@ -1533,7 +1543,7 @@
       }
       resizeChart(root);
     }
-    setTable(st, u, `OLS: ${lblY} ~ ${lblX}`, ['Term', 'Coef (β)', 'Std. Err', 't-stat', 'p-value', '95% CI'], [['Intercept', fmt(res.intercept, 4), fmt(res.seIntercept, 4), '—', '—', '—'], [esc(lblX), fmt(res.slope, 4), fmt(res.seSlope, 4), fmt(res.tSlope, 2), `${fmtP(res.pSlope)} ${M.sigStars(res.pSlope)}`, `[${fmt(res.ciLo, 3)}, ${fmt(res.ciHi, 3)}]`]]);
+    setTable(st, u, `OLS: ${lblY} ~ ${lblX}${isTime ? ` (Newey–West, ${res.hacLags} lags)` : ''}`, ['Term', 'Coef (β)', 'Std. Err', 't-stat', 'p-value', '95% CI'], [['Intercept', fmt(res.intercept, 4), fmt(res.seIntercept, 4), '—', '—', '—'], [esc(lblX), fmt(res.slope, 4), fmt(seUse, 4), fmt(tUse, 2), `${fmtP(pUse)} ${stars}`, `[${fmt(loUse, 3)}, ${fmt(hiUse, 3)}]`]]);
   }
 
   async function runOLS(root) {
@@ -1554,7 +1564,10 @@
     if (res.error === 'collinear') return clearStage(root, t.msg.collinear);
     if (res.error) return clearStage(root, t.msg.noOverlap);
     u.statusEl.style.display = 'none';
-    u.eqEl.style.display = 'none';
+    const serial = st.axis !== 'CITY' && res.durbinWatson !== null && res.durbinWatson < 1.5;
+    const stars = p => (serial ? '' : M.sigStars(p));
+    u.eqEl.style.display = serial ? 'block' : 'none';
+    if (serial) u.eqEl.innerHTML = `<div class="idh-q-warn">${st.lang === 'he' ? 'אזהרה: השאריות מתואמות לאורך זמן (דרבין–ווטסון נמוך מ-1.5). ערכי p, F ורווחי הסמך כאן אינם אמינים, ולכן סימוני המובהקות הוסרו.' : 'Warning: residuals are correlated over time (Durbin–Watson below 1.5). The p-values and F-test here are not reliable, so significance stars are not shown.'}</div>`;
     const allIds = [st.ols.dsY, ...st.ols.xs.map(x => x.ds)];
     const srcs = [...new Set(allIds.map(id => { const d = getDs(st, id); return st.lang === 'he' ? d?.source_he : d?.source_en; }).filter(Boolean))];
     u.srcEl.textContent = (st.lang === 'he' ? 'מקור: ' : 'Sources: ') + srcs.join(' · ');
@@ -1563,7 +1576,7 @@
     setKPIs(u, [
       { label: isHe ? 'תצפיות / מסבירים (n / k)' : 'Observations (n / k)', val: `${res.n} / ${res.k}`, sub: `df = ${res.dfResid}`, tip: isHe ? 'מספר תצפיות מלאות (n), משתנים מסבירים (k) ודרגות חופש' : 'Complete observations (n), number of predictors (k), and residual df' },
       { label: isHe ? 'R² / R² מתואם' : 'R² / Adj. R²', val: `${fmt(res.r2, 3)} / ${fmt(res.adjR2, 3)}`, tip: isHe ? 'שיעור השונות המוסברת; העדיפו R² מתואם להשוואת מודלים' : 'Share of Y variance explained; prefer Adjusted R² when comparing predictor counts' },
-      { label: isHe ? 'מבחן F (F-statistic)' : 'F-statistic', val: fmt(res.fStat, 2), sub: `p = ${fmtP(res.fP)} ${M.sigStars(res.fP)}`, tip: isHe ? 'בודק אם כל המסבירים יחד מובהקים' : 'Joint significance test of whether all predictors together explain Y' },
+      { label: isHe ? 'מבחן F (F-statistic)' : 'F-statistic', val: fmt(res.fStat, 2), sub: `p = ${fmtP(res.fP)} ${stars(res.fP)}`, tip: isHe ? 'בודק אם כל המסבירים יחד מובהקים' : 'Joint significance test of whether all predictors together explain Y' },
       { label: 'AIC / BIC', val: `${fmt(res.aic, 1)} / ${fmt(res.bic, 1)}`, tip: isHe ? 'קריטריוני מידע — נמוך יותר עדיף בהשוואת מודלים על אותו מדגם' : 'Akaike & Bayesian Information Criteria; lower is better on the same n' },
       { label: isHe ? 'דרבין–ווטסון (DW)' : 'Durbin–Watson (DW)', val: isCross ? 'N/A' : fmt(res.durbinWatson, 2), sub: isCross ? (isHe ? 'חתך רוחב' : 'Cross-section') : '', tip: isCross ? (isHe ? 'אינו רלוונטי לנתוני חתך רוחב (ערים ללא סדר זמן)' : 'Not applicable to unordered cross-sectional data (cities)') : (isHe ? '≈2 תקין; <1.5 מצביע על מתאם עצמי בשאריות' : 'Checks residual serial correlation (0–4): ≈2 ideal, <1.5 positive autocorrelation') }
     ]);
@@ -1609,7 +1622,7 @@
     setTable(st, u, `Multiple OLS: ${seriesLabel(st, st.ols.dsY, st.ols.colY)}`, ['Variable', 'Coef (β)', 'Std. Err', 'Std. β', 't-stat', 'p-value', 'VIF'], res.coefs.map((c, idx) => {
       const name = idx === 0 ? 'Intercept' : esc(xLabels[idx - 1]);
       const vifTxt = c.vif === null ? '—' : (c.vif > 5 ? `<span class="idh-q-warn">${fmt(c.vif, 2)}</span>` : fmt(c.vif, 2));
-      return [name, fmt(c.beta, 4), fmt(c.se, 4), fmt(c.stdBeta, 3), fmt(c.t, 2), `${fmtP(c.p)} <span class="idh-q-sig">${M.sigStars(c.p)}</span>`, vifTxt];
+      return [name, fmt(c.beta, 4), fmt(c.se, 4), fmt(c.stdBeta, 3), fmt(c.t, 2), `${fmtP(c.p)} <span class="idh-q-sig">${stars(c.p)}</span>`, vifTxt];
     }));
   }
 

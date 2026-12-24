@@ -1,6 +1,9 @@
 from pathlib import Path
 from collections import defaultdict
 import csv, json, time, urllib.request
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from official_overrides import MARRIAGES, apply_triplet
 
 OUT = Path('data')
 OUT.mkdir(exist_ok=True)
@@ -48,7 +51,7 @@ def write_bilingual(stem, en_header, he_header, rows):
             w.writerows(rows)
     print(f"OK {stem}: {len(rows)} rows ({rows[0][0]} to {rows[-1][0]}) | latest={rows[-1]}", flush=True)
 
-def build_from_ids(stem, id_list, en_cols, he_cols, start_year=None, as_int=False):
+def build_from_ids(stem, id_list, en_cols, he_cols, start_year=None, as_int=False, overrides=None):
     m = fetch_series_map(id_list, start_year=start_year)
     years = sorted(set().union(*(m[i].keys() for i in id_list)))
     rows = []
@@ -61,6 +64,8 @@ def build_from_ids(stem, id_list, en_cols, he_cols, start_year=None, as_int=Fals
             vals.append(v)
         if any(v != '' for v in vals):
             rows.append([y] + vals)
+    if overrides:
+        apply_triplet(rows, overrides)
     write_bilingual(stem, ['Year'] + en_cols, ['שנה'] + he_cols, rows)
 
 # 1. Life Satisfaction by Religiosity & Population Group (CBS [45,2,8,1])
@@ -110,6 +115,7 @@ build_from_ids(
     ['סה"כ נישואין', 'יהודים (רבנות)', 'מוסלמים (שרעי)', 'נוצרים (כנסייה)', 'דרוזים'],
     start_year=1995,
     as_int=True,
+    overrides=MARRIAGES,
 )
 
 # ------------------------------------------------------------------

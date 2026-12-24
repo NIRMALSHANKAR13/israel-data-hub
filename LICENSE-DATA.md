@@ -1,15 +1,26 @@
-# Data & Documentation License (CC BY 4.0)
+# Data license
 
-All original curated, cleaned, and harmonized bilingual datasets (`data/`) and documentation in the **Israel Data Hub** repository are licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license.
+## What this license covers
 
-Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+The Israel Data Hub's own contribution is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/legalcode). That contribution is the selection and arrangement of the tables, the translated headings and labels, the calculated columns (for example trade balances, party blocs and disproportionality indices) and the documentation.
 
-## You are free to:
-- **Share** — copy and redistribute the material in any medium or format.
-- **Adapt** — remix, transform, and build upon the material for any purpose, including academic research and journalism.
+You may share and adapt it, including commercially, if you credit "Israel Data Hub (Nirmalshankar M)", link to the license and the repository, and say what you changed.
 
-## Under the following terms:
-- **Attribution** — You must give appropriate credit to the Israel Data Hub (Nirmalshankar M), provide a link to the license and repository, and indicate if changes were made.
+## What it does not cover
 
-## Upstream Data Sources
-Underlying raw statistics originate from official public agencies and research institutions—including the Israel Central Bureau of Statistics (CBS), the Central Elections Committee (CEC), data.gov.il, the Knesset, the Bank of Israel, BudgetKey, the OECD, the World Bank, UN Comtrade, the Ministry of Finance, SIPRI, IMF, ILO, UNESCO, WIPO, ITU, WHO, FAO and published institutional indices. Users remain responsible for complying with the attribution and usage terms of the original upstream publishers.
+The underlying figures and boundaries belong to their publishers and stay under the publishers' own terms. This project cannot license them to you. Credit the original source as well, and check its terms before you republish a table:
+
+| Source | Where to look |
+| :--- | :--- |
+| Central Bureau of Statistics (CBS) | Terms of use on cbs.gov.il. The CBS asks for its name, the product or file, the access date and a link. |
+| Central Elections Committee, Knesset, Ministry of Finance, Ministry of Aliyah and Integration | gov.il, knesset.gov.il and data.gov.il terms of use |
+| Bank of Israel | Terms of use on boi.org.il |
+| Israel Democracy Institute (IDI) | Terms of use on idi.org.il. Ask the institute before republishing its election tables in bulk. |
+| UN Comtrade | UN Comtrade's policy on use and re-dissemination. Bulk redistribution may need permission. |
+| World Bank, OECD, V-Dem | Each publisher's data terms, including those of the agencies whose series the World Bank passes on |
+| District boundaries | geoBoundaries, CC BY 4.0 |
+| Locality map points | © OpenStreetMap contributors (ODbL), and Wikipedia (CC BY-SA 4.0) |
+
+Suggested wording for CBS tables: *Source: Central Bureau of Statistics (CBS), Israel, [name of table or series], accessed [date], [link]. Rearranged and translated by the Israel Data Hub.*
+
+This page is a summary, not legal advice.

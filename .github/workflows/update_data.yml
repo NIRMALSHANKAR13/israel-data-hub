@@ -1,8 +1,10 @@
 name: Refresh Israel Data Hub Datasets
 
+# The monthly schedule is off. Turn it on by removing the two "#" marks below, but only after a
+# manual run (Actions > this workflow > Run workflow) has finished without rejected tables.
 on:
-  schedule:
-    - cron: "0 4 1 * *"   # 1st of every month at 04:00 UTC
+  # schedule:
+  #   - cron: "23 4 1 * *"   # 1st of every month at 04:23 UTC
   workflow_dispatch:
     inputs:
       scope:
@@ -18,13 +20,14 @@ on:
           - polity
           - demography
       dry_run:
-        description: "Test fetch & validation without committing changes"
+        description: "Test fetch & validation without proposing changes"
         required: false
-        default: false
+        default: true
         type: boolean
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: refresh-israel-data-hub
@@ -33,62 +36,55 @@ concurrency:
 jobs:
   update-data:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
+    env:
+      SCOPE: ${{ inputs.scope || 'all' }}
+      DRY_RUN: ${{ inputs.dry_run }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      - uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: |
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-          pip install openpyxl
+        run: pip install -r requirements.txt
 
-      - name: Run guarded refresh pipeline
-        run: |
-          SCOPE="${{ inputs.scope || 'all' }}"
-          DRY_FLAG=""
-          if [ "${{ inputs.dry_run }}" = "true" ]; then DRY_FLAG="--dry-run"; fi
-          python3 scripts/refresh_pipeline.py --scope "$SCOPE" $DRY_FLAG
+      - name: Check the data before the refresh
+        run: python3 tests/test_data.py
 
-      - name: Commit & push updated datasets
-        if: ${{ inputs.dry_run != true }}
+      - name: Run the refresh
+        id: refresh
         run: |
-          git config user.name "Israel Data Hub Bot"
-          git config user.email "actions@github.com"
+          if [ "$DRY_RUN" = "true" ]; then
+            python3 scripts/refresh_pipeline.py --scope "$SCOPE" --dry-run
+          else
+            python3 scripts/refresh_pipeline.py --scope "$SCOPE"
+          fi
+
+      - name: Check the data after the refresh
+        if: ${{ !cancelled() && steps.refresh.outcome != 'skipped' && inputs.dry_run != true }}
+        id: check
+        run: python3 tests/test_data.py
+
+      # Nothing is pushed to main. A person reads the changes and merges them.
+      - name: Propose the changes as a pull request
+        if: ${{ !cancelled() && steps.check.outcome == 'success' && inputs.dry_run != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ steps.refresh.outcome }}
+        run: |
           git add data/
           if git diff --staged --quiet; then
-            echo "No dataset changes to commit."
+            echo "No dataset changes to propose."
             exit 0
           fi
-
-          SCOPE="${{ inputs.scope || 'all' }}"
-          STAMP=$(date -u +"%Y-%m-%d")
-          git commit -m "Auto-refresh Israel Data Hub (${SCOPE}, ${STAMP})"
-
-          git fetch origin main
-          if ! git rebase origin/main; then
-            echo "Rebase conflict detected; resolving catalog JSON files in favor of incoming branch metadata..."
-            for f in $(git diff --name-only --diff-filter=U); do
-              case "$f" in
-                data/catalog.json|data/explore_catalog.json)
-                  git checkout --theirs "$f"
-                  git add "$f"
-                  ;;
-                *)
-                  echo "Unresolved conflict in $f; aborting rebase."
-                  git rebase --abort
-                  exit 1
-                  ;;
-              esac
-            done
-            git rebase --continue || { git rebase --abort; exit 1; }
-          fi
-
-          git push origin HEAD:main
+          BRANCH="refresh/$(date -u +%Y-%m-%d)-${SCOPE}-${GITHUB_RUN_ID}"
+          git config user.name "Israel Data Hub Bot"
+          git config user.email "actions@github.com"
+          git switch -c "$BRANCH"
+          git commit -m "Refresh datasets (${SCOPE}, $(date -u +%Y-%m-%d))"
+          git push origin "$BRANCH"
+          BODY="Refresh result: ${RESULT}. If it says failure, some tables were rejected and kept as they were. Details: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          gh pr create --base main --head "$BRANCH" --title "Refresh datasets (${SCOPE})" --body "$BODY" \
+            || echo "::warning::Could not open a pull request. Open one by hand from branch $BRANCH, or allow it under Settings > Actions > General > Workflow permissions."

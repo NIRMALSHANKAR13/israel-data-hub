@@ -1,34 +1,38 @@
 from pathlib import Path
 from datetime import datetime, timezone
-import argparse, csv, io, json, os, re, subprocess, sys
+import argparse, json, os, re, subprocess, sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from data_guard import compare_csv, compare_json
 
 ROOT = Path('.').resolve()
 DATA = ROOT / 'data'
 CATALOG_FILES = {DATA / 'catalog.json', DATA / 'explore_catalog.json'}
 
+# Each step is (script or list of scripts, seconds allowed). Scripts in one list are run together
+# and checked once at the end, because the first writes a table that the second completes.
 SCOPES = {
     'demography': [
         ('fetch_demography.py', 180),
         ('scripts/build_aliyah_waves.py', 180),
     ],
     'worldbank_oecd': [
-        ('scripts/build_lab_waves_1_2.py', 240),
-        ('scripts/build_oecd_benchmarks.py', 240),
+        ('scripts/build_lab_waves_1_2.py', 900),
+        ('scripts/build_oecd_benchmarks.py', 600),
         ('scripts/build_wave5.py', 240),
     ],
     'trade': [
-        ('scripts/build_explore_datasets.py', 300),
-        ('scripts/build_bilateral_matrix.py', 360),
-        ('scripts/build_hs_hierarchy.py', 300),
-        ('scripts/build_hs_tree.py', 120),
+        (['scripts/build_explore_datasets.py', 'scripts/build_wave4.py'], 900),
+        ('scripts/build_bilateral_matrix.py', 900),
+        (['scripts/build_hs_hierarchy.py', 'scripts/build_hs_tree.py'], 900),
     ],
     'cbs_macro': [
         ('scripts/build_gdp_labor.py', 240),
         ('scripts/build_prices_monetary.py', 240),
         ('scripts/build_econ_extra.py', 240),
-        ('scripts/build_society_cbs.py', 240),
+        (['scripts/build_society_cbs.py', 'scripts/patch_society_cbs.py'], 420),
         ('scripts/build_society_cbs_batch2.py', 240),
-        ('scripts/patch_society_cbs.py', 180),
+        ('scripts/build_vital_statistics.py', 180),
         ('scripts/build_wave3a.py', 240),
         ('scripts/build_macro_monitor.py', 120),
     ],
@@ -40,12 +44,6 @@ SCOPES = {
         ('scripts/build_wave6_vdem.py', 240),
     ],
 }
-
-def count_csv_rows(raw_bytes):
-    text = raw_bytes.decode('utf-8-sig', errors='strict').strip()
-    if not text:
-        return 0
-    return sum(1 for row in csv.reader(io.StringIO(text)) if any(c.strip() for c in row))
 
 def snapshot_data():
     snap = {}
@@ -109,29 +107,30 @@ def restore_diff(before_snap):
             p.parent.mkdir(parents=True, exist_ok=True)
             p.write_bytes(raw)
 
-def run_script(rel_path, timeout_sec):
-    script_path = ROOT / rel_path
-    if not script_path.exists():
-        return ('SKIPPED', 0, 'File not found')
-
+def run_step(scripts, timeout_sec):
+    """Run the scripts, then keep only the tables that pass the checks in data_guard.py."""
     before = snapshot_data()
-    try:
-        proc = subprocess.run(
-            [sys.executable, str(script_path)],
-            cwd=str(ROOT),
-            capture_output=True,
-            text=True,
-            timeout=timeout_sec,
-        )
-    except subprocess.TimeoutExpired:
-        restore_diff(before)
-        return ('TIMEOUT', 0, f'Exceeded {timeout_sec}s (rolled back)')
-
-    if proc.returncode != 0:
-        restore_diff(before)
-        tail = (proc.stderr or proc.stdout or '').strip().splitlines()
-        msg = tail[-1][:140] if tail else f'Exit code {proc.returncode}'
-        return ('FAILED', 0, f'{msg} (rolled back)')
+    for rel_path in scripts:
+        script_path = ROOT / rel_path
+        if not script_path.exists():
+            restore_diff(before)
+            return ('FAILED', 0, f'{rel_path} not found')
+        try:
+            proc = subprocess.run(
+                [sys.executable, str(script_path)],
+                cwd=str(ROOT),
+                capture_output=True,
+                text=True,
+                timeout=timeout_sec,
+            )
+        except subprocess.TimeoutExpired:
+            restore_diff(before)
+            return ('TIMEOUT', 0, f'{rel_path} exceeded {timeout_sec}s (rolled back)')
+        if proc.returncode != 0:
+            restore_diff(before)
+            tail = (proc.stderr or proc.stdout or '').strip().splitlines()
+            msg = tail[-1][:140] if tail else f'Exit code {proc.returncode}'
+            return ('FAILED', 0, f'{rel_path}: {msg} (rolled back)')
 
     after = snapshot_data()
     changed = 0
@@ -157,40 +156,50 @@ def run_script(rel_path, timeout_sec):
         # Validate regular JSON files
         if p.suffix.lower() == '.json':
             try:
-                obj = json.loads(new_bytes.decode('utf-8'))
-                if not obj:
-                    raise ValueError('Empty JSON')
+                problems = compare_json(old_bytes, new_bytes)
+                if problems:
+                    raise ValueError('; '.join(problems))
                 changed += 1
-            except Exception:
+            except Exception as exc:
                 if old_bytes is not None:
                     p.write_bytes(old_bytes)
                 else:
                     p.unlink(missing_ok=True)
-                reverted.append(p.name)
+                reverted.append(f'{p.name} ({exc})')
             continue
 
-        # Validate CSV files (must have header + data and no >40% row collapse)
+        # Validate CSV files against the version they replace
         if p.suffix.lower() == '.csv':
             try:
-                new_rows = count_csv_rows(new_bytes)
-                old_rows = count_csv_rows(old_bytes) if old_bytes is not None else 0
-                if new_rows < 2 or (old_rows >= 5 and new_rows < int(old_rows * 0.6)):
-                    raise ValueError(f'Row drop {old_rows} -> {new_rows}')
+                problems = compare_csv(old_bytes, new_bytes)
+                if problems:
+                    raise ValueError('; '.join(problems))
                 changed += 1
-            except Exception:
+            except Exception as exc:
                 if old_bytes is not None:
                     p.write_bytes(old_bytes)
                 else:
                     p.unlink(missing_ok=True)
-                reverted.append(p.name)
+                reverted.append(f'{p.name} ({exc})')
+
+    # The English and Hebrew files must change together
+    for p in sorted(after):
+        if p.name.endswith('_en.csv'):
+            twin = p.with_name(p.name[:-7] + '_he.csv')
+            for a, b in ((p, twin), (twin, p)):
+                if a in before and b in before and a.read_bytes() == before[a] and b.read_bytes() != before[b] \
+                        and after.get(a) != before[a]:
+                    b.write_bytes(before[b])
+                    changed -= 1
+                    reverted.append(f'{b.name} (its other language was rejected)')
 
     # Ensure no previously existing data files were accidentally deleted
     for p in set(before.keys()) - set(after.keys()):
         p.write_bytes(before[p])
         reverted.append(p.name)
 
-    note = f'Reverted invalid: {", ".join(reverted)}' if reverted else 'OK'
-    status = 'WARN' if reverted else 'OK'
+    note = f'Kept the previous version of: {"; ".join(reverted)}' if reverted else 'OK'
+    status = 'REJECTED' if reverted else 'OK'
     return (status, changed, note)
 
 def main():
@@ -205,9 +214,11 @@ def main():
     total_changed = 0
 
     for grp in selected:
-        for rel_path, timeout_sec in SCOPES[grp]:
+        for step, timeout_sec in SCOPES[grp]:
+            scripts = [step] if isinstance(step, str) else step
+            rel_path = ' + '.join(scripts)
             print(f'==> [{grp}] Running {rel_path}...', flush=True)
-            status, changed, note = run_script(rel_path, timeout_sec)
+            status, changed, note = run_step(scripts, timeout_sec)
             total_changed += changed
             results.append((grp, rel_path, status, changed, note))
             print(f'    {status:7s} | changed={changed} | {note}', flush=True)
@@ -216,6 +227,7 @@ def main():
         restore_diff(initial_snap)
         print('\nDry run complete — all local changes reverted.', flush=True)
     elif total_changed > 0:
+        subprocess.run([sys.executable, str(ROOT / 'scripts' / 'build_dataset_index.py')], cwd=str(ROOT), check=True)
         status_file = DATA / 'lab' / 'refresh_status.json'
         status_file.parent.mkdir(parents=True, exist_ok=True)
         status_file.write_text(json.dumps({
@@ -245,5 +257,11 @@ def main():
         with open(gh_summary, 'a', encoding='utf-8') as f:
             f.write(summary_md)
 
+    bad = [r for r in results if r[2] != 'OK']
+    if bad:
+        print(f'{len(bad)} of {len(results)} steps need attention.', flush=True)
+        return 1
+    return 0
+
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

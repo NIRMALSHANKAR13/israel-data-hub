@@ -23,18 +23,19 @@ DOMAINS = {
 }
 
 CBS_EN, CBS_HE = 'Israel Central Bureau of Statistics (CBS)', 'הלשכה המרכזית לסטטיסטיקה (למ"ס)'
+MOAI_EN, MOAI_HE = 'Ministry of Aliyah and Integration (data.gov.il)', 'משרד העלייה והקליטה (data.gov.il)'
 CBS_SS_EN, CBS_SS_HE = 'CBS Social Survey', 'הסקר החברתי (למ"ס)'
 
 # stem: (domain, title_en, title_he, source_en, source_he)
 META = {
     # YEAR (31)
-    'aliyah_annual': ('demographics', 'Annual Immigration (Aliyah)', 'עלייה לישראל (שנתי)', CBS_EN, CBS_HE),
-    'aliyah_by_origin': ('demographics', 'Aliyah by Country of Origin', 'עלייה לפי ארץ מוצא', CBS_EN, CBS_HE),
+    'aliyah_annual': ('demographics', 'Annual Immigration (Aliyah)', 'עלייה לישראל (שנתי)', MOAI_EN, MOAI_HE),
+    'aliyah_by_origin': ('demographics', 'Aliyah by Country of Origin', 'עלייה לפי ארץ מוצא', MOAI_EN, MOAI_HE),
     'emigration': ('demographics', 'Israeli Emigration & Return Balance', 'הגירה של ישראלים (יוצאים וחוזרים)', CBS_EN, CBS_HE),
     'emigration_cities': ('demographics', 'Emigration Share by Major City', 'שיעור יוצאים לפי עיר מגורים', CBS_EN, CBS_HE),
     'emigration_education': ('demographics', 'Emigration by Academic Degree', 'הגירה לפי השכלה אקדמית', CBS_EN, CBS_HE),
-    'emigration_origin': ('demographics', 'Emigration by Country of Origin', 'הגירה לפי ארץ לידה ומוצא', CBS_EN, CBS_HE),
-    'emigration_retention': ('demographics', 'Emigration by Tenure in Israel', 'הגירה לפי ותק בישראל', CBS_EN, CBS_HE),
+    'emigration_origin': ('demographics', 'Emigration by Country of Origin: Jews and Others', 'הגירה לפי ארץ לידה ומוצא: יהודים ואחרים', CBS_EN, CBS_HE),
+    'emigration_retention': ('demographics', 'Emigration by Tenure in Israel: Jews and Others', 'הגירה לפי ותק בישראל: יהודים ואחרים', CBS_EN, CBS_HE),
     'fertility_rates': ('demographics', 'Total Fertility Rates by Group', 'שיעור פריון כולל לפי קבוצת אוכלוסייה', CBS_EN, CBS_HE),
     'population_by_group': ('demographics', 'Population by Group (1949–2025)', 'אוכלוסייה לפי קבוצה (1949–2025)', CBS_EN, CBS_HE),
     'vital_statistics': ('demographics', 'Vital Statistics (Births & Deaths)', 'תנועה טבעית (לידות ופטירות)', CBS_EN, CBS_HE),
@@ -61,7 +62,7 @@ META = {
     'housing_cost_burden': ('culture', 'Housing Cost Burden by Income Decile', 'נטל הוצאות דיור לפי עשירון הכנסה', CBS_EN, CBS_HE),
 
     # MONTH (14)
-    'aliyah_monthly': ('demographics', 'Monthly Immigration (Aliyah)', 'עלייה לישראל (חודשי)', CBS_EN, CBS_HE),
+    'aliyah_monthly': ('demographics', 'Monthly Immigration (Aliyah)', 'עלייה לישראל (חודשי)', MOAI_EN, MOAI_HE),
     'emigration_monthly': ('demographics', 'Monthly Emigration & Returns', 'הגירה חודשית (יוצאים וחוזרים)', CBS_EN, CBS_HE),
     'boi_rate_fx': ('economy', 'BOI Policy Rate & USD/ILS Exchange Rate', 'ריבית בנק ישראל ושער הדולר', 'Bank of Israel (BOI)', 'בנק ישראל'),
     'budget_execution_monthly': ('economy', 'Monthly State Budget Execution', 'ביצוע תקציב המדינה (חודשי)', 'Ministry of Finance', 'משרד האוצר'),
