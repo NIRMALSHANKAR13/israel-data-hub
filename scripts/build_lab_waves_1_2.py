@@ -1,4 +1,5 @@
 from pathlib import Path
+from datetime import date
 from collections import defaultdict
 import csv, json, re, time, urllib.request
 
@@ -16,16 +17,16 @@ NEW_DOMAINS = {
 
 # Wave 1: (src_stem, out_id, agg, min_obs, domain, title_en, title_he, src_en, src_he)
 WAVE1_SPECS = [
-    ('boi_rate_fx',               'lab_boi_rate_fx_annual',         'mean', 9,  'economy', 'BOI Policy Rate & USD/ILS (Annual Avg.)',          'ריבית בנק ישראל ושער הדולר (ממוצע שנתי)',      'Bank of Israel (BOI)',  'בנק ישראל'),
-    ('cpi_inflation',             'lab_cpi_inflation_annual',       'mean', 9,  'economy', 'CPI Inflation (Annual Avg. YoY %)',                'אינפלציה ומדד המחירים (ממוצע שנתי %)',         'Israel CBS',            'למ"ס'),
+    ('boi_rate_fx',               'lab_boi_rate_fx_annual',         'mean', 12,  'economy', 'BOI Policy Rate & USD/ILS (Annual Avg.)',          'ריבית בנק ישראל ושער הדולר (ממוצע שנתי)',      'Bank of Israel (BOI)',  'בנק ישראל'),
+    ('cpi_inflation',             'lab_cpi_inflation_annual',       'mean', 12,  'economy', 'CPI Inflation (Annual Avg. YoY %)',                'אינפלציה ומדד המחירים (ממוצע שנתי %)',         'Israel CBS',            'למ"ס'),
     ('budget_execution_monthly',  'lab_budget_execution_annual',    'sum',  12, 'economy', 'State Budget Execution (Annual Total)',            'ביצוע תקציב המדינה (סיכום שנתי)',              'Ministry of Finance',   'משרד האוצר'),
-    ('hightech_jobs',             'lab_hightech_jobs_annual',       'mean', 9,  'economy', 'High-Tech Employee Jobs (Annual Avg.)',            'משרות שכיר בהיי-טק (ממוצע שנתי)',              'Israel CBS',            'למ"ס'),
-    ('wages_hightech',            'lab_wages_hightech_annual',      'mean', 9,  'economy', 'Average Wages: High-Tech vs. Economy (Annual)',    'שכר ממוצע: היי-טק מול המשק (שנתי)',            'Israel CBS',            'למ"ס'),
-    ('job_vacancies',             'lab_job_vacancies_annual',       'mean', 9,  'economy', 'Job Vacancies & Unemployment (Annual Avg.)',       'משרות פנויות ואבטלה (ממוצע שנתי)',             'Israel CBS',            'למ"ס'),
+    ('hightech_jobs',             'lab_hightech_jobs_annual',       'mean', 12,  'economy', 'High-Tech Employee Jobs (Annual Avg.)',            'משרות שכיר בהיי-טק (ממוצע שנתי)',              'Israel CBS',            'למ"ס'),
+    ('wages_hightech',            'lab_wages_hightech_annual',      'mean', 12,  'economy', 'Average Wages: High-Tech vs. Economy (Annual)',    'שכר ממוצע: היי-טק מול המשק (שנתי)',            'Israel CBS',            'למ"ס'),
+    ('job_vacancies',             'lab_job_vacancies_annual',       'mean', 12,  'economy', 'Job Vacancies & Unemployment (Annual Avg.)',       'משרות פנויות ואבטלה (ממוצע שנתי)',             'Israel CBS',            'למ"ס'),
     ('trade_balance',             'lab_trade_balance_annual',       'sum',  12, 'economy', 'Foreign Trade Balance — Goods (Annual Total)',     'מאזן סחר חוץ — סחורות (סיכום שנתי)',           'Israel CBS',            'למ"ס'),
     ('private_debt',              'lab_private_debt_annual',        'mean', 4,  'economy', 'Business & Household Debt (Annual Avg.)',          'חוב המגזר העסקי ומשקי הבית (ממוצע שנתי)',      'Bank of Israel (BOI)',  'בנק ישראל'),
-    ('housing_prices',            'lab_housing_prices_annual',      'mean', 9,  'culture', 'Housing Prices & Rent YoY (Annual Avg.)',          'מחירי דירות ושכירות (ממוצע שנתי %)',           'Israel CBS',            'למ"ס'),
-    ('dwellings_stage_index',     'lab_dwellings_stage_annual',     'mean', 9,  'culture', 'Dwellings Pipeline Index (Annual Avg.)',           'מדד שלבי בנייה (ממוצע שנתי)',                  'Israel CBS',            'למ"ס'),
+    ('housing_prices',            'lab_housing_prices_annual',      'mean', 12,  'culture', 'Housing Prices & Rent YoY (Annual Avg.)',          'מחירי דירות ושכירות (ממוצע שנתי %)',           'Israel CBS',            'למ"ס'),
+    ('dwellings_stage_index',     'lab_dwellings_stage_annual',     'mean', 12,  'culture', 'Dwellings Pipeline Index (Annual Avg.)',           'מדד שלבי בנייה (ממוצע שנתי)',                  'Israel CBS',            'למ"ס'),
     ('inbound_tourism_monthly',   'lab_inbound_tourism_annual',     'sum',  12, 'culture', 'Inbound Tourism Visitors (Annual Total)',          'תיירות נכנסת (סיכום שנתי)',                    'Israel CBS',            'למ"ס'),
     ('israeli_departures_monthly','lab_israeli_departures_annual',  'sum',  12, 'culture', 'Israeli Departures Abroad (Annual Total)',         'יציאות ישראלים לחו"ל (סיכום שנתי)',            'Israel CBS',            'למ"ס'),
 ]
@@ -221,6 +222,8 @@ for src_stem, out_id, agg, min_obs, domain, title_en, title_he, src_en, src_he i
         if not m:
             continue
         yr = m.group(1)
+        if int(yr) >= date.today().year:
+            continue  # an unfinished year is not an annual figure
         by_yr[yr].append([to_float(r[i]) if i < len(r) else None for i in range(1, ncols)])
 
     out_rows = []

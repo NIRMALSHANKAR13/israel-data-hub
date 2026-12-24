@@ -1,0 +1,62 @@
+# Corrections
+
+Errors found in published tables and what was done about them. Newest first. If you used one of these tables before the date shown, check your figures again.
+
+## 24 December 2026 (version 2.16.0)
+
+### Values corrected
+
+| Table | What was wrong | What changed | Source of the correct value |
+|---|---|---|---|
+| `vital_statistics` | Births in 2004 and 2005 repeated the 2007 and 2008 figures (151,679 and 156,923). The CBS series API carries this error. Marriages and divorces were empty for 2004–2012, and the 2003 totals were wrong. | Births: 145,207 (2004) and 143,913 (2005). Natural increase recalculated. Marriages and divorces filled for 2003–2012. | CBS Statistical Abstract 2024, Table 2.29 |
+| `marriages_by_religion`, `divorces_by_religion` | Totals, Jews and Muslims were empty for 2004–2012 and wrong for 2003. | Filled or replaced for 2003–2012. | CBS Table 2.29 |
+| `lab_aliyah_waves_annual`, `explore_aliyah_waves` | The row "2020" held the total for 2020–2024 (197,154). 2021 and 2022 were missing. | 2020: 19,676. 2021: 25,497. 2022: 74,714. | CBS Statistical Abstract 2023, Table 2.53 |
+| `culture_expenditure_financing` | Four sector columns showed 100.0 in 2006–2016, 2018 and 2019. The CBS series mix amounts with percentages. | Amounts kept for 2017 and 2020–2023. The missing sector in 2018 and in 2019 is the total minus the other three. 2006–2016 left blank. | CBS series 621623 and the sector series; the amounts add up to the total in every year kept |
+| `knesset_all_lists_1949_2026`, `knesset_threshold_summary_1949_2026`, `knesset_all_elections`, `explore_knesset_all_lists`, `wasted_votes_threshold` | Ten vote counts were misprinted on the web pages they were read from. The largest: Rafi in 1965 had 42,654 votes instead of 95,328. | All ten corrected (list below). The Gallagher index for 1965 falls from 3.52 to 1.16 and the effective number of parties rises from 4.61 to 4.92. | See `scripts/official_overrides.py`. List votes now add up to the official valid votes in every election from 1951 to 2013. |
+| `voter_turnout`, `knesset_threshold_summary_1949_2026` | Turnout in 1961 (83.0) and 2003 (68.9), the 1949 threshold (1.0), and some eligible or valid vote totals disagreed between tables. | 1961: 81.6. 2003: 67.8. 1949 threshold: 0.83. The two tables now agree. | CBS Table 27.2, IDI, Central Elections Committee |
+| `lab_knesset_blocs_coalition` | The 26th Knesset coalition was given as 58 seats, which is the number of votes for the government. | 54 seats, margin −7. | Press reports, 10–13 December 2026 |
+| `explore_localities_255` | All 79 municipalities, including Jerusalem and Tel Aviv, were labelled "Regional Council". | Labelled "Municipality (City)". | CBS municipal status codes |
+| `localities_coords.json` | Shomeron was placed in Jerusalem and El'ad south of Lod. Qiryat Motzkin and Qiryat Bialik shared one point. | Four points corrected. | GeoNames, Wikipedia |
+| `population_by_group` | Foreigners in 2020 shown as 0.0; column heading misspelled "Forigners". | Blank; "Foreigners". | CBS did not publish the figure |
+| Several Knesset tables | The 8th Knesset was labelled 1974 in some tables and 1973 in others. | 1973 (the election year) everywhere. | |
+
+Vote counts corrected: 1959 Herut 138,599 → 130,515 and Progress and Work 3,561 → 4,651; 1965 Rafi 42,654 → 95,328 and Cooperation and Brotherhood 16,034 → 16,464; 1984 Progressive List for Peace 38,102 → 38,012; 1988 Tehiya 70,370 → 70,730 and Silent Power 1,574 → 1,579; 1992 Tzomet 165,366 → 166,366; 1996 Meretz 226,775 → 226,275 and Men's Rights in the Family 2,388 → 2,338.
+
+### Data lost in automatic refreshes and restored
+
+| Table | What happened |
+|---|---|
+| `wages_hightech` | The refresh of 24 December 2026 emptied the real-wage column (177 months). Restored. |
+| `explore_trade_partners`, `explore_trade_sectors` | The refresh of 22 December 2026 dropped the 569 Trade Balance rows. Recalculated. |
+
+### Withdrawn
+
+| Table | Reason |
+|---|---|
+| `explore_trade_hs4` | The free UN Comtrade preview returned only part of the product list, so totals and rankings were wrong. |
+| `lab_boi_monetary_monthly` | The three series were never identified and take negative values. |
+
+The files are in `archive/withdrawn-2026-12/`.
+
+### Labels and descriptions
+
+- Immigration tables from the Ministry of Aliyah and Integration were credited to the CBS.
+- `explore_knesset_localities` was described as covering 255 authorities. It covers 251.
+- `emigration_origin` and `emigration_retention` cover Jews and Others only. The titles now say so.
+- The break in `population_by_group` in 2023, calculated columns and other limits are described in `data/datasets.csv`.
+- `lab_cities_knesset25` called the two camps of 2022 "Right-Religious" and "Center-Left". They are now named as the Netanyahu camp and its opponents, because Yisrael Beiteinu is in the second.
+- Annual averages (`lab_*_annual`) no longer include the unfinished year 2026.
+
+### Quantitative Studio
+
+- Lags, differences, year-on-year changes and moving averages follow the calendar. Before, a gap such as 1995–2003 counted as one year.
+- p-values for time series use Newey–West errors. Significance stars are hidden when the Durbin–Watson statistic is below 1.5.
+- A new figure shows the correlation of period-to-period changes, which reveals series that only share a trend.
+
+### Known and not yet corrected
+
+- Deaths in 2004: the CBS API gives 37,776 and the printed Table 2.29 gives 37,938. The API value is kept.
+- 1949 election: the list votes add up to 434,677, seven fewer than the official total.
+- Divorces in 1995: the four groups add up to 9,410, eight more than the CBS total of 9,402.
+- Bills: `knesset_legislation` and `lab_knesset_bills_odata` give slightly different totals for the 2nd to 14th Knesset (for example 337 and 350 for the 3rd). The reason has not been established.
+- `explore_knesset_localities` still lacks four authorities, and its build script is not in the repository.

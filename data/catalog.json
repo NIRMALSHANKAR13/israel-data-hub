@@ -123,8 +123,8 @@
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_annual_he.csv",
       "title_en": "Annual Immigration (Aliyah)",
       "title_he": "עלייה לישראל (שנתי)",
-      "source_en": "Israel Central Bureau of Statistics (CBS)",
-      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "source_en": "Ministry of Aliyah and Integration (data.gov.il)",
+      "source_he": "משרד העלייה והקליטה (data.gov.il)",
       "series": [
         {
           "col": 1,
@@ -142,8 +142,8 @@
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_by_origin_he.csv",
       "title_en": "Aliyah by Country of Origin",
       "title_he": "עלייה לפי ארץ מוצא",
-      "source_en": "Israel Central Bureau of Statistics (CBS)",
-      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "source_en": "Ministry of Aliyah and Integration (data.gov.il)",
+      "source_he": "משרד העלייה והקליטה (data.gov.il)",
       "series": [
         {
           "col": 1,
@@ -216,8 +216,8 @@
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/aliyah_monthly_he.csv",
       "title_en": "Monthly Immigration (Aliyah)",
       "title_he": "עלייה לישראל (חודשי)",
-      "source_en": "Israel Central Bureau of Statistics (CBS)",
-      "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
+      "source_en": "Ministry of Aliyah and Integration (data.gov.il)",
+      "source_he": "משרד העלייה והקליטה (data.gov.il)",
       "series": [
         {
           "col": 1,
@@ -764,8 +764,8 @@
       "span": "2010–2024",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_origin_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_origin_he.csv",
-      "title_en": "Emigration by Country of Origin",
-      "title_he": "הגירה לפי ארץ לידה ומוצא",
+      "title_en": "Emigration by Country of Origin: Jews and Others",
+      "title_he": "הגירה לפי ארץ לידה ומוצא: יהודים ואחרים",
       "source_en": "Israel Central Bureau of Statistics (CBS)",
       "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
       "series": [
@@ -808,8 +808,8 @@
       "span": "2010–2024",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_retention_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/emigration_retention_he.csv",
-      "title_en": "Emigration by Tenure in Israel",
-      "title_he": "הגירה לפי ותק בישראל",
+      "title_en": "Emigration by Tenure in Israel: Jews and Others",
+      "title_he": "הגירה לפי ותק בישראל: יהודים ואחרים",
       "source_en": "Israel Central Bureau of Statistics (CBS)",
       "source_he": "הלשכה המרכזית לסטטיסטיקה (למ\"ס)",
       "series": [
@@ -2095,7 +2095,7 @@
       "id": "lab_boi_rate_fx_annual",
       "axis": "YEAR",
       "domain": "economy",
-      "span": "2000–2026",
+      "span": "2000–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_rate_fx_annual_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_rate_fx_annual_he.csv",
       "title_en": "BOI Policy Rate & USD/ILS (Annual Avg.)",
@@ -2119,7 +2119,7 @@
       "id": "lab_cpi_inflation_annual",
       "axis": "YEAR",
       "domain": "economy",
-      "span": "2000–2026",
+      "span": "2000–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cpi_inflation_annual_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_cpi_inflation_annual_he.csv",
       "title_en": "CPI Inflation (Annual Avg. YoY %)",
@@ -2187,7 +2187,7 @@
       "id": "lab_hightech_jobs_annual",
       "axis": "YEAR",
       "domain": "economy",
-      "span": "2012–2026",
+      "span": "2012–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_hightech_jobs_annual_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_hightech_jobs_annual_he.csv",
       "title_en": "High-Tech Employee Jobs (Annual Avg.)",
@@ -2206,7 +2206,7 @@
       "id": "lab_wages_hightech_annual",
       "axis": "YEAR",
       "domain": "economy",
-      "span": "2012–2026",
+      "span": "2012–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_wages_hightech_annual_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_wages_hightech_annual_he.csv",
       "title_en": "Average Wages: High-Tech vs. Economy (Annual)",
@@ -2235,7 +2235,7 @@
       "id": "lab_job_vacancies_annual",
       "axis": "YEAR",
       "domain": "economy",
-      "span": "2010–2026",
+      "span": "2010–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_job_vacancies_annual_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_job_vacancies_annual_he.csv",
       "title_en": "Job Vacancies & Unemployment (Annual Avg.)",
@@ -2327,7 +2327,7 @@
       "id": "lab_housing_prices_annual",
       "axis": "YEAR",
       "domain": "culture",
-      "span": "2000–2026",
+      "span": "2000–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_housing_prices_annual_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_housing_prices_annual_he.csv",
       "title_en": "Housing Prices & Rent YoY (Annual Avg.)",
@@ -2356,7 +2356,7 @@
       "id": "lab_dwellings_stage_annual",
       "axis": "YEAR",
       "domain": "culture",
-      "span": "2019–2026",
+      "span": "2019–2025",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_dwellings_stage_annual_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_dwellings_stage_annual_he.csv",
       "title_en": "Dwellings Pipeline Index (Annual Avg.)",
@@ -2886,35 +2886,6 @@
       ]
     },
     {
-      "id": "lab_boi_monetary_monthly",
-      "axis": "MONTH",
-      "domain": "economy",
-      "span": "2000-01–2026-09",
-      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_monetary_monthly_en.csv",
-      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_boi_monetary_monthly_he.csv",
-      "title_en": "Monetary Aggregates & Money Supply (Monthly)",
-      "title_he": "מצרפים מוניטריים והיצע הכסף (חודשי)",
-      "source_en": "Bank of Israel (BOI SDMX)",
-      "source_he": "בנק ישראל (BOI)",
-      "series": [
-        {
-          "col": 1,
-          "en": "Monetary Aggregate (MAG_ACC_BIN2800012_S_F_MS)",
-          "he": "מצרף מוניטרי (MAG_ACC_BIN2800012_S_F_MS)"
-        },
-        {
-          "col": 2,
-          "en": "Monetary Aggregate (MAG_ACC_BNK1002001_S_F_MS)",
-          "he": "מצרף מוניטרי (MAG_ACC_BNK1002001_S_F_MS)"
-        },
-        {
-          "col": 3,
-          "en": "Monetary Aggregate (MAG_ACC_BNK2600067_S_B_MA)",
-          "he": "מצרף מוניטרי (MAG_ACC_BNK2600067_S_B_MA)"
-        }
-      ]
-    },
-    {
       "id": "lab_knesset_bills_odata",
       "axis": "KNESSET",
       "domain": "polity",
@@ -3298,13 +3269,13 @@
         },
         {
           "col": 2,
-          "en": "Right-Religious Bloc (%)",
-          "he": "גוש ימין-דתי (%)"
+          "en": "Netanyahu Bloc: Likud, RZP, Shas, UTJ (%)",
+          "he": "גוש נתניהו: הליכוד, הציונות הדתית, ש״ס, יהדות התורה (%)"
         },
         {
           "col": 3,
-          "en": "Center-Left Bloc (%)",
-          "he": "גוש מרכז-שמאל (%)"
+          "en": "Anti-Netanyahu Bloc incl. Yisrael Beiteinu (%)",
+          "he": "גוש המתנגדים לנתניהו, כולל ישראל ביתנו (%)"
         },
         {
           "col": 4,

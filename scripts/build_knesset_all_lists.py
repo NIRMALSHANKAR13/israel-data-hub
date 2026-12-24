@@ -25,6 +25,10 @@ import re
 import urllib.request
 from html.parser import HTMLParser
 
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from official_overrides import ELECTION_META, ELECTION_VOTES, check_valid_votes
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -226,7 +230,7 @@ def parse_idi_historical(knesset, slug):
             "code": "",
             "name_en": {(8, 4433): "Brotherhood Movement", (11, 12329): "Organization of the Disabled"}.get((knesset, to_int(hr[1])), er[0].strip()),
             "name_he": hr[0].strip(),
-            "votes": to_int(hr[1]),
+            "votes": ELECTION_VOTES.get((knesset, to_int(hr[1]), to_int(hr[2]) or 0), to_int(hr[1])),
             "seats": to_int(hr[2]),
         })
 
@@ -488,6 +492,9 @@ def build_all():
         invalid_votes = rec["invalid_votes"]
         eligible = rec["eligible"]
         turnout_pct = rec["turnout_pct"]
+        eligible = ELECTION_META.get(k, {}).get("eligible", eligible)
+        turnout_pct = ELECTION_META.get(k, {}).get("turnout_pct", turnout_pct)
+        check_valid_votes(k, valid_votes)
 
         # Quantitative indices
         vote_shares = [p["votes"] / valid_votes for p in parties]

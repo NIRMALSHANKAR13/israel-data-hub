@@ -9,7 +9,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-2066-029X"
 repository-code: "https://github.com/NIRMALSHANKAR13/israel-data-hub"
 url: "https://nirmalshankarmani.com/israel-data-hub/"
-abstract: "Open, reproducible bilingual (English and Hebrew) datasets and Python ETL pipelines covering Israeli polity, governance, and Knesset elections across 255 local authorities; demography and migration; economy, trade, and labor; culture, housing, tourism, and localities; defense and security; innovation and digital adoption; energy, climate, and resources; and society, education, health, and quality of life. Aggregates public APIs and official releases from CBS, CEC, data.gov.il, the Knesset, Bank of Israel, Ministry of Finance, BudgetKey, OECD, UN Comtrade, and World Bank Open Data (including SIPRI, IMF, ILO, UNESCO, WIPO, ITU, WHO, and FAO series), alongside public institutional indices."
+abstract: "Open bilingual (English and Hebrew) datasets, with the Python scripts that build them, covering Israeli polity, governance, and Knesset elections, nationally and for 251 local authorities; demography and migration; economy, trade, and labor; culture, housing, tourism, and localities; defense and security; innovation and digital adoption; energy, climate, and resources; and society, education, health, and quality of life. Aggregates public APIs and official releases from CBS, CEC, data.gov.il, the Knesset, Bank of Israel, Ministry of Finance, the Israel Democracy Institute, OECD, UN Comtrade, and World Bank Open Data (including SIPRI, IMF, ILO, UNESCO, WIPO, ITU, WHO, and FAO series), and V-Dem. The underlying figures stay under their publishers' terms; see LICENSE-DATA.md."
 keywords:
   - Israel
   - Israeli politics
@@ -27,6 +27,5 @@ keywords:
   - energy
   - open data
   - political science
-license: CC-BY-4.0
-version: "2.15.0"
+version: "2.16.0"
 date-released: "2026-12-24"

@@ -87,7 +87,20 @@ for sid in cul_ids:
         if tp and val not in (None, ''):
             cul_map[sid][tp[:4]] = round(float(val), 1)
 cul_years = sorted(set().union(*(cul_map[i].keys() for i in cul_ids)))
-cul_rows = [[y] + [cul_map[i].get(y, '') for i in cul_ids] for y in cul_years]
+# CBS mixes units inside the four sector series: some years hold NIS millions, others the
+# constant 100.0 (a percentage of itself). Keep amounts only. Where exactly one sector is
+# missing, it is the total minus the other three; otherwise leave the year blank.
+cul_rows = []
+for y in cul_years:
+    total = cul_map[cul_ids[0]].get(y, '')
+    parts = [None if cul_map[i].get(y) in (None, 100.0) else cul_map[i][y] for i in cul_ids[1:]]
+    if total != '' and parts.count(None) == 1:
+        parts[parts.index(None)] = round(total - sum(p for p in parts if p is not None), 1)
+    if None in parts:
+        parts = [''] * 4
+    elif abs(sum(parts) - total) > 1:
+        raise SystemExit(f'Culture sectors do not add up in {y}')
+    cul_rows.append([y, total] + parts)
 write_bilingual(
     'culture_expenditure_financing',
     ['Year', 'Total Expenditure (NIS M)', 'Households (NIS M)', 'Local Authorities (NIS M)',

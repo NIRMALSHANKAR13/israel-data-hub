@@ -1,6 +1,9 @@
 from pathlib import Path
 from html.parser import HTMLParser
 import csv, re, time, urllib.parse, urllib.request
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from official_overrides import ELECTION_VOTES
 
 DATA = Path('data')
 HEADERS = {
@@ -181,6 +184,7 @@ def parse_idi_page(url, lang, strict_120=True):
                 continue
             if strict_120 and (votes is None or pct is None):
                 continue
+            votes = ELECTION_VOTES.get((knum, votes, seats), votes)
             parsed.append({
                 'name': name,
                 'votes_raw': votes or 0,

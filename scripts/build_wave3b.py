@@ -81,63 +81,10 @@ if fx_rows:
     })
     print(f"  OK lab_boi_fx_major_monthly: {len(fx_rows)} months | {span}", flush=True)
 
-# ==============================================================================
-# 2. BOI SDMX: MONTHLY MONETARY AGGREGATES (MAG, 2000-2026)
-# ==============================================================================
-print("\n=== 2. Building BOI Monthly Monetary Aggregates (MAG) ===", flush=True)
-try:
-    mag_url = (
-        "https://edge.boi.gov.il/FusionEdgeServer/sdmx/v2/data/dataflow/"
-        "BOI.STATISTICS/MAG/1.0/?startperiod=2000-01&format=csv"
-    )
-    mag_raw = fetch_text(mag_url, timeout=45)
-    mag_reader = csv.reader(io.StringIO(mag_raw))
-    _ = next(mag_reader, [])
-    mag_by_code = defaultdict(dict)
-    for r in mag_reader:
-        if len(r) < 5:
-            continue
-        code = r[0].strip()
-        ym, val = None, None
-        for idx, cell in enumerate(r):
-            if re.fullmatch(r'(19|20)\d{2}-(0[1-9]|1[0-2])', cell.strip()):
-                ym = cell.strip()
-                if idx + 1 < len(r):
-                    val = to_float(r[idx + 1])
-                break
-        if ym and val is not None:
-            mag_by_code[code][ym] = val
-
-    # Pick up to 3 longest-running monthly series (preferring M1 / M2 / M3 codes if present)
-    ranked_codes = sorted(mag_by_code.keys(), key=lambda c: (-len(mag_by_code[c]), c))
-    picked = [c for c in ranked_codes if len(mag_by_code[c]) >= 60][:3]
-    if picked:
-        all_months = sorted({m for c in picked for m in mag_by_code[c].keys()})
-        mag_rows = []
-        for ym in all_months:
-            row = [ym] + [round(mag_by_code[c][ym], 2) if ym in mag_by_code[c] else '' for c in picked]
-            mag_rows.append(row)
-        hdr_en = ['Month'] + [f"Monetary Aggregate ({c})" for c in picked]
-        hdr_he = ['חודש'] + [f"מצרף מוניטרי ({c})" for c in picked]
-        with open(LAB_DIR / 'lab_boi_monetary_monthly_en.csv', 'w', newline='', encoding='utf-8-sig') as f:
-            w = csv.writer(f); w.writerow(hdr_en); w.writerows(mag_rows)
-        with open(LAB_DIR / 'lab_boi_monetary_monthly_he.csv', 'w', newline='', encoding='utf-8-sig') as f:
-            w = csv.writer(f); w.writerow(hdr_he); w.writerows(mag_rows)
-        span = f"{mag_rows[0][0]}–{mag_rows[-1][0]}"
-        new_entries.append({
-            'id': 'lab_boi_monetary_monthly', 'axis': 'MONTH', 'domain': 'economy', 'span': span,
-            'en_url': f'{RAW_LAB}/lab_boi_monetary_monthly_en.csv',
-            'he_url': f'{RAW_LAB}/lab_boi_monetary_monthly_he.csv',
-            'title_en': 'Monetary Aggregates & Money Supply (Monthly)',
-            'title_he': 'מצרפים מוניטריים והיצע הכסף (חודשי)',
-            'source_en': 'Bank of Israel (BOI SDMX)', 'source_he': 'בנק ישראל (BOI)',
-            'series': [{'col': i, 'en': hdr_en[i], 'he': hdr_he[i]} for i in range(1, len(hdr_en))]
-        })
-        print(f"  OK lab_boi_monetary_monthly: {len(mag_rows)} months | {span} | codes={picked}", flush=True)
-    else:
-        print("  SKIP MAG: no monthly series with >=60 obs")
-except Exception as e:
-    print("  SKIP MAG ERROR:", e)
+# 2. MONETARY AGGREGATES: WITHDRAWN (Dec 2026)
+# The earlier version published the three longest Bank of Israel MAG series under raw codes.
+# They were unidentified and take negative values. Do not restore without naming each series
+# code (M1, M2 or M3), its unit, and whether it is a stock or a flow.
 
 # ==============================================================================
 # 3. KNESSET ODATA v4: BILL VOLUME & CONTINUATION BILLS BY KNESSET (K1-K25)

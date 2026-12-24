@@ -1,5 +1,8 @@
 MIT License
 
+Applies to the code: scripts/, tests/, assets/, .github/ and fetch_demography.py.
+The data are covered by LICENSE-DATA.md.
+
 Copyright (c) 2026 Nirmalshankar M
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

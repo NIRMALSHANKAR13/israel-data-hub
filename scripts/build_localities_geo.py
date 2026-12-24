@@ -197,6 +197,9 @@ print(f"FINAL MATCHED: {len(resolved)}/{len(localities)}", flush=True)
 if unmatched:
     print(f"Unmatched ({len(unmatched)}):", unmatched)
 
+from official_overrides import COORDINATES  # noqa: E402  (same folder)
+resolved.update({k: v for k, v in COORDINATES.items() if k in localities})
+
 # 6. Write compact bilingual coordinates JSON keyed by both EN and HE exact CSV names
 coords_out = {}
 for en, (lon, lat) in sorted(resolved.items()):

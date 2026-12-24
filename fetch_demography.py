@@ -122,7 +122,7 @@ def clean_cbs_label(series_obj, lang="en"):
         # Fix CBS API typo and shorten overly long legend labels
         if "Jews and Others" in raw:
             return "Jews and Others"
-        raw = raw.replace("Cristians", "Christians")
+        raw = raw.replace("Cristians", "Christians").replace("Forigners", "Foreigners")
     return raw or f"Series_{series_obj.get('id')}"
 
 def extract_obs(series_obj):
@@ -158,6 +158,9 @@ def build_cbs_pair(series_en, series_he, selected_ids, prefix):
 
         is_annual = (s_en.get("time") or {}).get("value") == 1
         clean_obs = [((p[:4] if is_annual and len(p) >= 4 else p), v) for p, v in obs]
+        if prefix == "population_by_group":
+            # CBS returns 0.0 for years in which a population group was not published
+            clean_obs = [(p, v) for p, v in clean_obs if float(v) != 0.0]
 
         part_en = pd.DataFrame(clean_obs, columns=["Year", col_en])
         part_he = pd.DataFrame(clean_obs, columns=["שנה", col_he])

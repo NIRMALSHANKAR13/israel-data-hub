@@ -184,10 +184,20 @@ for yr in sorted(years_ok, reverse=True):
             hs4_en.append([yr, f"{fl_en} · HS {ch}", lbl_en, round(val / 1e6, 2)])
             hs4_he.append([yr, f"{fl_he} · HS {ch}", lbl_he, round(val / 1e6, 2)])
 
-with open(LAB_DIR / 'explore_trade_hs4_en.csv', 'w', newline='', encoding='utf-8-sig') as f:
-    w = csv.writer(f); w.writerow(['Year', 'Flow & Chapter', 'HS Heading', 'Trade Value ($M)']); w.writerows(hs4_en)
-with open(LAB_DIR / 'explore_trade_hs4_he.csv', 'w', newline='', encoding='utf-8-sig') as f:
-    w = csv.writer(f); w.writerow(['שנה', 'זרם ופרק', 'סעיף HS', 'ערך סחר (מיליון $)']); w.writerows(hs4_he)
+# The free preview endpoint returns a partial list of HS-4 rows without warning. Publish only
+# if HS-4 values add up to at least 95% of the HS-2 total for every year and flow.
+def hs_total(rec, yr, flow):
+    return sum(v for (y, f, _), v in rec.items() if y == yr and f == flow)
+
+HS4_COMPLETE = bool(years_ok) and all(
+    hs_total(hs4_rec, y, f) >= 0.95 * hs_total(hs2_rec, y, f) for y in years_ok for f in ('X', 'M'))
+if HS4_COMPLETE:
+    with open(LAB_DIR / 'explore_trade_hs4_en.csv', 'w', newline='', encoding='utf-8-sig') as f:
+        w = csv.writer(f); w.writerow(['Year', 'Flow & Chapter', 'HS Heading', 'Trade Value ($M)']); w.writerows(hs4_en)
+    with open(LAB_DIR / 'explore_trade_hs4_he.csv', 'w', newline='', encoding='utf-8-sig') as f:
+        w = csv.writer(f); w.writerow(['שנה', 'זרם ופרק', 'סעיף HS', 'ערך סחר (מיליון $)']); w.writerows(hs4_he)
+else:
+    print('HS-4 table NOT written: the API returned an incomplete product list')
 
 # Register in explore_catalog.json
 cat_p = DATA / 'explore_catalog.json'

@@ -197,13 +197,16 @@ for r in ws_loc.iter_rows(min_row=11, max_row=ws_loc.max_row, values_only=True):
         continue
 
     en_name = title_case_locality(en_raw)
-    st_code = str(r[0] or '').strip()
+    # Code 0 (municipality) is falsy, so `r[0] or ''` would lose it.
+    st_code = '' if r[0] is None else str(r[0]).strip().removesuffix('.0')
     if st_code == '0':
         m_en, m_he = 'Municipality (City)', 'עירייה'
     elif st_code == '99':
         m_en, m_he = 'Local Council', 'מועצה מקומית'
-    else:
+    elif st_code:
         m_en, m_he = 'Regional Council', 'מועצה אזורית'
+    else:
+        raise SystemExit(f'No municipal status code for {en_name}')
 
     cl_int = int(round(cluster))
     med_age = round(to_float(r[7]) or 0, 1)

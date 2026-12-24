@@ -1,6 +1,9 @@
 from pathlib import Path
 from collections import defaultdict
 import csv, json, urllib.request
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from official_overrides import DIVORCES, apply_triplet
 
 OUT = Path('data')
 HEADERS = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)'}
@@ -66,6 +69,7 @@ m_div, u_div = fetch_series_map(div_ids, start_year=1995)
 print("  Divorce units:", u_div, flush=True)
 d_years = sorted(set().union(*(m_div[i].keys() for i in div_ids)))
 rows_div = [[y] + [int(round(m_div[i][y])) if y in m_div[i] else '' for i in div_ids] for y in d_years]
+apply_triplet(rows_div, DIVORCES)
 write_bilingual(
     'divorces_by_religion',
     ['Year', 'Total Divorces', 'Jewish (Rabbinical Courts)', 'Muslim (Sharia Courts)', 'Christian (Church Courts)', 'Druze (Druze Courts)'],
