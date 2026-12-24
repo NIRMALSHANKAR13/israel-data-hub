@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22 04:18 UTC",
+  "generated_at_utc": "2026-12-24 05:54 UTC",
   "datasets": {
     "population_by_group": {
       "source": "Israel CBS",
@@ -55,7 +55,7 @@
         },
         {
           "series_id": 3898,
-          "label_en": "Foreigners",
+          "label_en": "Forigners",
           "label_he": "זרים",
           "unit_en": "Thousands",
           "unit_he": "אלפים",

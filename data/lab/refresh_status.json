@@ -1,20 +1,20 @@
 {
-  "last_refresh_utc": "2026-12-22T04:38:17Z",
+  "last_refresh_utc": "2026-12-24T06:26:44Z",
   "scope": "all",
-  "files_updated": 23,
+  "files_updated": 19,
   "runs": [
     {
       "scope": "demography",
       "script": "fetch_demography.py",
       "status": "OK",
-      "changed": 3,
+      "changed": 2,
       "note": "OK"
     },
     {
       "scope": "demography",
       "script": "scripts/build_aliyah_waves.py",
       "status": "OK",
-      "changed": 0,
+      "changed": 1,
       "note": "OK"
     },
     {
@@ -27,6 +27,13 @@
     {
       "scope": "worldbank_oecd",
       "script": "scripts/build_oecd_benchmarks.py",
+      "status": "FAILED",
+      "changed": 0,
+      "note": "TimeoutError: The read operation timed out (rolled back)"
+    },
+    {
+      "scope": "worldbank_oecd",
+      "script": "scripts/build_wave5.py",
       "status": "OK",
       "changed": 0,
       "note": "OK"
@@ -34,9 +41,9 @@
     {
       "scope": "trade",
       "script": "scripts/build_explore_datasets.py",
-      "status": "OK",
-      "changed": 4,
-      "note": "OK"
+      "status": "TIMEOUT",
+      "changed": 0,
+      "note": "Exceeded 300s (rolled back)"
     },
     {
       "scope": "trade",
@@ -48,22 +55,22 @@
     {
       "scope": "trade",
       "script": "scripts/build_hs_hierarchy.py",
-      "status": "OK",
-      "changed": 5,
-      "note": "OK"
+      "status": "TIMEOUT",
+      "changed": 0,
+      "note": "Exceeded 300s (rolled back)"
     },
     {
       "scope": "trade",
       "script": "scripts/build_hs_tree.py",
       "status": "OK",
-      "changed": 1,
+      "changed": 0,
       "note": "OK"
     },
     {
       "scope": "cbs_macro",
       "script": "scripts/build_gdp_labor.py",
       "status": "OK",
-      "changed": 0,
+      "changed": 2,
       "note": "OK"
     },
     {
@@ -125,9 +132,9 @@
     {
       "scope": "polity",
       "script": "scripts/build_polity_core.py",
-      "status": "OK",
+      "status": "FAILED",
       "changed": 0,
-      "note": "OK"
+      "note": "NameError: name 'DATA' is not defined (rolled back)"
     },
     {
       "scope": "polity",
@@ -139,6 +146,13 @@
     {
       "scope": "polity",
       "script": "scripts/build_wave3b.py",
+      "status": "OK",
+      "changed": 4,
+      "note": "OK"
+    },
+    {
+      "scope": "polity",
+      "script": "scripts/build_wave6_vdem.py",
       "status": "OK",
       "changed": 0,
       "note": "OK"
