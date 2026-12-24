@@ -1,9 +1,16 @@
 .venv/
 __pycache__/
+*.pyc
 .DS_Store
+.env
+.env.*
 discover_cbs.py
 explore_demography.py
 inspect_series.py
 inspect_aliyah.py
-cbs_demography_catalog.csvraw/
+cbs_demography_catalog.csv
 raw/
+scripts/probe_*.py
+scripts/inspect_*.py
+scripts/check_*.py
+scripts/audit_*.py
