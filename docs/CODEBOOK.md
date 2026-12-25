@@ -11,7 +11,21 @@ The bloc labels are a judgement made by this project, not an official or neutral
 
 Do not compare the two: Yisrael Beiteinu is on the right in the first and in the anti-Netanyahu camp in the second.
 
-The election table by locality, `explore_knesset_localities`, uses a third set of blocs. Its build script is missing, so the parties in each bloc were worked out by comparing the national sum of the table with the results of each list (within 0.7 percentage points in all nine elections). They are listed in `data/columns.csv` and still need the author's confirmation.
+The election table by locality, `explore_knesset_localities`, uses a third set of blocs, listed in `data/columns.csv`. Its build script is missing, so the lists were recovered from `data/lab/explore_knesset_parties_k18_k26.json`: the party shares add up to the bloc in every authority, to the second decimal. Four Religious Zionism blocs include a small list that is not in that file: The Jewish Home (2022) and Otzma Yehudit (2020, September 2019) were checked against the Central Elections Committee's figures for one town each; Otzma LeYisrael (2013) is inferred from its national total.
+
+## Locality types
+
+`Locality Type` in the same table was chosen by this project, and the rule was not written down. What the data shows:
+
+| Type | Authorities | What fits |
+|---|---|---|
+| Haredi Localities | 12 | Shas and UTJ together at least 40% in 2022 |
+| Arab & Druze Localities | 84 | Arab, Druze, Bedouin and Circassian authorities; not based on votes |
+| FSU Strongholds | 42 | By its own label, at least 15% immigrants since 1990, from any country |
+| Periphery | 23 | Other towns north of 32.58°N, south of 31.37°N or east of 35.17°E, plus the regional councils Lakhish and Megiddo |
+| Secular / Core Center | 90 | Everything else: 43 towns and 47 regional councils anywhere in the country |
+
+The Haredi and Periphery limits are the ones that fit the data, not a rule found in the project.
 
 ## Coalition size
 

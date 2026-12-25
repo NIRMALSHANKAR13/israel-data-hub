@@ -316,8 +316,8 @@ def main():
     def_codes = ["MS.MIL.MPRT.KD", "MS.MIL.XPRT.KD", "MS.MIL.TOTL.P1"]
     def_data = {c: fetch_wb_series(c) for c in def_codes}
     def_specs = [
-        ("MS.MIL.MPRT.KD", "Arms Imports (SIPRI TIV, USD M)", "יבוא נשק (מדד SIPRI, מיליוני $)", 1e-6, 1),
-        ("MS.MIL.XPRT.KD", "Arms Exports (SIPRI TIV, USD M)", "יצוא נשק (מדד SIPRI, מיליוני $)", 1e-6, 1),
+        ("MS.MIL.MPRT.KD", "Arms Imports (SIPRI TIV, Millions)", "יבוא נשק (מדד SIPRI TIV, מיליונים)", 1e-6, 1),
+        ("MS.MIL.XPRT.KD", "Arms Exports (SIPRI TIV, Millions)", "יצוא נשק (מדד SIPRI TIV, מיליונים)", 1e-6, 1),
         ("MS.MIL.TOTL.P1", "Armed Forces Personnel (Total)", "כוחות מזוינים (סה״כ)", 1.0, 0),
     ]
     def_entry, def_rows = build_annual_wb_dataset(

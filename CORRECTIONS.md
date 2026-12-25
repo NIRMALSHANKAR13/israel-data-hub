@@ -2,6 +2,13 @@
 
 Errors found in published tables and what was done about them. Newest first. If you used one of these tables before the date shown, check your figures again.
 
+## 25 December 2026
+
+Labels only. No figure changed.
+
+- `wb_arms_security_trade`: the headings of the arms columns said "USD M". SIPRI trend-indicator values measure the volume of weapons delivered, not money. They now say "Millions".
+- `explore_knesset_localities_he`: the filter "all authorities" said 255. The table covers 251 at most.
+
 ## 24 December 2026 (version 2.16.0)
 
 ### Values corrected
@@ -58,7 +65,7 @@ The files are in `archive/withdrawn-2026-12/`.
 - Deaths in 2004: the CBS API gives 37,776 and the printed Table 2.29 gives 37,938. The API value is kept.
 - 1949 election: the list votes add up to 434,677, seven fewer than the official total.
 - Immigration in 1982: the CBS table prints 85.7% for Europe and America, but the counts in the same row give 81.7%. The printed value is kept.
-- `wb_arms_security_trade`: the headings say "USD M", but SIPRI trend-indicator values measure weapon volume, not money.
+- `explore_knesset_localities`, Locality Type: when the table grew from 170 to 251 authorities, 47 regional councils were put in "Secular / Core Center" whatever their voters or location, among them Shomeron, Gush Ezyon and Har Hevron. "FSU Strongholds" also holds places such as Efrat and Ra'annana, where few vote for Yisrael Beiteinu. Do not read these labels as findings.
 - Divorces in 1995: the four groups add up to 9,410, eight more than the CBS total of 9,402.
 - Bills: `knesset_legislation` and `lab_knesset_bills_odata` give slightly different totals for the 2nd to 14th Knesset (for example 337 and 350 for the 3rd). The reason has not been established.
 - `explore_knesset_localities` still lacks four authorities, and its build script is not in the repository.
