@@ -24,7 +24,7 @@ NOTES = {
     'lab_knesset_blocs_coalition': 'K26 coalition: 54 seats from press reports of 10-13 December 2026, because the Knesset does not publish one figure. The confidence vote was 58-50.',
     'explore_knesset_blocs': 'Bloc labels are this project\'s classification; see docs/CODEBOOK.md.',
     'lab_cities_knesset25': 'Blocs here are the 2022 pro- and anti-Netanyahu camps, not the ideological blocs of explore_knesset_blocs.',
-    'explore_knesset_localities': 'Covers 251 of 255 authorities (250 in 2013 and 2015, 246 in 2009). The script that built this table is not in the repository, so it cannot be rebuilt yet.',
+    'explore_knesset_localities': 'Covers 251 of 255 authorities (250 in 2013 and 2015, 246 in 2009). Locality Type is set by scripts/build_locality_types.py. The script that built the vote figures is not in the repository, so they cannot be rebuilt yet.',
     'explore_localities_255': '79 municipalities, 122 local councils and 54 regional councils.',
     'explore_trade_partners': 'Goods only. Trade Balance is exports minus imports, calculated here.',
     'explore_trade_sectors': 'Goods only. Trade Balance is exports minus imports, calculated here.',

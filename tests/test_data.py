@@ -181,6 +181,24 @@ for r in index[1:]:
     want = [[str(i), e, h] for i, (e, h) in enumerate(zip(english, hebrew), 1)]
     check([x[1:4] for x in by_table[r[0]]] == want, f'{r[0]}: headings differ from columns.csv; update its rows there')
 
+# 11. Locality types follow the written rule, in both languages, and party shares add up to the Religious Zionism column
+sys.path.insert(0, str(ROOT / 'scripts'))
+import build_locality_types as types  # noqa: E402
+en, he = types.read('en'), types.read('he')
+kind = types.assign(en[1:])
+check(len(en) == len(he) and len(kind) == 251, 'explore_knesset_localities: English and Hebrew rows differ')
+for e, h in zip(en[1:], he[1:]):
+    label = types.LABELS[kind[e[2]]]
+    want = types.LABELS['all'] if e[1] == types.LABELS['all'][0] else label
+    check((e[1], h[1]) == want and e[12].endswith(' | ' + label[0]) and h[12].endswith(' | ' + label[1]),
+          f'{e[0]} {e[2]}: Locality Type breaks the rule; run scripts/build_locality_types.py')
+shares = json.loads((LAB / 'explore_knesset_parties_k18_k26.json').read_text(encoding='utf-8'))['elections']
+for term, lists in (('K25', ('rzp_otzma', 'jewish_home')), ('K23', ('yamina', 'otzma')), ('K22', ('yamina', 'otzma')),
+                    ('K21', ('urwp', 'new_right_k21')), ('K19', ('jewish_home', 'otzma_leyisrael'))):
+    for e in en[1:]:
+        if e[0].startswith(term):
+            check(abs(sum(shares[term][e[2]][x] for x in lists) - float(e[9])) < 0.035, f'{term} {e[2]}: party shares differ from the bloc')
+
 if __name__ == '__main__':
     print(f'{count - len(errors)} of {count} checks passed')
     print('\n'.join(errors))

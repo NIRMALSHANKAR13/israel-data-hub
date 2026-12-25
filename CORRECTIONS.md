@@ -4,8 +4,11 @@ Errors found in published tables and what was done about them. Newest first. If 
 
 ## 25 December 2026
 
-Labels only. No figure changed.
+Labels, groups and definitions. No published figure changed.
 
+- `explore_knesset_localities`, Locality Type: regrouped by a written rule (`docs/CODEBOOK.md`, `scripts/build_locality_types.py`). Before, 47 regional councils were in "Secular / Core Center" wherever they were, among them Shomeron, Gush Ezyon and Har Hevron. "Secular / Core Center" and "Periphery (Jewish/Mixed)" are replaced by three groups based on official districts. "FSU Strongholds" is now "High-Immigration Towns", because it counts immigrants from every country, and "Haredi Localities" is now "High Haredi Vote", because it is based on votes. No vote, turnout or ballot figure changed. A Data Lab link saved with one of the old types may open another type.
+- `explore_knesset_parties_k18_k26.json`: added the lists that were counted in the Religious Zionism column but missing here: The Jewish Home (2022), Otzma Yehudit (2019 September and 2020) and Otzma LeYisrael (2013). Each share is the column minus the list already shown.
+- Definitions completed from the sources: constant-price wages are in January 2011 prices; the vacancy rate is unfilled jobs divided by filled and unfilled jobs together, in businesses with five or more employee jobs; the trust question is quoted in `docs/CODEBOOK.md`.
 - `wb_arms_security_trade`: the headings of the arms columns said "USD M". SIPRI trend-indicator values measure the volume of weapons delivered, not money. They now say "Millions".
 - `explore_knesset_localities_he`: the filter "all authorities" said 255. The table covers 251 at most.
 
@@ -65,7 +68,6 @@ The files are in `archive/withdrawn-2026-12/`.
 - Deaths in 2004: the CBS API gives 37,776 and the printed Table 2.29 gives 37,938. The API value is kept.
 - 1949 election: the list votes add up to 434,677, seven fewer than the official total.
 - Immigration in 1982: the CBS table prints 85.7% for Europe and America, but the counts in the same row give 81.7%. The printed value is kept.
-- `explore_knesset_localities`, Locality Type: when the table grew from 170 to 251 authorities, 47 regional councils were put in "Secular / Core Center" whatever their voters or location, among them Shomeron, Gush Ezyon and Har Hevron. "FSU Strongholds" also holds places such as Efrat and Ra'annana, where few vote for Yisrael Beiteinu. Do not read these labels as findings.
 - Divorces in 1995: the four groups add up to 9,410, eight more than the CBS total of 9,402.
 - Bills: `knesset_legislation` and `lab_knesset_bills_odata` give slightly different totals for the 2nd to 14th Knesset (for example 337 and 350 for the 3rd). The reason has not been established.
 - `explore_knesset_localities` still lacks four authorities, and its build script is not in the repository.
