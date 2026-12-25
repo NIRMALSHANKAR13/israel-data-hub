@@ -60,57 +60,7 @@ def fetch_comtrade(url, retries=4):
             time.sleep(5 * (attempt + 1))
     return []
 
-# 1. Tag existing 17-sector CSVs with HS ranges (idempotent)
-for stem in ('explore_trade_sectors',):
-    for lang in ('en', 'he'):
-        p = LAB_DIR / f'{stem}_{lang}.csv'
-        if not p.exists():
-            continue
-        rows = list(csv.reader(open(p, encoding='utf-8-sig')))
-        hdr, body = rows[0], rows[1:]
-        tag_map_en = {
-            'Agriculture, Food & Beverages': 'Agriculture, Food & Beverages [HS 01–24]',
-            'Minerals, Stone & Glass': 'Minerals, Stone & Glass [HS 25–26, 68–70]',
-            'Mineral Fuels, Oil & Gas': 'Mineral Fuels, Oil & Gas [HS 27]',
-            'Pharmaceuticals': 'Pharmaceuticals [HS 30]',
-            'Chemicals & Fertilizers': 'Chemicals & Fertilizers [HS 28–38]',
-            'Plastics & Rubber': 'Plastics & Rubber [HS 39–40]',
-            'Textiles, Apparel & Leather': 'Textiles, Apparel & Leather [HS 41–43, 50–67]',
-            'Wood, Paper & Furniture': 'Wood, Paper & Furniture [HS 44–49, 94]',
-            'Diamonds & Precious Metals': 'Diamonds & Precious Metals [HS 71]',
-            'Base Metals & Metal Products': 'Base Metals & Metal Products [HS 72–83]',
-            'Machinery & Computers': 'Machinery & Computers [HS 84]',
-            'Electrical & Electronics': 'Electrical & Electronics [HS 85]',
-            'Motor Vehicles & Parts': 'Motor Vehicles & Parts [HS 87]',
-            'Aircraft, Ships & Rail': 'Aircraft, Ships & Rail [HS 86, 88–89]',
-            'Optical, Medical & Precision': 'Optical, Medical & Precision [HS 90]',
-            'Arms & Ammunition (HS93)': 'Arms & Ammunition [HS 93]',
-            'Other & Unspecified Goods': 'Other & Unspecified Goods [HS 91–92, 95–99]',
-        }
-        tag_map_he = {
-            'חקלאות, מזון ומשקאות': 'חקלאות, מזון ומשקאות [HS 01–24]',
-            'מינרלים, אבן וזכוכית': 'מינרלים, אבן וזכוכית [HS 25–26, 68–70]',
-            'דלקים מינרליים, נפט וגז': 'דלקים מינרליים, נפט וגז [HS 27]',
-            'תרופות ומוצרים פרמצבטיים': 'תרופות ומוצרים פרמצבטיים [HS 30]',
-            'כימיקלים ודשנים': 'כימיקלים ודשנים [HS 28–38]',
-            'פלסטיק וגומי': 'פלסטיק וגומי [HS 39–40]',
-            'טקסטיל, הלבשה ועור': 'טקסטיל, הלבשה ועור [HS 41–43, 50–67]',
-            'עץ, נייר וריהוט': 'עץ, נייר וריהוט [HS 44–49, 94]',
-            'יהלומים ומתכות יקרות': 'יהלומים ומתכות יקרות [HS 71]',
-            'מתכות בסיס ומוצרי מתכת': 'מתכות בסיס ומוצרי מתכת [HS 72–83]',
-            'מכונות, מחשבים וציוד מכני': 'מכונות, מחשבים וציוד מכני [HS 84]',
-            'חשמל ואלקטרוניקה': 'חשמל ואלקטרוניקה [HS 85]',
-            'כלי רכב וחלקי חילוף': 'כלי רכב וחלקי חילוף [HS 87]',
-            'כלי טיס, כלי שיט ורכבות': 'כלי טיס, כלי שיט ורכבות [HS 86, 88–89]',
-            'אופטיקה, ציוד רפואי ומדידה': 'אופטיקה, ציוד רפואי ומדידה [HS 90]',
-            'נשק ותחמושת (HS93)': 'נשק ותחמושת [HS 93]',
-            'סחורות אחרות ובלתי מסווגות': 'סחורות אחרות ובלתי מסווגות [HS 91–99]',
-        }
-        tmap = tag_map_en if lang == 'en' else tag_map_he
-        new_body = [[r[0], r[1], tmap.get(r[2], r[2]), r[3]] for r in body]
-        with open(p, 'w', newline='', encoding='utf-8-sig') as f:
-            w = csv.writer(f); w.writerow(hdr); w.writerows(new_body)
-        print(f"Tagged {p.name}")
+# 1. The 17-sector tables get their HS ranges in build_explore_datasets.py
 
 # 2. Fetch HS-2 chapters & HS-4 products (recent years 2021-2025 for fast build)
 hs2_rec = defaultdict(float)
