@@ -3104,13 +3104,13 @@
       "series": [
         {
           "col": 1,
-          "en": "Arms Imports (SIPRI TIV, USD M)",
-          "he": "יבוא נשק (מדד SIPRI, מיליוני $)"
+          "en": "Arms Imports (SIPRI TIV, Millions)",
+          "he": "יבוא נשק (מדד SIPRI TIV, מיליונים)"
         },
         {
           "col": 2,
-          "en": "Arms Exports (SIPRI TIV, USD M)",
-          "he": "יצוא נשק (מדד SIPRI, מיליוני $)"
+          "en": "Arms Exports (SIPRI TIV, Millions)",
+          "he": "יצוא נשק (מדד SIPRI TIV, מיליונים)"
         },
         {
           "col": 3,

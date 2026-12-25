@@ -164,6 +164,41 @@ for annual, monthly in (('lab_cpi_inflation_annual', 'cpi_inflation'), ('lab_wag
     last = table(annual)[-1][0]
     check(months[last] >= 12, f'{annual}: {last} has only {months[last]} months')
 
+# 10. data/columns.csv defines every column of every table, under its present heading
+defined = read(DATA / 'columns.csv')
+check(defined[0] == ['table', 'position', 'column_en', 'column_he', 'definition', 'unit', 'origin', 'source_series', 'to_confirm'],
+      'columns.csv: unexpected headings')
+by_table = defaultdict(list)
+for r in defined[1:]:
+    by_table[r[0]].append(r)
+    check(len(r[4]) > 10 and r[5] and r[6] in ('label', 'published', 'calculated', 'classified'), f'columns.csv {r[0]} "{r[2]}": incomplete')
+index = read(DATA / 'datasets.csv')
+check({r[0] for r in index[1:]} == set(by_table), 'columns.csv and datasets.csv list different tables')
+for r in index[1:]:
+    p = ROOT / r[2]
+    english = read(p)[0]
+    hebrew = read(p.with_name(p.name[:-7] + '_he.csv'))[0] if p.name.endswith('_en.csv') else [''] * len(english)
+    want = [[str(i), e, h] for i, (e, h) in enumerate(zip(english, hebrew), 1)]
+    check([x[1:4] for x in by_table[r[0]]] == want, f'{r[0]}: headings differ from columns.csv; update its rows there')
+
+# 11. Locality types follow the written rule, in both languages, and party shares add up to the Religious Zionism column
+sys.path.insert(0, str(ROOT / 'scripts'))
+import build_locality_types as types  # noqa: E402
+en, he = types.read('en'), types.read('he')
+kind = types.assign(en[1:])
+check(len(en) == len(he) and len(kind) == 251, 'explore_knesset_localities: English and Hebrew rows differ')
+for e, h in zip(en[1:], he[1:]):
+    label = types.LABELS[kind[e[2]]]
+    want = types.LABELS['all'] if e[1] == types.LABELS['all'][0] else label
+    check((e[1], h[1]) == want and e[12].endswith(' | ' + label[0]) and h[12].endswith(' | ' + label[1]),
+          f'{e[0]} {e[2]}: Locality Type breaks the rule; run scripts/build_locality_types.py')
+shares = json.loads((LAB / 'explore_knesset_parties_k18_k26.json').read_text(encoding='utf-8'))['elections']
+for term, lists in (('K25', ('rzp_otzma', 'jewish_home')), ('K23', ('yamina', 'otzma')), ('K22', ('yamina', 'otzma')),
+                    ('K21', ('urwp', 'new_right_k21')), ('K19', ('jewish_home', 'otzma_leyisrael'))):
+    for e in en[1:]:
+        if e[0].startswith(term):
+            check(abs(sum(shares[term][e[2]][x] for x in lists) - float(e[9])) < 0.035, f'{term} {e[2]}: party shares differ from the bloc')
+
 if __name__ == '__main__':
     print(f'{count - len(errors)} of {count} checks passed')
     print('\n'.join(errors))
