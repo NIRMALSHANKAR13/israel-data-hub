@@ -13,11 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: python3 -m compileall -q scripts tests fetch_demography.py
       - run: python3 tests/test_data.py
       - run: python3 tests/test_guard.py
+      - run: python3 tests/test_refresh.py
       - run: node --check assets/quant_lab.js && node --check assets/quant_math.js && node tests/test_quant.js

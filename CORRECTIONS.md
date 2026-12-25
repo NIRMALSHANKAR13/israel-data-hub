@@ -4,11 +4,12 @@ Errors found in published tables and what was done about them. Newest first. If 
 
 ## 26 December 2026
 
-Text only. No published figure changed.
+Text and refresh scripts. No published figure changed.
 
 - `README.md`, `LICENSE-DATA.md` and `CITATION.cff` named the OECD as a source, and `README.md` and `data/README.md` named WITS. No table uses either. The OECD comparison figures come from the World Bank.
 - The website described the labor force chart as covering 2012–2026. `labor_force` starts in January 2025, and so does the unemployment rate in `job_vacancies`. The page text and the notes in `data/datasets.csv` now say so.
 - The website said that attainment in `education_higher_religiosity` rose in every group. Among secular Jews it fell, from 70.6% in 2016 to 66.7% in 2024. The page text is corrected.
+- Refresh scripts: a test run on 25 December rejected three steps, so nothing was published from it. (1) The trade sector table was checked before its HS ranges were added to the names. (2) `divorces_by_religion` and `trust_judiciary_religiosity` were first written in a wrong version that a later script replaced; now only the right version is written. (3) CBS answers arrived with years missing in `marriages_by_religion` and `health_expenditure`. Each series in the society tables is now requested on its own and requested again while years are missing (`scripts/cbs_series.py`).
 
 ## 25 December 2026
 
