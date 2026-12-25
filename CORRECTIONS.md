@@ -4,8 +4,10 @@ Errors found in published tables and what was done about them. Newest first. If 
 
 ## 26 December 2026
 
-Text and refresh scripts. No published figure changed.
+First data refresh since version 2.16.0, and corrections to text and refresh scripts.
 
+- `lab_aliyah_waves_annual`, `explore_aliyah_waves`: the 2020–2022 figures entered on 24 December came from the 2023 Statistical Abstract. They are replaced by those in the current CBS Table 2.35. Totals: 19,676 to 19,714 (2020), 25,497 to 25,496 (2021) and 74,714 to 74,807 (2022). With 2023 and 2024 they add up to the CBS total for 2020–2024 (197,154), which the earlier figures did not.
+- Routine changes at the sources: `explore_trade_bilateral` (none larger than $0.01 million), the December 2026 exchange rates (the month is not over) and the number of bills tabled in the 11th Knesset (992 to 997).
 - `README.md`, `LICENSE-DATA.md` and `CITATION.cff` named the OECD as a source, and `README.md` and `data/README.md` named WITS. No table uses either. The OECD comparison figures come from the World Bank.
 - The website described the labor force chart as covering 2012–2026. `labor_force` starts in January 2025, and so does the unemployment rate in `job_vacancies`. The page text and the notes in `data/datasets.csv` now say so.
 - The website said that attainment in `education_higher_religiosity` rose in every group. Among secular Jews it fell, from 70.6% in 2016 to 66.7% in 2024. The page text is corrected.

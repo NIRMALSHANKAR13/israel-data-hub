@@ -24,13 +24,13 @@ DIVORCES = {
     '2012': (13685, 11037, 1786),
 }
 
-# CBS Statistical Abstract of Israel 2023, Table 2.53 (published 29 Aug 2023).
-# https://www.cbs.gov.il/he/publications/DocLib/2023/2.ShnatonPopulation/st02_53.pdf
+# CBS Statistical Abstract, Table 2.35 (the file named in build_aliyah_waves.py), read on 25 December 2026.
+# With 2023 and 2024 these totals add up to the CBS total for 2020-2024 (197,154).
 # Used only if the current table cannot be parsed for these years.
 ALIYAH_BY_CONTINENT = {
-    2020: dict(total=19676, europe=13811, asia=854, africa=348, amer_oc=4203, not_known=460, pct_eu_am=93.7, pct_as_af=6.3),
-    2021: dict(total=25497, europe=17057, asia=1373, africa=571, amer_oc=5956, not_known=540, pct_eu_am=92.2, pct_as_af=7.8),
-    2022: dict(total=74714, europe=66411, asia=1431, africa=535, amer_oc=5493, not_known=844, pct_eu_am=97.3, pct_as_af=2.7),
+    2020: dict(total=19714, europe=13849, asia=856, africa=348, amer_oc=4203, not_known=458, pct_eu_am=93.7, pct_as_af=6.3),
+    2021: dict(total=25496, europe=17058, asia=1372, africa=571, amer_oc=5955, not_known=540, pct_eu_am=92.2, pct_as_af=7.8),
+    2022: dict(total=74807, europe=66502, asia=1431, africa=535, amer_oc=5494, not_known=845, pct_eu_am=97.3, pct_as_af=2.7),
 }
 
 # Vote counts misprinted on the IDI election pages, 1949-1996. With these replacements the list
