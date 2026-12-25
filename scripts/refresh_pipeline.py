@@ -42,6 +42,7 @@ SCOPES = {
         ('scripts/build_polity_core.py', 240),
         ('scripts/build_polity_gov.py', 240),
         ('scripts/build_wave3b.py', 240),
+        ('scripts/build_macro_monitor.py', 120),  # again, because it reads the exchange rates that build_wave3b.py writes
         ('scripts/build_wave6_vdem.py', 240),
     ],
 }

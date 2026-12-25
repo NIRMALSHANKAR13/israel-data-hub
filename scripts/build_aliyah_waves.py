@@ -91,7 +91,7 @@ for sheet_name in wb.sheetnames:
 for yr, rec in ALIYAH_BY_CONTINENT.items():
     if yr not in records:
         records[yr] = dict(rec)
-        print(f"NOTE {yr}: not found in the current table; used the 2023 Statistical Abstract")
+        print(f"NOTE {yr}: not found in the current table; used the figures in official_overrides.py")
 
 years = sorted(records.keys())
 missing = sorted(set(range(1948, years[-1] + 1)) - set(years))
