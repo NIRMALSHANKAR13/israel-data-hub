@@ -2,6 +2,14 @@
 
 Errors found in published tables and what was done about them. Newest first. If you used one of these tables before the date shown, check your figures again.
 
+## 26 December 2026
+
+Text only. No published figure changed.
+
+- `README.md`, `LICENSE-DATA.md` and `CITATION.cff` named the OECD as a source, and `README.md` and `data/README.md` named WITS. No table uses either. The OECD comparison figures come from the World Bank.
+- The website described the labor force chart as covering 2012–2026. `labor_force` starts in January 2025, and so does the unemployment rate in `job_vacancies`. The page text and the notes in `data/datasets.csv` now say so.
+- The website said that attainment in `education_higher_religiosity` rose in every group. Among secular Jews it fell, from 70.6% in 2016 to 66.7% in 2024. The page text is corrected.
+
 ## 25 December 2026
 
 Labels, groups and definitions. No published figure changed.
