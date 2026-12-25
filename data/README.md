@@ -35,7 +35,7 @@ This folder holds the cleaned, harmonized, bilingual (**English & Hebrew**) data
 - **Immigration by continent:** the CBS counted the Asian republics of the former USSR in Europe until 1995 and in Asia from 1996.
 - **Marriages and divorces:** from 2006 the totals include cases outside the four religious groups, so the groups add up to less than the total.
 - **Annual averages (`lab_*_annual`)** include complete calendar years only.
-- **Trade Classifications:** Sectoral trade series follow Harmonized System 2-digit (**HS2**) product codes sourced from UN Comtrade / WITS.
+- **Trade Classifications:** Sectoral trade series follow Harmonized System 2-digit (**HS2**) product codes sourced from UN Comtrade.
 - **International Benchmarks:** Cross-domain macro, defense, innovation, health, education, and climate series retrieved via the World Bank WDI API retain the underlying definitions of their originating partner agencies (**SIPRI**, **IMF**, **ILO**, **UNESCO**, **WIPO**, **ITU**, **WHO**, **FAO**).
 
 ---

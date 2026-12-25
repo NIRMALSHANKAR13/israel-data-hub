@@ -17,7 +17,7 @@ The underlying figures and boundaries belong to their publishers and stay under 
 | Bank of Israel | Terms of use on boi.org.il |
 | Israel Democracy Institute (IDI) | Terms of use on idi.org.il. Ask the institute before republishing its election tables in bulk. |
 | UN Comtrade | UN Comtrade's policy on use and re-dissemination. Bulk redistribution may need permission. |
-| World Bank, OECD, V-Dem | Each publisher's data terms, including those of the agencies whose series the World Bank passes on |
+| World Bank, V-Dem | Each publisher's data terms, including those of the agencies whose series the World Bank passes on |
 | District boundaries | geoBoundaries, CC BY 4.0 |
 | Locality map points | © OpenStreetMap contributors (ODbL), and Wikipedia (CC BY-SA 4.0) |
 

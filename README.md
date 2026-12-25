@@ -37,8 +37,8 @@ Sources:
 | **data.gov.il** (incl. Ministry of Aliyah & Integration) | Monthly Aliyah, locality datasets, public datastore tables |
 | **The Knesset & Ministry of Finance** | Parliamentary open data and state budget execution |
 | **Bank of Israel (SDMX API)** | Policy rates, financial, and macroeconomic indicators |
-| **World Bank Open Data / WDI & WITS** | Cross-domain API series—incorporating compiled series from **SIPRI** (defense & arms transfers), **IMF**, **ILO**, **UNESCO** (R&D & education), **WIPO** (patents), **ITU** (digital & broadband), **WHO** (health), and **FAO** (water & land use) |
-| **OECD & UN Comtrade** | Comparative international benchmarks, partner-country and HS2 sector trade flows |
+| **World Bank Open Data / WDI** | Cross-domain API series, including the OECD average and the countries Israel is compared with—incorporating compiled series from **SIPRI** (defense & arms transfers), **IMF**, **ILO**, **UNESCO** (R&D & education), **WIPO** (patents), **ITU** (digital & broadband), **WHO** (health), and **FAO** (water & land use) |
+| **UN Comtrade** | Trade flows by partner country and HS2 sector |
 | **V-Dem Institute** (through Our World in Data) | Democracy indices |
 | **geoBoundaries, OpenStreetMap contributors, Wikipedia** | District boundaries and locality map points |
 
@@ -68,7 +68,7 @@ israel-data-hub/
 
 ```bash
 pip install -r requirements.txt
-python3 tests/test_data.py      # about 4,300 checks on the published tables
+python3 tests/test_data.py      # about 11,300 checks on the published tables
 python3 tests/test_guard.py     # checks on the refresh guard
 node tests/test_quant.js        # checks on the statistics
 python3 scripts/refresh_pipeline.py --scope cbs_macro --dry-run
@@ -79,6 +79,8 @@ A refresh keeps the old table whenever the new one loses rows, columns, categori
 ### Known limits
 
 - `explore_knesset_localities` has no build script in this repository, so it cannot be rebuilt from source yet.
+- `labor_force`, and the unemployment rate in `job_vacancies`, start in January 2025, because the CBS series they use starts then.
+- In several Social Survey tables, figures by religiosity start in 2016, later than the totals.
 - Tables are joined on locality names, not on the numeric CBS code.
 - The emigration tables need CBS files that are not in the repository. Their checksums are in [`docs/SOURCE_FILES.md`](docs/SOURCE_FILES.md).
 - Party blocs are this project's own classification. See [`docs/CODEBOOK.md`](docs/CODEBOOK.md).
@@ -109,7 +111,7 @@ There is no DOI yet. For a fixed version, cite the commit hash or release tag yo
 
 ## AI Assistance Disclosure
 
-Generative AI tools were used as a technical assistant during the development of this repository—specifically for drafting and refactoring Python ETL scripts, GitHub Actions workflows, interactive frontend code, and documentation formatting.
+Generative AI tools were used as a technical assistant during the development of this repository—specifically for drafting and refactoring Python scripts, GitHub Actions workflows, interactive frontend code, data checks, column definitions, and documentation.
 
 **No statistical figures, election returns, demographic counts, or survey series were generated or estimated by AI.** All values come from the sources listed above; where a value was typed in or corrected by hand, this is recorded in `scripts/official_overrides.py` and [`CORRECTIONS.md`](CORRECTIONS.md). The maintainer designed the repository architecture, selected all sources, reviewed the code and outputs, and assumes full scholarly responsibility for the curated data and documentation.
 
