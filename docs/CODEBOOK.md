@@ -11,6 +11,8 @@ The bloc labels are a judgement made by this project, not an official or neutral
 
 Do not compare the two: Yisrael Beiteinu is on the right in the first and in the anti-Netanyahu camp in the second.
 
+The election table by locality, `explore_knesset_localities`, uses a third set of blocs. Its build script is missing, so the parties in each bloc were worked out by comparing the national sum of the table with the results of each list (within 0.7 percentage points in all nine elections). They are listed in `data/columns.csv` and still need the author's confirmation.
+
 ## Coalition size
 
 `Inaugural Coalition Seats` is the number of Knesset members in coalition factions when the government was sworn in. It is not the number of votes in the confidence vote.

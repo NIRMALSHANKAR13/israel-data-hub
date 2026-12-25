@@ -69,7 +69,7 @@ def main():
                if p.name not in SKIP}
     rows = []
     for p in sorted(DATA.rglob('*.csv')):
-        if p.name == 'datasets.csv' or p.name.endswith('_he.csv'):
+        if p.name in ('datasets.csv', 'columns.csv') or p.name.endswith('_he.csv'):
             continue
         stem = p.name[:-7] if p.name.endswith('_en.csv') else p.stem
         table = list(csv.reader(open(p, encoding='utf-8-sig')))

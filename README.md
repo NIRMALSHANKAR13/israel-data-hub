@@ -68,7 +68,7 @@ israel-data-hub/
 
 ```bash
 pip install -r requirements.txt
-python3 tests/test_data.py      # about 3,500 checks on the published tables
+python3 tests/test_data.py      # about 4,300 checks on the published tables
 python3 tests/test_guard.py     # checks on the refresh guard
 node tests/test_quant.js        # checks on the statistics
 python3 scripts/refresh_pipeline.py --scope cbs_macro --dry-run
