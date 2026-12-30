@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """
-Build complete contesting-list and threshold-impact datasets across all
-26 Knesset elections (1949-2026) and all electoral threshold regimes
-(0.83% natural -> 1.0% -> 1.5% -> 2.0% -> 3.25%).
+Build the table of every contesting list, and the threshold summary, for the
+20th-26th Knesset elections (2015-2026).
 
 Sources:
-  - 1st-19th Knesset (1949-2013): Israel Democracy Institute (HE authoritative
-    for votes/seats/Hebrew names; EN for English names & election metadata)
   - 20th-21st Knesset (2015-2019 Apr): data.gov.il CKAN Datastore JSON API
   - 22nd-26th Knesset (2019 Sep-2026): CEC media{22..26} expc.csv & votes{21..26}
-  - Minor-list English/Hebrew name enrichment (20th-25th): IDI vote-count match
+  - English names: this project's own, from the committee's Hebrew names
+
+Results before 2015 are not included: the only complete source used for them, the
+Israel Democracy Institute, has not given permission to republish its tables.
+The file names still say 1949_2026 so that existing links keep working.
 
 Outputs:
   - data/knesset_all_lists_1949_2026.csv
@@ -27,7 +28,7 @@ from html.parser import HTMLParser
 
 import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from official_overrides import ELECTION_META, ELECTION_VOTES, check_valid_votes
+from official_overrides import ELECTION_META
 
 HEADERS = {
     "User-Agent": (
@@ -37,34 +38,15 @@ HEADERS = {
 }
 DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
 
-# (knesset, election_date, year, threshold_pct, idi_slug)
+# (knesset, election_date, year, threshold_pct)
 ELECTIONS = [
-    (1,  "1949-01-25", 1949, 0.83, "1949"),
-    (2,  "1951-07-30", 1951, 1.00, "1951"),
-    (3,  "1955-07-26", 1955, 1.00, "1955"),
-    (4,  "1959-11-03", 1959, 1.00, "1959"),
-    (5,  "1961-08-15", 1961, 1.00, "1961"),
-    (6,  "1965-11-02", 1965, 1.00, "1965"),
-    (7,  "1969-10-28", 1969, 1.00, "1969"),
-    (8,  "1973-12-31", 1973, 1.00, "1973"),
-    (9,  "1977-05-17", 1977, 1.00, "1977"),
-    (10, "1981-06-30", 1981, 1.00, "1981"),
-    (11, "1984-07-23", 1984, 1.00, "1984"),
-    (12, "1988-11-01", 1988, 1.00, "1988"),
-    (13, "1992-06-23", 1992, 1.50, "1992"),
-    (14, "1996-05-29", 1996, 1.50, "1996"),
-    (15, "1999-05-17", 1999, 1.50, "1999"),
-    (16, "2003-01-28", 2003, 1.50, "2003"),
-    (17, "2006-03-28", 2006, 2.00, "2006"),
-    (18, "2009-02-10", 2009, 2.00, "2009"),
-    (19, "2013-01-22", 2013, 2.00, "2013"),
-    (20, "2015-03-17", 2015, 3.25, "2015"),
-    (21, "2019-04-09", 2019, 3.25, "2019-1"),
-    (22, "2019-09-17", 2019, 3.25, "2019-september"),
-    (23, "2020-03-02", 2020, 3.25, "2020-1"),
-    (24, "2021-03-23", 2021, 3.25, "2021"),
-    (25, "2022-11-01", 2022, 3.25, "2022"),
-    (26, "2026-10-27", 2026, 3.25, "2026"),
+    (20, "2015-03-17", 2015, 3.25),
+    (21, "2019-04-09", 2019, 3.25),
+    (22, "2019-09-17", 2019, 3.25),
+    (23, "2020-03-02", 2020, 3.25),
+    (24, "2021-03-23", 2021, 3.25),
+    (25, "2022-11-01", 2022, 3.25),
+    (26, "2026-10-27", 2026, 3.25),
 ]
 
 DATAGOV_RESOURCE_IDS = {
@@ -134,6 +116,134 @@ EN_NAMES_BY_KNESSET = {
     (26, "ק"): "Tkuma (Redemption)", (26, "נף"): "Shema", (26, "ז"): "Betach - Social Security",
     (26, "נץ"): "Personal Security (Bitachon Ishi)", (26, "יק"): "The Bible Bloc (Gush HaTanachi)",
     (26, "ה"): "Garden of Eden (Gan Eden)", (26, "זץ"): "Brit Olam (Eternal Covenant)",
+    # Lists that won no seats, translated or transliterated from the committee's Hebrew names
+    (20, "ע"): "The Arab List",
+    (20, "רק"): "The Greens",
+    (20, "ףץ"): "Kulanu Haverim (We Are All Friends)",
+    (20, "נז"): "U'Bizchutan - Haredi Women Making Change",
+    (20, "יץ"): "Hope for Change",
+    (20, "ף"): "Pirate Party of Israel",
+    (20, "נץ"): "Perah (Flower)",
+    (20, "זץ"): "The People's Team (Temporary)",
+    (20, "ני"): "Or (Light)",
+    (20, "י"): "Renting with Dignity",
+    (20, "ז"): "Economy Party",
+    (20, "זך"): "Democratura Party",
+    (20, "יז"): "Social Leadership",
+    (21, "ן"): "Betach - Social Security",
+    (21, "ר"): "The Arab List",
+    (21, "צק"): "Social Justice",
+    (21, "נץ"): "Magen (Gal Hirsch)",
+    (21, "ק"): "Justice for All",
+    (21, "זץ"): "Tzomet (Oren Hazan)",
+    (21, "י"): "Yashar - True Democracy",
+    (21, "נז"): "Our Rights in Our Voice",
+    (21, "זי"): "Senior Citizens Party",
+    (21, "קף"): "All Israel Are Brothers - Action for Israel",
+    (21, "ףז"): "Pirate Party of Israel",
+    (21, "ףי"): "Simply Love",
+    (21, "קי"): "Our Land of Israel",
+    (21, "ףץ"): "Na Nach - National List",
+    (21, "קן"): "From the Beginning (Mehatchala)",
+    (21, "ךק"): "Hope for Change",
+    (21, "ץ"): "Green Economy - One State",
+    (21, "ףך"): "Education",
+    (21, "יץ"): "Responsibility to the Founders",
+    (21, "ןך"): "Human Dignity",
+    (21, "ףנ"): "Equals (Shavim)",
+    (21, "ןנ"): "Social Leadership",
+    (21, "ץי"): "Ani VeAta - Israeli People's Party",
+    (21, "יז"): "The Bible Bloc (Gush HaTanachi)",
+    (21, "ין"): "Union of the Sons of the Covenant",
+    (21, "זך"): "Brit Olam (Eternal Covenant)",
+    (22, "זץ"): "Tzomet",
+    (22, "כי"): "Popular Unity (Al-Wahda al-Sha'abiya)",
+    (22, "יז"): "Red and White",
+    (22, "צ"): "Justice (Avi Yalou)",
+    (22, "רק"): "The Secular Right (Ron Kobi)",
+    (22, "נך"): "Dignity and Equality",
+    (22, "ק"): "Our Rights in Our Voice",
+    (22, "ףז"): "Pirate Party of Israel",
+    (22, "ז"): "Economic Power",
+    (22, "נ"): "Mitkademet (Progressing)",
+    (22, "קץ"): "Kama - Advancing the Status of the Individual",
+    (22, "קך"): "New Order (Constitution & Personal Elections)",
+    (22, "זכ"): "Democratura Party",
+    (22, "צן"): "Tzafon (North)",
+    (22, "ינ"): "Christian Liberal Movement",
+    (22, "ץ"): "Da'am - Green Economy, One State",
+    (22, "יף"): "Human Dignity",
+    (22, "יק"): "The Bible Bloc (Gush HaTanachi)",
+    (22, "י"): "Social Leadership",
+    (23, "ז"): "Liberal-Economic Power",
+    (23, "נ"): "Voice of Women (Kol HaNashim)",
+    (23, "ףז"): "Pirate Party of Israel",
+    (23, "קץ"): "Just Law (Mishpat Tzedek)",
+    (23, "ק"): "Israelist - Our Rights in Our Voice",
+    (23, "כן"): "Ani VeAta - Israeli People's Party",
+    (23, "ינ"): "Union of the Covenant and Partnership",
+    (23, "קך"): "New Order (Constitution & Personal Elections)",
+    (23, "נז"): "Power to Influence",
+    (23, "נק"): "Mitkademet (Progressing)",
+    (23, "ץ"): "Da'am - Green Economy, One State",
+    (23, "כ"): "The Jewish Heart",
+    (23, "קי"): "Shema",
+    (23, "יק"): "The Bible Bloc (Gush HaTanachi)",
+    (23, "ני"): "Kama - Advancing the Status of the Individual",
+    (23, "יז"): "Red and White",
+    (23, "י"): "The Vision (HaHazon)",
+    (23, "יר"): "Social Leadership",
+    (23, "יף"): "Human Dignity",
+    (23, "זך"): "Action for Israel",
+    (24, "ר"): "Rapeh - Only Health (Aryeh Avni)",
+    (24, "ףז"): "Pirate Party of Israel",
+    (24, "כך"): "Ani VeAta - Israeli People's Party",
+    (24, "רנ"): "Hope for Change",
+    (24, "י"): "HaMapatz HaHevrati - Pensioners",
+    (24, "קץ"): "Just Law (Mishpat Tzedek)",
+    (24, "זץ"): "Tzomet",
+    (24, "רף"): "Am Shalem",
+    (24, "קך"): "New Order (Constitution & Personal Elections)",
+    (24, "נ"): "Kama - Advancing the Status of the Individual",
+    (24, "ק"): "The Impossible Is Possible",
+    (24, "כ"): "The Jewish Heart",
+    (24, "צי"): "Atzmenu - Independents and Liberals",
+    (24, "יק"): "The Bible Bloc (Gush HaTanachi)",
+    (24, "ני"): "New World (Yoram Edri)",
+    (24, "ינ"): "Partnership Covenant for National Unity",
+    (24, "ז"): "The Israelis",
+    (24, "קי"): "Shema",
+    (24, "ץ"): "Da'am - Green Economy, One State",
+    (24, "יר"): "Social Leadership",
+    (24, "צכ"): "Ma'an (Together) - For a New Era",
+    (24, "צף"): "Hetz (Arrow)",
+    (24, "נר"): "Anachnu (We)",
+    (24, "יף"): "Human Dignity",
+    (25, "קץ"): "With Courage for You",
+    (25, "צ"): "Burning Youth (Tze'irim Bo'arim)",
+    (25, "ף"): "Pirate Party of Israel",
+    (25, "ק"): "Voice of the Environment and Animals",
+    (25, "ת"): "Knowledge of Good and Evil & Covenant of Abraham's Tribe - Ale Yarok",
+    (25, "ני"): "Nativ - We Will Always Live Together with Dignity",
+    (25, "קנ"): "Every Vote Counts",
+    (25, "נק"): "Yesh Kivun (There Is a Direction)",
+    (25, "י"): "Free Democratic Israel",
+    (25, "קך"): "New Order for Senior Citizens",
+    (25, "נץ"): "The New Independents",
+    (25, "ץ"): "Social Leadership",
+    (25, "רז"): "Thirty-Forty List",
+    (25, "ך"): "Ani VeAta - Israeli People's Party",
+    (25, "ז"): "Shachar - Social Power",
+    (25, "קי"): "The Jewish Heart",
+    (25, "יק"): "The Bible Bloc (Gush HaTanachi)",
+    (25, "נז"): "Human Dignity",
+    (25, "נר"): "Anachnu (We)",
+    (25, "זץ"): "Tzomet",
+    (25, "יץ"): "Tzav HaSha'a (Order of the Hour)",
+    (25, "נף"): "Shema",
+    (25, "ינ"): "Union of the Sons of the Covenant",
+    (25, "זך"): "Kama - Advancing the Status of the Individual",
+    (25, "זנ"): "Power to Influence",
 }
 
 
@@ -192,82 +302,11 @@ def to_float(val):
     return float(m.group(1)) if m else 0.0
 
 
-def parse_idi_page(url):
+def parse_page(url):
     html = fetch_bytes(url).decode("utf-8", errors="ignore")
     p = PageParser()
     p.feed(html)
     return p
-
-
-def parse_idi_historical(knesset, slug):
-    """Parse 1st-19th Knesset using IDI HE (authoritative numbers) + IDI EN (English names & metadata)."""
-    ph = parse_idi_page(f"https://www.idi.org.il/policy/parties-and-elections/elections/{slug}/")
-    pe = parse_idi_page(f"https://en.idi.org.il/israeli-elections-and-parties/elections/{slug}/")
-
-    he_rows = [r for r in ph.rows[1:] if len(r) >= 4 and to_int(r[1]) > 0]
-    en_rows = [r for r in pe.rows[1:] if len(r) >= 4 and r[0].strip()]
-
-    # Patch known IDI EN omission in 1955 (Likud - Popular Economic Movement, 3,044 votes)
-    if knesset == 3 and len(he_rows) == len(en_rows) + 1:
-        idx_3044 = next((i for i, r in enumerate(he_rows) if to_int(r[1]) == 3044), None)
-        if idx_3044 is not None:
-            en_rows.insert(idx_3044, ["Likud - Popular Economic Movement", "3,044", "-", "0.4"])
-
-    if len(he_rows) != len(en_rows):
-        raise AssertionError(f"Knesset {knesset}: HE rows ({len(he_rows)}) != EN rows ({len(en_rows)})")
-
-    eligible = 0
-    turnout_pct = 0.0
-    for i, tok in enumerate(pe.text):
-        if "Number Eligible Voters" in tok and i + 1 < len(pe.text):
-            eligible = to_int(pe.text[i + 1])
-        elif "Voter Turnout" in tok and i + 1 < len(pe.text):
-            turnout_pct = to_float(pe.text[i + 1])
-
-    parties = []
-    for hr, er in zip(he_rows, en_rows):
-        parties.append({
-            "code": "",
-            "name_en": {(8, 4433): "Brotherhood Movement", (11, 12329): "Organization of the Disabled"}.get((knesset, to_int(hr[1])), er[0].strip()),
-            "name_he": hr[0].strip(),
-            "votes": ELECTION_VOTES.get((knesset, to_int(hr[1]), to_int(hr[2]) or 0), to_int(hr[1])),
-            "seats": to_int(hr[2]),
-        })
-
-    valid_votes = sum(p["votes"] for p in parties)
-    return {
-        "eligible": eligible,
-        "total_cast": None,
-        "invalid_votes": None,
-        "valid_votes": valid_votes,
-        "turnout_pct": turnout_pct,
-        "parties": parties,
-        "source": "IDI",
-    }
-
-
-def fetch_idi_vote_name_maps(slug):
-    """Fetch {votes: name} lookup dicts from IDI EN & HE to enrich minor lists in 20th-25th Knesset."""
-    en_by_votes, he_by_votes = {}, {}
-    try:
-        pe = parse_idi_page(f"https://en.idi.org.il/israeli-elections-and-parties/elections/{slug}/")
-        for r in pe.rows[1:]:
-            if len(r) >= 4 and r[0].strip():
-                v = to_int(r[1])
-                if v > 0 and v not in en_by_votes:
-                    en_by_votes[v] = r[0].strip()
-    except Exception:
-        pass
-    try:
-        ph = parse_idi_page(f"https://www.idi.org.il/policy/parties-and-elections/elections/{slug}/")
-        for r in ph.rows[1:]:
-            if len(r) >= 4 and r[0].strip():
-                v = to_int(r[1])
-                if v > 0 and v not in he_by_votes:
-                    he_by_votes[v] = r[0].strip()
-    except Exception:
-        pass
-    return en_by_votes, he_by_votes
 
 
 def parse_datagov_datastore(resource_id):
@@ -394,7 +433,7 @@ def parse_locality_csv(raw_bytes):
 
 
 def parse_cec_html_portal(knesset):
-    p = parse_idi_page(f"https://votes{knesset}.bechirot.gov.il/")
+    p = parse_page(f"https://votes{knesset}.bechirot.gov.il/")
     by_code = {}
     for row in p.rows:
         if len(row) >= 5 and "%" in row[3]:
@@ -406,13 +445,12 @@ def parse_cec_html_portal(knesset):
     return by_code
 
 
-def parse_modern_cec(knesset, slug):
+def parse_cec(knesset, hebrew_names):
     if knesset in DATAGOV_RESOURCE_IDS:
         loc_data = parse_datagov_datastore(DATAGOV_RESOURCE_IDS[knesset])
     else:
         loc_data = parse_locality_csv(fetch_bytes(f"https://media{knesset}.bechirot.gov.il/files/expc.csv"))
 
-    en_by_votes, he_by_votes = fetch_idi_vote_name_maps(slug) if knesset <= 25 else ({}, {})
     eligible = loc_data["eligible"]
     total_cast = loc_data["total_cast"]
     invalid_votes = loc_data["invalid_votes"]
@@ -424,11 +462,7 @@ def parse_modern_cec(knesset, slug):
         if valid_votes != loc_data["valid_votes"]:
             total_cast = valid_votes + invalid_votes
         for code, item in html_map.items():
-            name_en = (
-                EN_NAMES_BY_KNESSET.get((knesset, code))
-                or en_by_votes.get(item["votes"])
-                or item["name_he"]
-            )
+            name_en = EN_NAMES_BY_KNESSET.get((knesset, code), item["name_he"])
             parties.append({
                 "code": code,
                 "name_en": name_en,
@@ -439,12 +473,8 @@ def parse_modern_cec(knesset, slug):
     else:
         valid_votes = sum(loc_data["party_votes"].values())
         for code, votes in loc_data["party_votes"].items():
-            name_he = HE_NAMES_20.get(code) or he_by_votes.get(votes) or f"רשימה [{code}]"
-            name_en = (
-                EN_NAMES_BY_KNESSET.get((knesset, code))
-                or en_by_votes.get(votes)
-                or name_he
-            )
+            name_he = HE_NAMES_20.get(code) or hebrew_names.get((knesset, code)) or f"רשימה [{code}]"
+            name_en = EN_NAMES_BY_KNESSET.get((knesset, code), name_he)
             parties.append({
                 "code": code,
                 "name_en": name_en,
@@ -469,8 +499,18 @@ def has_latin(text):
     return bool(re.search(r"[A-Za-z]", str(text)))
 
 
+def published_hebrew_names():
+    """The 2015 file has ballot codes only, so the names of its small lists are kept from the published table."""
+    path = os.path.join(DATA_DIR, "knesset_all_lists_1949_2026.csv")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        return {(int(r["knesset"]), r["ballot_code"]): r["list_name_he"] for r in csv.DictReader(f)}
+
+
 def build_all():
     os.makedirs(DATA_DIR, exist_ok=True)
+    hebrew_names = published_hebrew_names()
     all_list_rows = []
     summary_rows = []
 
@@ -480,8 +520,8 @@ def build_all():
     )
     print("-" * 106)
 
-    for k, edate, year, threshold_pct, slug in ELECTIONS:
-        rec = parse_idi_historical(k, slug) if k <= 19 else parse_modern_cec(k, slug)
+    for k, edate, year, threshold_pct in ELECTIONS:
+        rec = parse_cec(k, hebrew_names)
         parties = sorted(rec["parties"], key=lambda x: x["votes"], reverse=True)
         total_seats = sum(p["seats"] for p in parties)
         if total_seats != 120:
@@ -494,7 +534,6 @@ def build_all():
         turnout_pct = rec["turnout_pct"]
         eligible = ELECTION_META.get(k, {}).get("eligible", eligible)
         turnout_pct = ELECTION_META.get(k, {}).get("turnout_pct", turnout_pct)
-        check_valid_votes(k, valid_votes)
 
         # Quantitative indices
         vote_shares = [p["votes"] / valid_votes for p in parties]
@@ -584,7 +623,7 @@ def build_all():
         writer.writerows(summary_rows)
 
     print("-" * 106)
-    print(f"Wrote {len(all_list_rows)} list rows (26 Knessets) -> {out_lists}")
+    print(f"Wrote {len(all_list_rows)} list rows ({len(summary_rows)} elections) -> {out_lists}")
     print(f"Wrote {len(summary_rows)} election summary rows -> {out_summary}")
 
 

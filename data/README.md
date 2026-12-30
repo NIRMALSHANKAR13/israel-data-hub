@@ -11,7 +11,7 @@ This folder holds the cleaned, harmonized, bilingual (**English & Hebrew**) data
 - **Spatial files:** `israel_districts.geojson` holds the boundaries of the six districts (WGS84, `EPSG:4326`). `localities_coords.json` holds one map point per local authority, not a boundary.
 - **Index:** [`datasets.csv`](datasets.csv) lists every table with its source, coverage, size, build script and notes.
 - **Column definitions:** [`columns.csv`](columns.csv) says what every column of every table means, in English, with its unit and source series. `origin` is `label` (names the row), `published` (as the source gives it, apart from rounding or units), `calculated` (worked out by this project) or `classified` (a grouping chosen by this project). `to_confirm` marks open questions. If you change a heading or add a table, change this file too; the tests check that they match.
-- **Language Suffixes:** Where separate language editions exist, `_en` denotes English labels and `_he` denotes Hebrew labels; the two all-elections files (`knesset_all_lists_1949_2026.csv`, `knesset_threshold_summary_1949_2026.csv`) hold both languages or none.
+- **Language Suffixes:** Where separate language editions exist, `_en` denotes English labels and `_he` denotes Hebrew labels; the two all-elections files (`knesset_all_lists_1949_2026.csv`, `knesset_threshold_summary_1949_2026.csv`) hold both languages or none. Both start in 2015; the file names are kept so that existing links still work.
 
 > **Opening Hebrew CSVs in Microsoft Excel:** Double-clicking a UTF-8 CSV in Excel can garble Hebrew characters. Instead, open a blank workbook and use **Data → From Text/CSV → File Origin: `65001: Unicode (UTF-8)`**.
 

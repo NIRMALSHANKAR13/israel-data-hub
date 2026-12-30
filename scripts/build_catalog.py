@@ -79,7 +79,7 @@ META = {
 
     # KNESSET (6)
     'voter_turnout': ('polity', 'Knesset Voter Turnout (K1–K26)', 'שיעור ההצבעה לכנסת (כ-1–כ-26)', 'Central Elections Committee (CEC)', 'ועדת הבחירות המרכזית'),
-    'knesset_fragmentation': ('polity', 'Parliamentary Fragmentation (ENPP)', 'פיצול פרלמנטרי ומספר מפלגות אפקטיבי', 'Knesset & IDI', 'הכנסת והמכון הישראלי לדמוקרטיה'),
+    'knesset_fragmentation': ('polity', 'Parliamentary Fragmentation (ENPP)', 'פיצול פרלמנטרי ומספר מפלגות אפקטיבי', 'The Knesset (open data)', 'הכנסת (נתונים פתוחים)'),
     'wasted_votes_threshold': ('polity', 'Wasted Votes & Electoral Threshold', 'קולות אבודים ואחוז החסימה', 'Central Elections Committee (CEC)', 'ועדת הבחירות המרכזית'),
     'knesset_women': ('polity', 'Women Representation in the Knesset', 'ייצוג נשים בכנסת', 'The Knesset', 'הכנסת'),
     'knesset_longevity': ('polity', 'Knesset Term Longevity', 'אורך כהונת הכנסת', 'The Knesset', 'הכנסת'),

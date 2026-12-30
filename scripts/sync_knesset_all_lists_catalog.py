@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Export bilingual catalog CSVs from the certified 1949-2026 Knesset datasets
+Export bilingual catalog CSVs from the 2015-2026 Knesset datasets
 and register/sync them into explore_catalog.json and catalog.json.
 
 Safe & idempotent for monthly CI runs (reads local certified CSVs; no network).
@@ -37,13 +37,13 @@ STATUS_HE = {
 
 EXPLORE_ENTRY = {
     "id": "explore_knesset_all_lists",
-    "title_en": "All Contesting Knesset Lists & Below-Threshold Parties (1949–2026)",
-    "title_he": "כל הרשימות המתמודדות לכנסת ומפלגות מתחת לאחוז החסימה (1949–2026)",
-    "subtitle_en": "Every competing slate across all 26 Knessets (690 lists), filterable by Passed Threshold, Near Miss, or Minor List.",
-    "subtitle_he": "כל 690 הרשימות שהתמודדו ב-26 מערכות הבחירות לכנסת, כולל סינון לפי עברה אחוז חסימה, קרובה לחסימה או רשימה קטנה.",
-    "span": "1949–2026",
-    "source_en": "Central Elections Committee (CEC), data.gov.il & Israel Democracy Institute (IDI)",
-    "source_he": "ועדת הבחירות המרכזית, data.gov.il והמכון הישראלי לדמוקרטיה",
+    "title_en": "All Contesting Knesset Lists & Below-Threshold Parties (2015–2026)",
+    "title_he": "כל הרשימות המתמודדות לכנסת ומפלגות מתחת לאחוז החסימה (2015–2026)",
+    "subtitle_en": "Every competing slate in the seven elections since 2015 (237 lists), filterable by Passed Threshold, Near Miss, or Minor List.",
+    "subtitle_he": "כל 237 הרשימות שהתמודדו בשבע מערכות הבחירות לכנסת מאז 2015, כולל סינון לפי עברה אחוז חסימה, קרובה לחסימה או רשימה קטנה.",
+    "span": "2015–2026",
+    "source_en": "Central Elections Committee (CEC) & data.gov.il",
+    "source_he": "ועדת הבחירות המרכזית ו-data.gov.il",
     "en_url": f"{RAW_BASE}/lab/explore_knesset_all_lists_en.csv",
     "he_url": f"{RAW_BASE}/lab/explore_knesset_all_lists_he.csv",
     "time_col": 0,
@@ -140,7 +140,7 @@ def export_explore_all_lists():
     print(f"Exported {len(en_out)} rows -> {en_path.name} & {he_path.name}")
 
 
-def export_wasted_votes_26():
+def export_wasted_votes():
     src = DATA / "knesset_threshold_summary_1949_2026.csv"
     with src.open(encoding="utf-8-sig", newline="") as f:
         rows = sorted(csv.DictReader(f), key=lambda r: int(r["knesset"]))
@@ -184,7 +184,7 @@ def export_wasted_votes_26():
         ])
         w.writerows(he_out)
 
-    print(f"Upgraded {en_path.name} & {he_path.name} -> {len(en_out)} terms (K1–K26)")
+    print(f"Upgraded {en_path.name} & {he_path.name} -> {len(en_out)} terms")
 
 
 def sync_explore_catalog():
@@ -208,9 +208,9 @@ def sync_main_catalog():
     cat = json.loads(p.read_text(encoding="utf-8"))
     for d in cat.get("datasets", []):
         if d.get("id") == "wasted_votes_threshold":
-            d["span"] = "K1–K26 (26 terms)"
-            d["source_en"] = "Central Elections Committee (CEC), data.gov.il & IDI"
-            d["source_he"] = "ועדת הבחירות המרכזית, data.gov.il והמכון הישראלי לדמוקרטיה"
+            d["span"] = "K20–K26 (7 terms)"
+            d["source_en"] = "Central Elections Committee (CEC) & data.gov.il"
+            d["source_he"] = "ועדת הבחירות המרכזית ו-data.gov.il"
             d["series"] = [
                 {"col": 1, "en": "Competing Lists", "he": "רשימות מתמודדות"},
                 {"col": 2, "en": "Wasted Votes Share (%)", "he": "שיעור הקולות האבודים (%)"},
@@ -221,12 +221,12 @@ def sync_main_catalog():
             ]
             break
     p.write_text(json.dumps(cat, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Synced wasted_votes_threshold (26 terms, 6 series) into {p.name}")
+    print(f"Synced wasted_votes_threshold (6 series) into {p.name}")
 
 
 def main():
     export_explore_all_lists()
-    export_wasted_votes_26()
+    export_wasted_votes()
     sync_explore_catalog()
     sync_main_catalog()
 

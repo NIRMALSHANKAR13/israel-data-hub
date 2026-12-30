@@ -15,7 +15,6 @@ The underlying figures and boundaries belong to their publishers and stay under 
 | Central Bureau of Statistics (CBS) | Terms of use on cbs.gov.il. The CBS asks for its name, the product or file, the access date and a link. |
 | Central Elections Committee, Knesset, Ministry of Finance, Ministry of Aliyah and Integration | gov.il, knesset.gov.il and data.gov.il terms of use |
 | Bank of Israel | Terms of use on boi.org.il |
-| Israel Democracy Institute (IDI) | Terms of use on idi.org.il. Ask the institute before republishing its election tables in bulk. |
 | UN Comtrade | UN Comtrade's policy on use and re-dissemination. Bulk redistribution may need permission. |
 | World Bank, V-Dem | Each publisher's data terms, including those of the agencies whose series the World Bank passes on |
 | District boundaries | geoBoundaries, CC BY 4.0 |

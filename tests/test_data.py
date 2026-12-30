@@ -118,14 +118,15 @@ for r in csv.DictReader(open(DATA / 'knesset_all_lists_1949_2026.csv', encoding=
     lists[int(r['knesset'])].append(r)
 turnout = {int(re.search(r'\d+', r[0])[0]): numbers(r[1:]) for r in table('voter_turnout')[1:]}
 summary = {int(r['knesset']): r for r in csv.DictReader(open(DATA / 'knesset_threshold_summary_1949_2026.csv', encoding='utf-8-sig'))}
-check(sorted(lists) == list(range(1, 27)), 'a Knesset is missing')
+check(sorted(lists) == list(range(20, 27)), 'party results must cover the 20th-26th Knesset')
+check(sorted(turnout) == list(range(1, 27)), 'turnout: a Knesset is missing')
+for k, votes in OFFICIAL_VALID_VOTES.items():
+    check(abs(turnout[k][2] - votes / 1e6) <= 0.006, f'K{k}: valid votes differ from the official total')
 for k, rows in lists.items():
     votes, seats = sum(int(r['votes']) for r in rows), sum(int(r['seats']) for r in rows)
     s = summary[k]
     check(seats == 120, f'K{k}: {seats} seats')
     check(votes == int(s['valid_votes']), f'K{k}: lists do not add up to the summary')
-    if k in OFFICIAL_VALID_VOTES:
-        check(abs(votes - OFFICIAL_VALID_VOTES[k]) <= 10, f'K{k}: lists do not add up to the official total')
     # Nobody with more votes than a seated list may have no seat; seats must follow votes roughly
     for r in rows:
         if int(r['seats']) >= 3:
@@ -135,6 +136,13 @@ for k, rows in lists.items():
     check(abs(turnout[k][1] - int(s['eligible_voters']) / 1e6) <= 0.006, f'K{k}: two figures for eligible voters')
     check(abs(turnout[k][2] - votes / 1e6) <= 0.006, f'K{k}: two figures for valid votes')
     check(turnout[k][3] == float(s['threshold_pct']), f'K{k}: two thresholds')
+results = Counter()
+for r in table('knesset_all_elections')[1:]:
+    k = int(re.match(r'\d+', r[0])[0])
+    results[k] += int(r[2])
+    check(any(int(x['seats']) == int(r[2]) and abs(float(x['vote_share_valid_pct']) - float(r[3])) <= 0.006 for x in lists[k]),
+          f'{r[0]} {r[1]}: differs from the full list table')
+check(results == {k: 120 for k in lists}, f'party results: seats per Knesset {dict(results)}')
 for r in table('lab_knesset_blocs_coalition')[1:]:
     n = numbers(r[1:])
     check(sum(n[:5]) == 120, f'{r[0]}: blocs do not add up to 120')

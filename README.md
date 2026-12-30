@@ -25,15 +25,14 @@ Maintained by **Nirmalshankar M** (PhD Candidate, Centre for West Asian Studies,
 
 ## Upstream Open APIs & Sources
 
-Most tables are pulled from open APIs. Some come from published CBS and Israel Democracy Institute tables, and a few small ones were typed in by hand (`voter_turnout`, `knesset26_results`, `state_budget_allocations`, `cultural_attendance`, the 2025 row of `emigration`, the coalition sizes, and the values in [`scripts/official_overrides.py`](scripts/official_overrides.py)). [`data/datasets.csv`](data/datasets.csv) lists the source, coverage and build script of every table.
+Most tables are pulled from open APIs. Some come from published CBS tables, and a few small ones were typed in by hand (`voter_turnout`, `knesset26_results`, `state_budget_allocations`, `cultural_attendance`, the 2025 row of `emigration`, the coalition sizes, and the values in [`scripts/official_overrides.py`](scripts/official_overrides.py)). [`data/datasets.csv`](data/datasets.csv) lists the source, coverage and build script of every table.
 
 Sources:
 
 | Source | Domain |
 | :--- | :--- |
 | **Israel Central Bureau of Statistics (CBS)** | Demography, migration, vital statistics, housing, construction, tourism, culture, labor, socioeconomic clusters |
-| **Central Elections Committee (CEC)** | Knesset election returns, national and by locality |
-| **Israel Democracy Institute (IDI)** | Results of the 1949–2013 elections, party names |
+| **Central Elections Committee (CEC)** | Knesset election returns: national results by list from 2015, by locality from 2009, turnout from 1949 |
 | **data.gov.il** (incl. Ministry of Aliyah & Integration) | Monthly Aliyah, locality datasets, public datastore tables |
 | **The Knesset & Ministry of Finance** | Parliamentary open data and state budget execution |
 | **Bank of Israel (SDMX API)** | Policy rates, financial, and macroeconomic indicators |
