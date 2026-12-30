@@ -2,6 +2,17 @@
 
 Errors found in published tables and what was done about them. Newest first. If you used one of these tables before the date shown, check your figures again.
 
+## 30 December 2026
+
+### Withdrawn: party results of the 1949–2013 elections
+
+The votes, vote shares and seats of each list in the 1st–19th Knesset elections were read from the website of the Israel Democracy Institute, whose terms ask for written permission. Permission has been requested. Until it is given, these years are left out of `knesset_all_elections`, `knesset_all_lists_1949_2026`, `knesset_threshold_summary_1949_2026`, `explore_knesset_all_lists`, `explore_knesset_blocs`, `lab_knesset_blocs_coalition` and `wasted_votes_threshold`. These tables now start in 2015 and use the Central Elections Committee and data.gov.il only. Turnout, valid votes and the threshold since 1949 (`voter_turnout`) and the opening-day figures from the Knesset's open data (`knesset_fragmentation`) are not affected.
+
+### Corrected at the same time
+
+- `knesset_all_lists_1949_2026`, `explore_knesset_all_lists`: three small lists had the English name of another list with the same number of votes: New Order and Olam Hadash (New World), shown as "HaBrit HaMeshutefet" (2020) and "Biblical Bloc Party" (2021), and Shema (2021), shown as "The Israelis". The English names of all 127 small lists of 2015–2022 are now this project's own translations of the committee's Hebrew names.
+- `knesset_all_elections`: vote shares have two decimals in every election, and a party has one name throughout (for example Yisrael Beiteinu, Labor, Joint List). The 2026 vote counts were rounded to ten thousand and are now given in full. No seat changed.
+
 ## 26 December 2026
 
 First data refresh since version 2.16.0, and corrections to text and refresh scripts.
@@ -33,7 +44,7 @@ Labels, groups and definitions. No published figure changed.
 | `marriages_by_religion`, `divorces_by_religion` | Totals, Jews and Muslims were empty for 2004–2012 and wrong for 2003. | Filled or replaced for 2003–2012. | CBS Table 2.29 |
 | `lab_aliyah_waves_annual`, `explore_aliyah_waves` | The row "2020" held the total for 2020–2024 (197,154). 2021 and 2022 were missing. | 2020: 19,676. 2021: 25,497. 2022: 74,714. | CBS Statistical Abstract 2023, Table 2.53 |
 | `culture_expenditure_financing` | Four sector columns showed 100.0 in 2006–2016, 2018 and 2019. The CBS series mix amounts with percentages. | Amounts kept for 2017 and 2020–2023. The missing sector in 2018 and in 2019 is the total minus the other three. 2006–2016 left blank. | CBS series 621623 and the sector series; the amounts add up to the total in every year kept |
-| `knesset_all_lists_1949_2026`, `knesset_threshold_summary_1949_2026`, `knesset_all_elections`, `explore_knesset_all_lists`, `wasted_votes_threshold` | Ten vote counts were misprinted on the web pages they were read from. The largest: Rafi in 1965 had 42,654 votes instead of 95,328. | All ten corrected (list below). The Gallagher index for 1965 falls from 3.52 to 1.16 and the effective number of parties rises from 4.61 to 4.92. | See `scripts/official_overrides.py`. List votes now add up to the official valid votes in every election from 1951 to 2013. |
+| `knesset_all_lists_1949_2026`, `knesset_threshold_summary_1949_2026`, `knesset_all_elections`, `explore_knesset_all_lists`, `wasted_votes_threshold` | Ten vote counts were misprinted on the web pages they were read from. The largest: Rafi in 1965 had 42,654 votes instead of 95,328. | All ten corrected (list below). The Gallagher index for 1965 falls from 3.52 to 1.16 and the effective number of parties rises from 4.61 to 4.92. | These tables now start in 2015 (see 30 December 2026). List votes then added up to the official valid votes in every election from 1951 to 2013. |
 | `voter_turnout`, `knesset_threshold_summary_1949_2026` | Turnout in 1961 (83.0) and 2003 (68.9), the 1949 threshold (1.0), and some eligible or valid vote totals disagreed between tables. | 1961: 81.6. 2003: 67.8. 1949 threshold: 0.83. The two tables now agree. | CBS Table 27.2, IDI, Central Elections Committee |
 | `lab_knesset_blocs_coalition` | The 26th Knesset coalition was given as 58 seats, which is the number of votes for the government. | 54 seats, margin −7. | Press reports, 10–13 December 2026 |
 | `explore_localities_255` | All 79 municipalities, including Jerusalem and Tel Aviv, were labelled "Regional Council". | Labelled "Municipality (City)". | CBS municipal status codes |

@@ -33,45 +33,17 @@ ALIYAH_BY_CONTINENT = {
     2022: dict(total=74807, europe=66502, asia=1431, africa=535, amer_oc=5494, not_known=845, pct_eu_am=97.3, pct_as_af=2.7),
 }
 
-# Vote counts misprinted on the IDI election pages, 1949-1996. With these replacements the list
-# votes add up to the official number of valid votes in every election from 1951 to 2013.
-# Sources: the same party on IDI's own party pages (Rafi), the Jewish Virtual Library election
-# tables (Herut 1959, Tzomet 1992, Meretz 1996) and Wikipedia's tables, which cite Nohlen et al.
-# (knesset, printed_votes, seats): correct_votes
-ELECTION_VOTES = {
-    (4, 138599, 17): 130515,   # Herut
-    (4, 3561, 0): 4651,        # Progress and Work
-    (6, 42654, 10): 95328,     # Rafi (42,654 is the National List's 1969 result)
-    (6, 16034, 2): 16464,      # Shituf Ve-Ahva (Cooperation and Brotherhood)
-    (11, 38102, 2): 38012,     # Progressive List for Peace
-    (12, 70370, 3): 70730,     # Tehiya
-    (12, 1574, 0): 1579,       # Silent Power
-    (13, 165366, 8): 166366,   # Tzomet
-    (14, 226775, 9): 226275,   # Meretz
-    (14, 2388, 0): 2338,       # Men's Rights in the Family
-}
-
-# Official valid votes, Knesset 1-19 (CBS Table 27.2 / IDI election pages). The 1949 list votes
-# add up to 434,677, seven fewer than the official total; the source of that gap is not known.
+# Official valid votes, Knesset 1-19 (CBS Table 27.2). Used by tests/test_data.py to check voter_turnout.
 OFFICIAL_VALID_VOTES = {
     1: 434684, 2: 687492, 3: 853219, 4: 969337, 5: 1006964, 6: 1206728, 7: 1367743,
     8: 1566855, 9: 1747820, 10: 1937366, 11: 2073321, 12: 2283123, 13: 2616841, 14: 3052130,
     15: 3309416, 16: 3148364, 17: 3137064, 18: 3373490, 19: 3792742,
 }
 
-# Eligible voters and turnout where the scraped page disagrees with the official count.
+# Eligible voters and turnout where the locality file disagrees with the final count.
 ELECTION_META = {
-    1: {'turnout_pct': 86.9}, 6: {'eligible': 1499709}, 7: {'turnout_pct': 81.7},
-    18: {'turnout_pct': 64.7},
     22: {'eligible': 6394030, 'turnout_pct': 69.83},  # CEC final results, 25 Sep 2019
 }
-
-
-def check_valid_votes(knesset, list_votes):
-    """Stop the build if the lists do not add up to the official number of valid votes."""
-    official = OFFICIAL_VALID_VOTES.get(knesset)
-    if official is not None and abs(official - list_votes) > 10:
-        raise SystemExit(f'Knesset {knesset}: lists add up to {list_votes:,}, official total is {official:,}')
 
 
 # Map points that the Wikipedia lookup got wrong (longitude, latitude; GeoNames / Wikipedia).

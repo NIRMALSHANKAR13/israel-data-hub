@@ -26,128 +26,47 @@ def norm_party(name):
     s = re.sub(r'\s+', ' ', s)
     return s
 
-# Exact normalized mapping for all 101+ historical & 2026 lists
+# Every list that won seats, 2015-2026
 PARTY_TO_BLOC = {
     # Right & National-Religious
-    'herut': 'right',
-    'gahal': 'right',
     'likud': 'right',
-    'likud beiteinu': 'right',
-    'likud beitenu': 'right',
-    'general zionists': 'right',
-    'liberal party': 'right',
-    'fighters list': 'right',
-    'hamerkaz hahofshi': 'right',
-    'shlomtzion': 'right',
-    'tehiya': 'right',
-    'tzomet': 'right',
-    'moledet': 'right',
-    'morasha': 'right',
-    'kach': 'right',
-    'ometz': 'right',
-    'tami': 'right',
-    'mizrahi': 'right',
-    'hapoel hamizrahi': 'right',
-    'national religious front': 'right',
-    'national religious party': 'right',
-    'united religious front': 'right',  # 1949 joint list (11/16 Mizrahi & Hapoel HaMizrahi)
     'the jewish home': 'right',
-    'national union': 'right',
     'union of right-wing parties': 'right',
     'yamina': 'right',
-    'religious zionist party': 'right',
+    'religious zionism': 'right',
+    'religious zionism & otzma yehudit': 'right',
     'religious zionism & zehut': 'right',
     'otzma yehudit': 'right',
     'new hope': 'right',
-    'yisrael ba-aliya': 'right',
     'yisrael beiteinu': 'right',
-    'yisrael beitenu': 'right',
-
     # Center
-    'progressive party': 'center',
-    'independent liberals': 'center',
-    'wizo': 'center',
-    'yemenite association': 'center',
-    'sephardim and oriental communities': 'center',
-    'national list': 'center',
-    'dash': 'center',
-    'plato sharon': 'center',
-    'shinui': 'center',
-    'telem': 'center',
-    'יחד-yahad-1984': 'center',
-    'דחי-yahad-1984': 'center',
-    'third way': 'center',
-    'center party': 'center',
-    'kadima': 'center',
-    'gil': 'center',
     'yesh atid': 'center',
-    'hatnua': 'center',
     'kulanu': 'center',
     'blue and white': 'center',
-    'national unity party': 'center',
+    'national unity': 'center',
     'yashar!': 'center',
     "be'yahad (together)": 'center',
-
     # Left & Labor
-    'mapai': 'left',
-    'mapam': 'left',
-    'labor unity': 'left',
-    'alignment': 'left',
-    'rafi': 'left',
-    'labor party': 'left',
-    'one israel': 'left',
     'zionist union': 'left',
-    'labor-gesher': 'left',
-    'labor-gesher-meretz': 'left',
-    'am ehad': 'left',
-    'haolam hazeh': 'left',
-    'moked': 'left',
-    'sheli': 'left',
-    'ratz': 'left',
+    'labor': 'left',
+    'labor - gesher': 'left',
+    'labor - gesher - meretz': 'left',
     'meretz': 'left',
     'democratic union': 'left',
     'the democrats': 'left',
-
     # Haredi (Ultra-Orthodox)
-    'agudat yisrael': 'haredi',
-    'poalei agudat yisrael': 'haredi',
-    'religious torah front': 'haredi',
-    'degel hatorah': 'haredi',
     'united torah judaism': 'haredi',
     'shas': 'haredi',
-
     # Arab & Non-Zionist Lists
-    'democratic list of nazareth': 'arab',
-    'democratic list for israeli arabs': 'arab',
-    'agriculture and development': 'arab',
-    'progress and work': 'arab',
-    'progress and development': 'arab',
-    'shituf ve-ahva': 'arab',
-    'arab list for bedouins and villagers': 'arab',
-    'arab democratic party': 'arab',
-    'progressive list for peace': 'arab',
-    'maki': 'arab',
-    'rakah': 'arab',
-    'hadash': 'arab',
-    "hadash - ta'al": 'arab',
-    "hadash-ta'al": 'arab',
-    'balad': 'arab',
-    "ra'am": 'arab',
-    "ra'am - balad": 'arab',
-    "ra'am-ta'al": 'arab',
-    'ra-am ta-al': 'arab',
-    'united arab list': 'arab',
-    "united arab list (ra'am)": 'arab',
     'joint list': 'arab',
-    'the joint list': 'arab',
+    "hadash - ta'al": 'arab',
+    "ra'am - balad": 'arab',
+    "united arab list (ra'am)": 'arab',
 }
 
-# Inaugural government coalition seat counts at swearing-in (K1-K26; None if no govt formed)
+# Inaugural government coalition seat counts at swearing-in (None if no govt formed)
 INAUGURAL_COALITION = {
-    1: 73, 2: 65, 3: 80, 4: 86, 5: 68, 6: 75, 7: 102, 8: 68,
-    9: 62, 10: 61, 11: 97, 12: 97, 13: 62, 14: 66, 15: 75, 16: 68,
-    17: 67, 18: 74, 19: 68, 20: 61, 21: None, 22: None, 23: 73,
-    24: 61, 25: 64,
+    20: 61, 21: None, 22: None, 23: 73, 24: 61, 25: 64,
     # K26: Yashar 27 (21 + 6 who left Bennett's faction), Yesh Atid 5, Democrats 8, Yisrael Beiteinu 7, UTJ 7.
     # The confidence vote was 58-50; votes in favour are not coalition seats.
     26: 54
@@ -212,7 +131,7 @@ with open(LAB_DIR / 'explore_knesset_blocs_he.csv', 'w', newline='', encoding='u
     w.writerow(['בחירות', 'גוש אידיאולוגי', 'מנדטים (מתוך 120)', 'אחוז קולות (%)'])
     w.writerows(exp_he_rows)
 
-# 2. Write Compare Indicators CSVs (lab_knesset_blocs_coalition_en/he.csv, chronological K1->K26)
+# 2. Write Compare Indicators CSVs (lab_knesset_blocs_coalition_en/he.csv, chronological)
 cmp_en_rows, cmp_he_rows = [], []
 for elec_en in reversed(elec_order):
     m = re.search(r'(\d+)', elec_en)
@@ -256,13 +175,13 @@ ecat = json.loads(ecat_p.read_text(encoding='utf-8'))
 ecat['datasets'] = [d for d in ecat['datasets'] if d['id'] != 'explore_knesset_blocs']
 ecat['datasets'].append({
     'id': 'explore_knesset_blocs',
-    'title_en': 'Knesset Ideological Blocs (1949–2026)',
-    'title_he': 'גושים אידיאולוגיים בכנסת (1949–2026)',
-    'subtitle_en': 'Seats and vote shares grouped into 5 ideological blocs across all 26 Knessets.',
-    'subtitle_he': 'מנדטים ואחוזי קולות מקובצים ל-5 גושים אידיאולוגיים לאורך כל 26 הכנסות.',
-    'span': '1949–2026',
-    'source_en': 'Central Elections Committee (CEC) & Israel Democracy Institute (IDI)',
-    'source_he': 'ועדת הבחירות המרכזית והמכון הישראלי לדמוקרטיה',
+    'title_en': 'Knesset Ideological Blocs (2015–2026)',
+    'title_he': 'גושים אידיאולוגיים בכנסת (2015–2026)',
+    'subtitle_en': 'Seats and vote shares grouped into 5 ideological blocs across the seven elections since 2015.',
+    'subtitle_he': 'מנדטים ואחוזי קולות מקובצים ל-5 גושים אידיאולוגיים בשבע מערכות הבחירות מאז 2015.',
+    'span': '2015–2026',
+    'source_en': 'Central Elections Committee (CEC) & data.gov.il',
+    'source_he': 'ועדת הבחירות המרכזית ו-data.gov.il',
     'en_url': f'{RAW_LAB}/explore_knesset_blocs_en.csv',
     'he_url': f'{RAW_LAB}/explore_knesset_blocs_he.csv',
     'time_col': 0,
@@ -286,13 +205,13 @@ cat['datasets'].append({
     'id': 'lab_knesset_blocs_coalition',
     'axis': 'KNESSET',
     'domain': 'polity',
-    'span': f'K1–K{len(cmp_en_rows)} ({len(cmp_en_rows)} terms)',
+    'span': f'{cmp_en_rows[0][0]}–{cmp_en_rows[-1][0]} ({len(cmp_en_rows)} terms)',
     'en_url': f'{RAW_LAB}/lab_knesset_blocs_coalition_en.csv',
     'he_url': f'{RAW_LAB}/lab_knesset_blocs_coalition_he.csv',
     'title_en': 'Ideological Blocs & Inaugural Coalition Margins',
     'title_he': 'גושים אידיאולוגיים ומרווח קואליציוני בהשבעה',
-    'source_en': 'Knesset, CEC & IDI',
-    'source_he': 'הכנסת, ועדת הבחירות המרכזית והמכון הישראלי לדמוקרטיה',
+    'source_en': 'Knesset & CEC',
+    'source_he': 'הכנסת וועדת הבחירות המרכזית',
     'series': [{'col': i, 'en': hdr_cmp_en[i], 'he': hdr_cmp_he[i]} for i in range(1, len(hdr_cmp_en))]
 })
 cat_p.write_text(json.dumps(cat, ensure_ascii=False, indent=2), encoding='utf-8')

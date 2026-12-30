@@ -1144,8 +1144,8 @@
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/knesset_fragmentation_he.csv",
       "title_en": "Parliamentary Fragmentation (ENPP)",
       "title_he": "פיצול פרלמנטרי ומספר מפלגות אפקטיבי",
-      "source_en": "Knesset & IDI",
-      "source_he": "הכנסת והמכון הישראלי לדמוקרטיה",
+      "source_en": "The Knesset (open data)",
+      "source_he": "הכנסת (נתונים פתוחים)",
       "series": [
         {
           "col": 1,
@@ -2051,13 +2051,13 @@
       "id": "wasted_votes_threshold",
       "axis": "KNESSET",
       "domain": "polity",
-      "span": "K1–K26 (26 terms)",
+      "span": "K20–K26 (7 terms)",
       "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/wasted_votes_threshold_en.csv",
       "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/wasted_votes_threshold_he.csv",
       "title_en": "Wasted Votes & Electoral Threshold",
       "title_he": "קולות אבודים ואחוז החסימה",
-      "source_en": "Central Elections Committee (CEC), data.gov.il & IDI",
-      "source_he": "ועדת הבחירות המרכזית, data.gov.il והמכון הישראלי לדמוקרטיה",
+      "source_en": "Central Elections Committee (CEC) & data.gov.il",
+      "source_he": "ועדת הבחירות המרכזית ו-data.gov.il",
       "series": [
         {
           "col": 1,
@@ -2915,55 +2915,6 @@
       ]
     },
     {
-      "id": "lab_knesset_blocs_coalition",
-      "axis": "KNESSET",
-      "domain": "polity",
-      "span": "K1–K26 (26 terms)",
-      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_knesset_blocs_coalition_en.csv",
-      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_knesset_blocs_coalition_he.csv",
-      "title_en": "Ideological Blocs & Inaugural Coalition Margins",
-      "title_he": "גושים אידיאולוגיים ומרווח קואליציוני בהשבעה",
-      "source_en": "Knesset, CEC & IDI",
-      "source_he": "הכנסת, ועדת הבחירות המרכזית והמכון הישראלי לדמוקרטיה",
-      "series": [
-        {
-          "col": 1,
-          "en": "Right & National-Religious Seats",
-          "he": "מנדטים: ימין וציונות דתית"
-        },
-        {
-          "col": 2,
-          "en": "Center Seats",
-          "he": "מנדטים: מרכז"
-        },
-        {
-          "col": 3,
-          "en": "Left & Labor Seats",
-          "he": "מנדטים: שמאל ועבודה"
-        },
-        {
-          "col": 4,
-          "en": "Haredi Seats",
-          "he": "מנדטים: חרדים"
-        },
-        {
-          "col": 5,
-          "en": "Arab & Non-Zionist Seats",
-          "he": "מנדטים: רשימות ערביות ולא-ציוניות"
-        },
-        {
-          "col": 6,
-          "en": "Inaugural Coalition Seats",
-          "he": "מנדטי קואליציה בהשבעה"
-        },
-        {
-          "col": 7,
-          "en": "Coalition Margin (vs. 61)",
-          "he": "מרווח רוב קואליציוני (מול 61)"
-        }
-      ]
-    },
-    {
       "id": "lab_macro_real_rate_monthly",
       "axis": "MONTH",
       "domain": "economy",
@@ -3296,6 +3247,55 @@
           "col": 7,
           "en": "Haredi Parties Share (%)",
           "he": "מפלגות חרדיות (%)"
+        }
+      ]
+    },
+    {
+      "id": "lab_knesset_blocs_coalition",
+      "axis": "KNESSET",
+      "domain": "polity",
+      "span": "K20–K26 (7 terms)",
+      "en_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_knesset_blocs_coalition_en.csv",
+      "he_url": "https://raw.githubusercontent.com/NIRMALSHANKAR13/israel-data-hub/main/data/lab/lab_knesset_blocs_coalition_he.csv",
+      "title_en": "Ideological Blocs & Inaugural Coalition Margins",
+      "title_he": "גושים אידיאולוגיים ומרווח קואליציוני בהשבעה",
+      "source_en": "Knesset & CEC",
+      "source_he": "הכנסת וועדת הבחירות המרכזית",
+      "series": [
+        {
+          "col": 1,
+          "en": "Right & National-Religious Seats",
+          "he": "מנדטים: ימין וציונות דתית"
+        },
+        {
+          "col": 2,
+          "en": "Center Seats",
+          "he": "מנדטים: מרכז"
+        },
+        {
+          "col": 3,
+          "en": "Left & Labor Seats",
+          "he": "מנדטים: שמאל ועבודה"
+        },
+        {
+          "col": 4,
+          "en": "Haredi Seats",
+          "he": "מנדטים: חרדים"
+        },
+        {
+          "col": 5,
+          "en": "Arab & Non-Zionist Seats",
+          "he": "מנדטים: רשימות ערביות ולא-ציוניות"
+        },
+        {
+          "col": 6,
+          "en": "Inaugural Coalition Seats",
+          "he": "מנדטי קואליציה בהשבעה"
+        },
+        {
+          "col": 7,
+          "en": "Coalition Margin (vs. 61)",
+          "he": "מרווח רוב קואליציוני (מול 61)"
         }
       ]
     }

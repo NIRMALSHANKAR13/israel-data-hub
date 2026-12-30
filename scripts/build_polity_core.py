@@ -52,7 +52,7 @@ def write_bilingual(stem, en_header, he_header, en_rows, he_rows=None):
 print("=== Module 1: Voter Turnout & Electorate (1949-2026) ===", flush=True)
 # (Knesset, Label EN, Label HE, Eligible Voters, Valid Votes, Turnout %, Threshold %)
 # K16: the committee's history page prints 68.9, but its own counts (3,200,773 of 4,720,074)
-# give 67.8, which is also the CBS (Table 27.2) and IDI figure.
+# give 67.8, which is also the CBS figure (Table 27.2).
 TURNOUT = [
     (1,  'K1 (1949)',      'כנסת 1 (1949)',      506567,  434684, 86.9, 0.83),
     (2,  'K2 (1951)',      'כנסת 2 (1951)',      924885,  687492, 75.1, 1.0),
@@ -117,18 +117,10 @@ write_bilingual(
 )
 
 # ------------------------------------------------------------------
-# MODULE 4: Electoral Threshold & Wasted Votes (1988-2026, IDI/CEC)
+# MODULE 4: Electoral Threshold & Wasted Votes (2015-2026, CEC)
 # ------------------------------------------------------------------
-print("\n=== Module 4: Electoral Threshold & Wasted Votes (1988-2026) ===", flush=True)
+print("\n=== Module 4: Electoral Threshold & Wasted Votes (2015-2026) ===", flush=True)
 WASTED = [
-    ('K12 (1988)',      'כנסת 12 (1988)',       27, 1.00, 2.4, 0.06),
-    ('K13 (1992)',      'כנסת 13 (1992)',       25, 1.50, 5.0, 0.13),
-    ('K14 (1996)',      'כנסת 14 (1996)',       20, 1.50, 2.6, 0.08),
-    ('K15 (1999)',      'כנסת 15 (1999)',       31, 1.50, 6.0, 0.20),
-    ('K16 (2003)',      'כנסת 16 (2003)',       27, 1.50, 4.2, 0.13),
-    ('K17 (2006)',      'כנסת 17 (2006)',       31, 2.00, 5.8, 0.18),
-    ('K18 (2009)',      'כנסת 18 (2009)',       33, 2.00, 3.1, 0.10),
-    ('K19 (2013)',      'כנסת 19 (2013)',       32, 2.00, 7.1, 0.27),
     ('K20 (2015)',      'כנסת 20 (2015)',       25, 3.25, 4.5, 0.19),
     ('K21 (Apr 2019)',  'כנסת 21 (אפר׳ 2019)',  40, 3.25, 8.5, 0.37),
     ('K22 (Sep 2019)',  'כנסת 22 (ספט׳ 2019)',  29, 3.25, 2.9, 0.13),
